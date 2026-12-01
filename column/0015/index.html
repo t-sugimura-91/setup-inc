@@ -119,6 +119,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .bnr{margin:0 0 18px; line-height:0; text-align:center;}
   .bnr img{max-width:100%; height:auto;}
   .bnr .bnr-note{margin:8px 0 0; line-height:1.7; font-size:13.5px; color:var(--muted); text-align:left;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.04em; padding:12px 26px; border-radius:2px;}
   .btn:hover{background:var(--navy-lift);}
   .btn::after{content:" →";}
@@ -336,50 +374,96 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s8">トラック買取専門店2社の公式情報と、ほかの選択肢</h2>
       <p>2章で実績を数えた2社について、公式サイトで確認できたことを並べます。どちらが良いかのランキングではなく、申し込む前に確認したい事実です。</p>
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>買取実績2,125件を公開</span><span>出張査定は全国(沖縄は要相談)</span><span>査定・書類手続きは無料</span></div>
         <h3>トラックファイブ</h3>
-        <ul>
-          <li>買取実績を2,125件公開している(年式・走行距離・型式・地域・金額)</li>
-          <li>出張査定は全国対応。沖縄県は要相談(公式のよくあるご質問)</li>
-          <li>査定は無料で、査定後に売らなくても手数料はかからない。名義変更などの書類手続きも無料で代行</li>
-          <li>車検切れや不動車も買取の対象。ローンが残っていても相談できる</li>
-        </ul>
-        <!-- A8LINK-PENDING: s00000021708001 -->
-        <p class="src">公式サイト：<a href="https://www.truck-five.com/" target="_blank" rel="noopener">トラックファイブ</a></p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>買取実績を2,125件公開している(年式・走行距離・型式・地域・金額)</li>
+                <li>査定後に売らなくても手数料はかからない</li>
+                <li>車検切れや不動車も買取の対象。ローンが残っていても相談できる</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <!-- A8LINK-PENDING: s00000021708001(審査中のため通常リンク) -->
+            <p class="svc-cta"><span>公式サイトで査定を申し込む</span><a href="https://www.truck-five.com/" target="_blank" rel="noopener">トラックファイブ</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>査定の方法</th><td>出張査定(全国対応。沖縄県は要相談。公式のよくあるご質問)</td></tr>
+          <tr><th>対象の車両</th><td>トラック。車検切れ・不動車も対象。ローンが残っていても相談できる</td></tr>
+          <tr><th>費用</th><td>査定は無料。査定後に売らなくても手数料はかからない。名義変更などの書類手続きも無料で代行</td></tr>
+        </table>
+        <p class="svc-h">公開実績の中央値(2015年以降の車両)</p>
+        <p class="svc-sub">2章の集計。買取の時点の金額で、自分の車両の金額は見積もりで確かめる。2社の差は、載せている実績の違いによるもので、どちらが高く買うかという意味ではありません(2章)</p>
+        <div class="svc-price"><div><span>小型</span><strong>290万円</strong> <small>103件</small></div><div><span>中型</span><strong>365万円</strong> <small>44件</small></div><div><span>大型</span><strong>450万円</strong> <small>64件</small></div></div>
       </div>
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>買取実績1,202件を公開</span><span>査定料・出張料 0円</span><span>故障車・不動車も対象</span></div>
         <h3>Bee Truck</h3>
-        <ul>
-          <li>買取実績を公開している(2019〜2026年に掲載した1,202件。年式・型式・買取年月・金額)</li>
-          <li>買取対応エリアのページでは、出張査定の対象は29都府県(福島・関東・甲信越・東海・関西・中国地方・香川・徳島・福岡)。<strong>北海道・東北(福島以外)・北陸・愛媛・高知・九州(福岡以外)・沖縄は、出張ではなく、写真を送るLINE査定で受け付ける</strong>と案内している(高額な車両は出張する場合もあるとのこと)。トップページの「全国対応」の表記とは書き方が分かれるので、申し込む前に自分の地域の扱いを確かめる</li>
-          <li>査定料・出張料・キャンセル料は0円で、成約前ならキャンセルできるとしている</li>
-          <li>代金は、必要書類と車両の引き渡しの完了後に、指定の口座へ振り込み(よくある質問)。買取のページには「必要書類が揃えば最短即日」での振り込みとあり、トップページには「最短即日現金化」の表記がある。現金で手渡しするという案内は見当たらない</li>
-          <li>年式・走行距離・状態にかかわらず相談でき、故障車・不動車・事故車も買取の対象として案内している。重機やバスの買取のページもある</li>
-        </ul>
-        <!-- A8.net:【Bee Truck】(提携済み)。a8mat の値と文言は変更しないこと -->
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" target="_blank" rel="sponsored nofollow noopener">【Bee Truck】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" alt=""></p>
-        <!-- A8.net:Bee Truck バナー 300×250 素材ID 003(提携済み)。a8mat の値とバナーは変更しないこと。注記はバナーの「即日現金」「無料出張査定」を公式の条件で補うもの -->
-        <div class="bnr"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+92UZW2+5SKW+5YZ75" rel="sponsored nofollow noopener" target="_blank">
+        <div class="svc-top">
+          <!-- A8.net:Bee Truck バナー 300×250 素材ID 003(提携済み)。a8mat の値とバナーは変更しないこと。注記(直下の bnr-note)はバナーの「即日現金」「無料出張査定」を公式の条件で補うもの -->
+          <div class="bnr"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+92UZW2+5SKW+5YZ75" rel="sponsored nofollow noopener" target="_blank">
 <img border="0" width="300" height="250" alt="" src="https://www25.a8.net/svt/bgt?aid=261120269549&wid=001&eno=01&mid=s00000027032001003000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGPOT+92UZW2+5SKW+5YZ75" alt="">
-        <p class="bnr-note">広告。「高額査定」「他社との相見積もり大歓迎」は同社の広告での表現で、本記事では根拠を確認していません(買取金額は2章の実績と見積もりで確かめてください)。代金は、必要書類と車両の引き渡しのあとに口座へ振り込まれます。「即日」は必要書類がそろった場合の最短の例で、現金で手渡しするという案内は公式サイトに見当たりません。出張査定(無料)は29都府県が対象で、ほかの地域は写真によるLINE査定です。2026年12月1日に公式サイトで確認。</p></div>
+          <p class="bnr-note">広告。「高額査定」「他社との相見積もり大歓迎」は同社の広告での表現で、本記事では根拠を確認していません(買取金額は2章の実績と見積もりで確かめてください)。代金は、必要書類と車両の引き渡しのあとに口座へ振り込まれます。「即日」は必要書類がそろった場合の最短の例で、現金で手渡しするという案内は公式サイトに見当たりません。出張査定(無料)は29都府県が対象で、ほかの地域は写真によるLINE査定です。2026年12月1日に公式サイトで確認。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>代金は、必要書類と車両の引き渡しのあとに口座へ振り込み(書類がそろえば最短即日)</li>
+                <li>成約前ならキャンセルでき、キャンセル料はかからない</li>
+                <li>出張査定は29都府県。ほかの地域はLINE査定</li>
+              </ul>
+              <p class="svc-d">2026年12月1日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net:【Bee Truck】(提携済み)。a8mat の値と文言は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで査定を申し込む</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" target="_blank" rel="sponsored nofollow noopener">【Bee Truck】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>査定の方法</th><td>出張査定は29都府県(福島・関東・甲信越・東海・関西・中国地方・香川・徳島・福岡)。<strong>北海道・東北(福島以外)・北陸・愛媛・高知・九州(福岡以外)・沖縄は、出張ではなく、写真を送るLINE査定で受け付ける</strong>と案内している(高額な車両は出張する場合もあるとのこと)。トップページの「全国対応」の表記とは書き方が分かれるので、申し込む前に自分の地域の扱いを確かめる</td></tr>
+          <tr><th>対象の車両</th><td>年式・走行距離・状態にかかわらず相談でき、故障車・不動車・事故車も買取の対象として案内している。重機やバスの買取のページもある</td></tr>
+          <tr><th>費用</th><td>査定料・出張料・キャンセル料は0円で、成約前ならキャンセルできるとしている</td></tr>
+          <tr><th>支払い</th><td>必要書類と車両の引き渡しの完了後に、指定の口座へ振り込み(よくある質問)。買取のページには「必要書類が揃えば最短即日」での振り込みとあり、トップページには「最短即日現金化」の表記がある。現金で手渡しするという案内は見当たらない</td></tr>
+        </table>
+        <p class="svc-h">公開実績の中央値(2015年以降の車両)</p>
+        <p class="svc-sub">2章の集計。2019〜2026年に掲載された、買取の時点の金額。自分の車両の金額は見積もりで確かめる。2社の差は、載せている実績の違いによるもので、どちらが高く買うかという意味ではありません(2章)</p>
+        <div class="svc-price"><div><span>小型</span><strong>233万円</strong> <small>42件</small></div><div><span>中型</span><strong>485万円</strong> <small>21件</small></div><div><span>大型</span><strong>830万円</strong> <small>32件</small></div></div>
       </div>
 
       <p><strong>ほかの選択肢：</strong>2章で実績を数えた2社とは別に、電話やオンラインで査定を済ませる買取サービスもあります。2章の相場の集計には入れていないので、金額は見積もりで確かめてください(2026年12月1日に公式サイトで確認)。</p>
-      <div class="pick">
-        <h3>カーネクスト(株式会社カーネクスト)</h3>
-        <ul>
-          <li>査定は電話かオンラインで行い、来店は不要。実車を見る査定はしていない。電話ならその場で査定額を伝えると案内している</li>
-          <li>法人向けの窓口(カーネクストPRO)があり、トラックなどの法人車両を全国でまとめて売れる。個人事業主も利用できる</li>
-          <li>査定・引取・手続きの代行は無料。ただし、リサイクル料金の未払い分は利用者の負担で、キャンセルは、よくある質問では査定・契約の前なら費用はかからないとしている。一方、成約後は契約解除の手数料(30,000円)がかかる場合があると案内していて、利用規約には、申し込んだあとに契約を解除すると一律30,000円を負担するという定めがある。契約する前に、キャンセルの条件を担当者に確かめる</li>
-          <li>対応は全国だが、一部の離島は除く。大きなトラックは状態によって対応できない場合があるので、事前に相談するよう案内している</li>
-          <li>原則として減額しないとしている。ただし、申告と実車に大きな違いがあった場合は、例外的に金額が変わることがある</li>
-          <li>代金は、引取と手続きの完了後、原則1〜2週間ほどで口座に振り込み</li>
-        </ul>
-        <!-- A8.net:【トラック買取カーネクスト】(提携済み)。a8mat の値と文言は変更しないこと -->
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BIGB2+9VFSXE+32YG+NTRMQ" target="_blank" rel="sponsored nofollow noopener">【トラック買取カーネクスト】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIGB2+9VFSXE+32YG+NTRMQ" alt=""></p>
-        <!-- バナーなし:カーネクストのバナーは14種すべて「高価買取なら負けません！」で根拠が確認できないため、審査部の判定(2026-12-01)で載せない。根拠が出たら再審査 -->
-
+      <div class="svc">
+        <div class="svc-tags"><span>電話・オンラインで査定</span><span>法人向けの窓口あり</span><span>査定・引取の費用は無料</span></div>
+        <p class="svc-co">株式会社カーネクスト</p>
+        <h3>カーネクスト</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>来店は不要。電話ならその場で査定額を伝えると案内している</li>
+                <li>原則として減額しないとしている(申告と実車に大きな違いがあった場合は例外)</li>
+                <li>代金は、引取と手続きの完了後、原則1〜2週間ほどで口座に振り込み</li>
+                <li>申し込んだあとの解除は30,000円を負担する定めがある(利用規約)。リサイクル料金の未払い分は利用者の負担</li>
+              </ul>
+              <p class="svc-d">2026年12月1日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net:【トラック買取カーネクスト】(提携済み)。a8mat の値と文言は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで査定を申し込む</span><a href="https://px.a8.net/svt/ejp?a8mat=4BIGB2+9VFSXE+32YG+NTRMQ" target="_blank" rel="sponsored nofollow noopener">【トラック買取カーネクスト】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIGB2+9VFSXE+32YG+NTRMQ" alt=""></p>
+            <!-- バナーなし:カーネクストのバナーは14種すべて「高価買取なら負けません！」で根拠が確認できないため、審査部の判定(2026-12-01)で載せない。根拠が出たら再審査 -->
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>査定の方法</th><td>電話かオンライン。実車を見る査定はしていない</td></tr>
+          <tr><th>対応地域</th><td>全国(一部の離島を除く)。大きなトラックは状態によって対応できない場合があるので、事前に相談するよう案内している</td></tr>
+          <tr><th>法人の窓口</th><td>カーネクストPROで、トラックなどの法人車両を全国でまとめて売れる。個人事業主も利用できる</td></tr>
+          <tr><th>費用</th><td>査定・引取・手続きの代行は無料。ただし、リサイクル料金の未払い分は利用者の負担</td></tr>
+          <tr><th>キャンセル</th><td>よくある質問では、査定・契約の前なら費用はかからないとしている。一方、成約後は契約解除の手数料(30,000円)がかかる場合があると案内していて、利用規約には、申し込んだあとに契約を解除すると一律30,000円を負担するという定めがある。契約する前に、キャンセルの条件を担当者に確かめる</td></tr>
+        </table>
       </div>
 
       <h2 id="s9">よくある質問</h2>
