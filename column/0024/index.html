@@ -120,6 +120,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .bnr{margin:0 0 18px; line-height:0;}
   .bnr img{max-width:100%; height:auto;}
   .bnr .bnr-pr{display:block; max-width:100%; margin:0 0 6px; text-align:left; line-height:1;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .bnr .bnr-note{margin:8px 0 0; line-height:1.7; font-size:13.5px; color:var(--muted); max-width:300px;}
   .bnr-row{display:flex; flex-wrap:wrap; gap:8px 20px; margin:0 0 1.8em;}
   .bnr-row .bnr{margin:0;}
@@ -319,6 +357,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>電子提出</th><td data-label="freee開業">スマホ、PC</td><td data-label="MF クラウド開業届">スマホ(MF クラウド確定申告アプリ)</td><td data-label="弥生のかんたん開業届">公式で確認できず</td></tr>
             <tr><th>紙で出す</th><td data-label="freee開業">税務署に持参、郵送</td><td data-label="MF クラウド開業届">税務署に持参、郵送</td><td data-label="弥生のかんたん開業届">PDFを印刷して窓口に持参、業務センターへ郵送</td></tr>
             <tr><th>会計ソフト</th><td data-label="freee開業">freee会計</td><td data-label="MF クラウド開業届">MF クラウド確定申告</td><td data-label="弥生のかんたん開業届">やよいの青色申告／白色申告 オンライン</td></tr>
+            <tr><th>公式サイト</th><td data-label="freee開業"><a href="https://www.freee.co.jp/personal-business/opening/" target="_blank" rel="noopener">freee開業 公式サイト</a></td><td data-label="MF クラウド開業届"><!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+2DQFW2+4JGQ+1NQMUA" rel="sponsored nofollow noopener" target="_blank">青色申告承認申請書も作成できる！【マネーフォワード クラウド開業届】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGV63+2DQFW2+4JGQ+1NQMUA" alt=""> <span class="pr">PR</span></td><td data-label="弥生のかんたん開業届"><!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+3B2PRM+35XE+HZPWI" rel="sponsored nofollow noopener" target="_blank">開業届作成するなら【弥生のかんたん開業届】</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGV63+3B2PRM+35XE+HZPWI" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
           <caption>出典：各社の公式サイトと公式ヘルプ(2026年11月27日確認。出典は参考文献)。弥生の電子提出は、公式のページで対応の記載を確認できなかったという意味で、「できない」と断定するものではありません。</caption>
         </table>
@@ -327,42 +366,92 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>マネーフォワードは、2026年11月25日に、国税庁のAI-OCR様式に合わせた変更を行ったと、公式のお知らせにあります。このとき、控え様式の出力は終了しています。弥生は、マイナンバーカードがなくても書類を作れると、公式のFAQに書かれています。ただし、電子で出せるかどうかとは別の話です。</p>
 
       <h3>各社の紹介</h3>
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>著者が使った</span><span>無料</span><span>スマホ・PCで電子提出</span></div>
+        <p class="svc-co">freee株式会社</p>
         <h3>freee開業</h3>
-        <ul>
-          <li>開業届、青色申告承認申請書など5種類の書類と控えを作れる。登録から提出まで無料と、公式に書かれている</li>
-          <li>提出方法は、スマホで電子申請、PCで電子申請、税務署で提出、郵送の4つ</li>
-          <li>著者が実際に使って、開業届と青色申告承認申請書をスマホから電子提出した</li>
-        </ul>
-        <p class="cta-line">公式サイト：<a href="https://www.freee.co.jp/personal-business/opening/" target="_blank" rel="noopener">freee開業 公式サイト</a></p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>開業届、青色申告承認申請書など5種類の書類と控えを作れる。登録から提出まで無料と、公式に書かれている</li>
+                <li>提出方法は、スマホで電子申請、PCで電子申請、税務署で提出、郵送の4つ</li>
+                <li>著者が実際に使って、開業届と青色申告承認申請書をスマホから電子提出した</li>
+              </ul>
+              <p class="svc-d">2026年11月27日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.freee.co.jp/personal-business/opening/" target="_blank" rel="noopener">freee開業 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>作れる書類</th><td>5種類と控え</td></tr>
+          <tr><th>電子提出</th><td>スマホ、PC</td></tr>
+          <tr><th>紙で出す</th><td>税務署に持参、郵送</td></tr>
+          <tr><th>会計ソフト</th><td>freee会計</td></tr>
+        </table>
         <p class="src">出典：<a href="https://www.freee.co.jp/personal-business/opening/" target="_blank" rel="noopener">freee開業 公式サイト</a>(2026年11月27日確認)。</p>
       </div>
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>0円</span><span>スマホで電子提出</span><span>5種類の書類</span></div>
+        <p class="svc-co">株式会社マネーフォワード</p>
         <h3>マネーフォワード クラウド開業届</h3>
-        <ul>
-          <li>開業届、青色申告承認申請書など5種類の書類を作れる。登録から書類の作成まで完全無料と、公式に書かれている</li>
-          <li>電子申告は、スマホで、MF クラウド確定申告アプリから行う(公式で「おすすめ」)</li>
-          <li>著者は使っていないため、使い勝手の評価は書かない</li>
-        </ul>
-        <p class="cta-line">公式サイト：<!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+2DQFW2+4JGQ+1NQMUA" rel="sponsored nofollow noopener" target="_blank">青色申告承認申請書も作成できる！【マネーフォワード クラウド開業届】</a><span class="nw">(広告)</span><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGV63+2DQFW2+4JGQ+1NQMUA" alt=""></p>
-        <!-- A8.net:マネーフォワード クラウド開業届 バナー 300×250 素材ID 007(提携済み)。a8mat の値とバナーは変更しないこと -->
-        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+2DQFW2+4JGQ+1NKUI9" rel="sponsored nofollow noopener" target="_blank">
+        <div class="svc-top">
+          <!-- A8.net:マネーフォワード クラウド開業届 バナー 300×250 素材ID 007(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+2DQFW2+4JGQ+1NKUI9" rel="sponsored nofollow noopener" target="_blank">
 <img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261127371144&wid=001&eno=01&mid=s00000021185010007000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGV63+2DQFW2+4JGQ+1NKUI9" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>開業届、青色申告承認申請書など5種類の書類を作れる。登録から書類の作成まで完全無料と、公式に書かれている</li>
+                <li>電子申告は、スマホで、MF クラウド確定申告アプリから行う(公式で「おすすめ」)</li>
+                <li>著者は使っていないため、使い勝手の評価は書かない</li>
+              </ul>
+              <p class="svc-d">2026年11月27日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net: a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+2DQFW2+4JGQ+1NQMUA" rel="sponsored nofollow noopener" target="_blank">青色申告承認申請書も作成できる！【マネーフォワード クラウド開業届】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGV63+2DQFW2+4JGQ+1NQMUA" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>作れる書類</th><td>5種類(控えの出力は2026年11月25日に終了)</td></tr>
+          <tr><th>電子提出</th><td>スマホ(MF クラウド確定申告アプリ)</td></tr>
+          <tr><th>紙で出す</th><td>税務署に持参、郵送</td></tr>
+          <tr><th>会計ソフト</th><td>MF クラウド確定申告</td></tr>
+        </table>
         <p class="src">出典：<a href="https://biz.moneyforward.com/starting-business/" target="_blank" rel="noopener">マネーフォワード クラウド開業届 公式サイト</a>(2026年11月27日確認)。</p>
       </div>
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>無料</span><span>印刷して持参か郵送</span><span>マイナンバーカードなしで作成可</span></div>
+        <p class="svc-co">弥生株式会社</p>
         <h3>弥生のかんたん開業届(弥生 起業・開業ナビ)</h3>
-        <ul>
-          <li>開業届など5種類の書類を作れる。印刷して税務署へ提出できる状態になるまで、すべて無料と、公式に書かれている</li>
-          <li>提出は、PDFを窓口に持参するか、業務センターへ郵送する。電子提出への対応は、公式で確認できなかった</li>
-          <li>著者は使っていないため、使い勝手の評価は書かない</li>
-        </ul>
-        <p class="cta-line">公式サイト：<!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+3B2PRM+35XE+HZPWI" rel="sponsored nofollow noopener" target="_blank">開業届作成するなら【弥生のかんたん開業届】</a><span class="nw">(広告)</span><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGV63+3B2PRM+35XE+HZPWI" alt=""></p>
-        <!-- A8.net:弥生のかんたん開業届 バナー 300×250 素材ID 008(提携済み)。a8mat の値とバナーは変更しないこと -->
-        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+3B2PRM+35XE+HWPVL" rel="sponsored nofollow noopener" target="_blank">
+        <div class="svc-top">
+          <!-- A8.net:弥生のかんたん開業届 バナー 300×250 素材ID 008(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+3B2PRM+35XE+HWPVL" rel="sponsored nofollow noopener" target="_blank">
 <img border="0" width="300" height="250" alt="" src="https://www27.a8.net/svt/bgt?aid=261127371200&wid=001&eno=01&mid=s00000014765003008000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGV63+3B2PRM+35XE+HWPVL" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>開業届など5種類の書類を作れる。印刷して税務署へ提出できる状態になるまで、すべて無料と、公式に書かれている</li>
+                <li>提出は、PDFを窓口に持参するか、業務センターへ郵送する。電子提出への対応は、公式で確認できなかった</li>
+                <li>著者は使っていないため、使い勝手の評価は書かない</li>
+              </ul>
+              <p class="svc-d">2026年11月27日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net: a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV63+3B2PRM+35XE+HZPWI" rel="sponsored nofollow noopener" target="_blank">開業届作成するなら【弥生のかんたん開業届】</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGV63+3B2PRM+35XE+HZPWI" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>作れる書類</th><td>5種類(インボイス登録申請書は作れない)</td></tr>
+          <tr><th>電子提出</th><td>公式で確認できず(「できない」と断定するものではない)</td></tr>
+          <tr><th>紙で出す</th><td>PDFを印刷して窓口に持参、業務センターへ郵送</td></tr>
+          <tr><th>会計ソフト</th><td>やよいの青色申告／白色申告 オンライン</td></tr>
+        </table>
         <p class="src">出典：<a href="https://www.yayoi-kk.co.jp/kigyo/starting/" target="_blank" rel="noopener">弥生 起業・開業ナビ 公式サイト</a>(2026年11月27日確認)。</p>
       </div>
 

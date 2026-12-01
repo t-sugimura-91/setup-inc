@@ -120,6 +120,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .bnr{margin:0 0 18px; line-height:0;}
   .bnr img{max-width:100%; height:auto;}
   .bnr .bnr-pr{display:block; max-width:100%; margin:0 0 6px; text-align:left; line-height:1;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .bnr .bnr-note{margin:8px 0 0; line-height:1.7; font-size:13.5px; color:var(--muted); max-width:300px;}
   .bnr-row{display:flex; flex-wrap:wrap; gap:8px 20px; margin:0 0 1.8em;}
   .bnr-row .bnr{margin:0;}
@@ -263,7 +301,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <table>
           <thead><tr><th>項目</th><th>freee</th><th>マネーフォワード</th><th>弥生</th></tr></thead>
           <tbody>
-            <tr><th>公式サイト</th><td data-label="freee"><a href="https://www.freee.co.jp/personal-business/accounting/" target="_blank" rel="noopener">freee公式</a></td><td data-label="マネーフォワード"><a href="https://biz.moneyforward.com/tax_return/" target="_blank" rel="noopener">マネーフォワード公式</a></td><td data-label="弥生"><!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGV61+8AA6UQ+35XE+5YJRM" rel="sponsored nofollow noopener" target="_blank">やよいの青色申告オンライン</a><span class="nw">(広告)</span><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGV61+8AA6UQ+35XE+5YJRM" alt=""></td></tr>
+            <tr><th>公式サイト</th><td data-label="freee"><a href="https://www.freee.co.jp/personal-business/accounting/" target="_blank" rel="noopener">freee公式</a></td><td data-label="マネーフォワード"><a href="https://biz.moneyforward.com/tax_return/" target="_blank" rel="noopener">マネーフォワード公式</a></td><td data-label="弥生"><!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGV61+8AA6UQ+35XE+5YJRM" rel="sponsored nofollow noopener" target="_blank">やよいの青色申告オンライン</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGV61+8AA6UQ+35XE+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
             <tr><th>申告書とe-Tax</th><td data-label="freee">確定申告書と青色申告決算書は全プラン。Web・アプリともe-Tax対応</td><td data-label="マネーフォワード">青色・白色の作成と電子申告は全プラン。アプリで電子申告するには、マイナンバーカードと対応スマホが必要</td><td data-label="弥生">全プランで申告書作成とe-Tax</td></tr>
             <tr><th>電子帳簿</th><td data-label="freee">電子帳簿保存機能は全プラン</td><td data-label="マネーフォワード">電子申告、優良電子帳簿への対応とも全プラン</td><td data-label="弥生">優良な電子帳簿に対応(JIIMA認証 106800-00)。2027年分からの75万円控除の「優良な電子帳簿」に対応と、公式が説明</td></tr>
             <tr><th>銀行・カード連携</th><td data-label="freee">全プランで明細を自動取得。1,000以上の対応口座・サービス。2024年7月以降の新規・更新の個人プランは、銀行口座の同期が20口座まで(カード等は21以上も可)</td><td data-label="マネーフォワード">銀行・クレジット明細の自動取込は全プラン</td><td data-label="弥生">明細を自動取得し、AIが仕訳。金融機関1,100件以上、連携サービス2,500件以上(2026年6月時点)</td></tr>
@@ -386,39 +424,89 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
       <p>3社とも、割合を設定すると仕訳が自動でできる点は同じです。違いは、設定する場所と、設定できる科目の範囲です。マネーフォワードは、年に1回まとめて仕訳を作る流れです。</p>
       <h3>各社の特徴(公式の記載から)</h3>
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>著者が使っている</span><span>申告書とe-Taxは全プラン</span><span>消費税申告はスタンダード以上</span></div>
+        <p class="svc-co">freee株式会社</p>
         <h3>freee会計(個人向け)</h3>
-        <ul>
-          <li>確定申告書と青色申告決算書は全プランで作れ、e-Taxに対応している</li>
-          <li>プレミアムは電話と乗換代行が付く</li>
-          <li>著者が使っているのは、スタンダードプラン(2026年11月から)</li>
-        </ul>
-        <p class="cta-line">公式サイト：<a href="https://www.freee.co.jp/personal-business/accounting/" target="_blank" rel="noopener">freee会計 公式サイト</a></p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>確定申告書と青色申告決算書は全プランで作れ、e-Taxに対応している</li>
+                <li>プレミアムは電話と乗換代行が付く</li>
+                <li>著者が使っているのは、スタンダードプラン(2026年11月から)</li>
+              </ul>
+              <p class="svc-d">2026年11月27日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.freee.co.jp/personal-business/accounting/" target="_blank" rel="noopener">freee会計 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>年払い(税抜)</th><td>スターター 11,760円、スタンダード 23,760円、プレミアム 39,800円</td></tr>
+          <tr><th>消費税申告</th><td>スタンダード以上</td></tr>
+          <tr><th>サポート</th><td>全プランでチャット・メール。スタンダード以上は優先対応。プレミアムは電話と乗換代行</td></tr>
+          <tr><th>無料体験</th><td>FAQは「最大一ヶ月間」、登録欄は「今なら30日間無料」、ヘルプは「一定期間」と、記載が分かれる。カード登録不要。お試し中は確定申告書を出力できない</td></tr>
+        </table>
         <p class="src">出典：<a href="https://www.freee.co.jp/personal-business/accounting/" target="_blank" rel="noopener">freee公式サイト</a>(2026年11月27日確認)。</p>
       </div>
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>2026年12月1日に料金改定</span><span>Web・アプリでe-Tax対応</span><span>無料トライアル1ヶ月</span></div>
+        <p class="svc-co">株式会社マネーフォワード</p>
         <h3>マネーフォワード クラウド確定申告</h3>
-        <ul>
-          <li>2026年12月1日に料金を改定する。ミニは年払い10,800円が据え置き(月払いは1,280円→1,680円)、パーソナルとプラスは上がる</li>
-          <li>無料トライアルは1ヶ月で、有料契約歴があると使えない</li>
-          <li>著者は使っていないため、使い勝手の評価は書かない</li>
-        </ul>
-        <p class="cta-line">公式サイト：<!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGV61+8TXHTE+4JGQ+BX3J6" rel="sponsored nofollow noopener" target="_blank">自動化でカンタンに書類作成 マネーフォワード クラウド確定申告</a><span class="nw">(広告)</span><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGV61+8TXHTE+4JGQ+BX3J6" alt=""></p>
-        <!-- A8.net:マネーフォワード クラウド確定申告 バナー 300×250 素材ID 050(提携済み)。a8mat の値とバナーは変更しないこと -->
-        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV61+8TXHTE+4JGQ+C7DWH" rel="sponsored nofollow noopener" target="_blank">
+        <div class="svc-top">
+          <!-- A8.net:マネーフォワード クラウド確定申告 バナー 300×250 素材ID 050(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV61+8TXHTE+4JGQ+C7DWH" rel="sponsored nofollow noopener" target="_blank">
 <img border="0" width="300" height="250" alt="" src="https://www22.a8.net/svt/bgt?aid=261127369534&wid=001&eno=01&mid=s00000021185002050000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGV61+8TXHTE+4JGQ+C7DWH" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>2026年12月1日に料金を改定した。ミニは年払い10,800円が据え置き(月払いは1,280円→1,680円)、パーソナルとプラスは上がる</li>
+                <li>無料トライアルは1ヶ月で、有料契約歴があると使えない</li>
+                <li>著者は使っていないため、使い勝手の評価は書かない</li>
+              </ul>
+              <p class="svc-d">2026年11月27日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net: a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV61+8TXHTE+4JGQ+BX3J6" rel="sponsored nofollow noopener" target="_blank">自動化でカンタンに書類作成 マネーフォワード クラウド確定申告</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGV61+8TXHTE+4JGQ+BX3J6" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>年払い(税抜)</th><td>2026年12月1日から：ミニ 10,800円、パーソナル 22,560円、プラス 38,160円</td></tr>
+          <tr><th>消費税申告</th><td>パーソナル以上(ミニは不可)</td></tr>
+          <tr><th>サポート</th><td>メール・チャットは全プラン。電話はプラスのみ</td></tr>
+          <tr><th>無料体験</th><td>1ヶ月。1事業者1回で、有料契約歴があると不可。自動で有料には移らない。カード不要。申告書のプレビュー・出力・提出はできない</td></tr>
+        </table>
         <p class="src">出典：<a href="https://biz.moneyforward.com/tax_return/" target="_blank" rel="noopener">マネーフォワード クラウド確定申告 公式サイト</a>(2026年11月27日確認)。</p>
       </div>
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>初年度0円のキャンペーン(条件あり)</span><span>消費税申告は全プラン</span><span>無料体験は最大2か月</span></div>
+        <p class="svc-co">弥生株式会社</p>
         <h3>やよいの青色申告 オンライン</h3>
-        <ul>
-          <li>2027年3月15日までの申込で、セルフとベーシックは初年度0円(条件あり)</li>
-          <li>消費税申告は全プランで、サポートの違いでプランが分かれる</li>
-          <li>著者は使っていないため、使い勝手の評価は書かない</li>
-        </ul>
-        <p class="cta-line">公式サイト：<!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGV61+8AA6UQ+35XE+5YJRM" rel="sponsored nofollow noopener" target="_blank">やよいの青色申告オンライン</a><span class="nw">(広告)</span><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGV61+8AA6UQ+35XE+5YJRM" alt=""></p>
-        <!-- バナーなし:弥生の青色申告のバナーは17種すべて「シェアNo.1」入りで、出典の調査対象(クラウド会計ソフト)と表示(申告ソフト)が食い違い、0023の本文で順位表記を使わないとしているため、審査部の判定(2026-12-01)で載せない -->
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>2027年3月15日までの申込で、セルフとベーシックは初年度0円(条件あり。3章)</li>
+                <li>消費税申告は全プランで、サポートの違いでプランが分かれる</li>
+                <li>著者は使っていないため、使い勝手の評価は書かない</li>
+              </ul>
+              <p class="svc-d">2026年11月27日に公式サイトで確認(キャンペーンの期限と条件は2026年12月1日に確認)</p>
+            </div>
+            <!-- A8.net: a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGV61+8AA6UQ+35XE+5YJRM" rel="sponsored nofollow noopener" target="_blank">やよいの青色申告オンライン</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGV61+8AA6UQ+35XE+5YJRM" alt=""></p>
+            <!-- バナーなし:弥生の青色申告のバナーは17種すべて「シェアNo.1」入りで、出典の調査対象(クラウド会計ソフト)と表示(申告ソフト)が食い違い、0023の本文で順位表記を使わないとしているため、審査部の判定(2026-12-01)で載せない -->
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>通常の年額(税抜)</th><td>セルフ 11,800円、ベーシック 22,800円、トータル 39,600円(初年度の優遇は3章)</td></tr>
+          <tr><th>消費税申告</th><td>全プラン</td></tr>
+          <tr><th>サポート</th><td>セルフはWebFAQ。ベーシックは電話(期間中10回)・メール・チャット。トータルは仕訳・経理・申告の相談も</td></tr>
+          <tr><th>無料体験</th><td>最大2か月。決算・申告の機能は使えない</td></tr>
+        </table>
         <p class="src">出典：<a href="https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/" target="_blank" rel="noopener">やよいの青色申告 オンライン 公式サイト</a>(2026年11月27日確認)、<a href="https://www.yayoi-kk.co.jp/shinkoku/aoiroshinkoku/price/" target="_blank" rel="noopener">料金プランの「初年度無償キャンペーン」</a>(期限と条件。2026年12月1日確認)。</p>
       </div>
 
