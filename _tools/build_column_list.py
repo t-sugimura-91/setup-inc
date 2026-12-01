@@ -154,8 +154,8 @@ def build(template, pages, cur):
         s = s.replace("</style>", CSS.lstrip("\n") + "</style>", 1)
     if cur > 1:
         suffix = "(%dページ目)" % cur
-        s = re.sub(r"<title>コラム｜SET UP</title>", "<title>コラム%s｜SET UP</title>" % suffix, s, count=1)
-        s = re.sub(r'(<meta property="og:title" content=")コラム｜SET UP(">)', r"\1コラム%s｜SET UP\2" % suffix, s, count=1)
+        s = re.sub(r"<title>広告運用・LP・開業の実務コラム｜SET UP</title>", "<title>広告運用・LP・開業の実務コラム%s｜SET UP</title>" % suffix, s, count=1)
+        s = re.sub(r'(<meta property="og:title" content=")広告運用・LP・開業の実務コラム｜SET UP(">)', r"\g<1>広告運用・LP・開業の実務コラム%s｜SET UP\2" % suffix, s, count=1)
         s = re.sub(r'(<meta (?:name|property)="(?:og:)?description" content="[^"]*?)(">)', r"\1%s\2" % suffix, s)
         s = s.replace('<p class="label">新着記事</p>', '<p class="label">新着記事 %d / %dページ</p>' % (cur, total), 1)
         s = rewrite_paths(s, "../../")
