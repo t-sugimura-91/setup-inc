@@ -119,6 +119,46 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .eyecatch svg, .eyecatch img{display:block; width:100%; height:auto;}
   .bnr{margin:0 0 18px; line-height:0;}
   .bnr img{max-width:100%; height:auto;}
+  .bnr .bnr-pr{display:block; max-width:100%; margin:0 0 6px; text-align:left; line-height:1;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
+  .bnr .bnr-note{margin:8px 0 0; line-height:1.7; font-size:13.5px; color:var(--muted); max-width:300px;}
   .btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.04em; padding:12px 26px; border-radius:2px;}
   .btn:hover{background:var(--navy-lift);}
   .btn::after{content:" →";}
@@ -299,7 +339,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>Fintoカード後払い<br><small class="tlink"><a href="https://finto.jp/bpsp" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="手数料率">2.5%(税抜)。利用開始月は2.2%(税抜)で、「今ならCP期間中」とあるが期限の記載なし</td><td data-label="最低手数料">1,400円を下回ると一律1,400円(税込・税抜の記載なし)</td><td data-label="初期費用・月額">0円</td></tr>
             <tr><th>INVOYカード払い<br><small class="tlink"><a href="https://go.invoy.jp/lp/settlement/pay/" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="手数料率">3%(「消費税は非課税」)。月200万円以上は個別のキャンペーン案内(条件は非公開)</td><td data-label="最低手数料">1万円未満は一律300円</td><td data-label="初期費用・月額">無料</td></tr>
             <tr><th>マネーフォワード 請求書カード払い<br><small class="tlink"><a href="https://mfkessai.co.jp/invoice-card-pay/top" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="手数料率">2.7%(税別)。月200万円以上は低い料率を案内できる場合あり</td><td data-label="最低手数料">10万円以下は一律3,000円(税別)</td><td data-label="初期費用・月額">無料</td></tr>
-            <tr><th>ラボル カード払い<br><small class="tlink"><!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLI+987WC2+40JM+1NJRXE" rel="sponsored nofollow noopener" target="_blank">【labol(ラボル) カード払い】</a><span class="nw">(広告)</span><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BGTLI+987WC2+40JM+1NJRXE" alt=""></small></th><td data-label="手数料率">Visa・Mastercardは3%、JCBは3.5%(税込)</td><td data-label="最低手数料">11,000円未満は一律360円(税込)。振込手数料なし</td><td data-label="初期費用・月額">無料(法人向けLP)</td></tr>
+            <tr><th>ラボル カード払い<br><small class="tlink"><!-- A8.net: a8mat の値は変更しないこと --><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLI+987WC2+40JM+1NJRXE" rel="sponsored nofollow noopener" target="_blank">【labol(ラボル) カード払い】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BGTLI+987WC2+40JM+1NJRXE" alt=""> <span class="pr">PR</span></small></th><td data-label="手数料率">Visa・Mastercardは3%、JCBは3.5%(税込)</td><td data-label="最低手数料">11,000円未満は一律360円(税込)。振込手数料なし</td><td data-label="初期費用・月額">無料(法人向けLP)</td></tr>
             <tr><th>三井住友カード 請求書カード払い<br><small class="tlink"><a href="https://www.smbc-card.com/hojin/service/shiharaidaiko.jsp" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="手数料率">3%(非課税の明記はキャンペーンページ)。新規登録で期間中何度でも1.95%(2026年10月13日〜2027年1月31日23:59。他社カードでも対象)</td><td data-label="最低手数料">1万円未満は一律300円(法人ページ)。キャンペーンページは「手数料が300円未満なら最低手数料300円」</td><td data-label="初期費用・月額">無料</td></tr>
             <tr><th>freee 請求書カード払い<br><small class="tlink"><a href="https://www.freee.co.jp/card/invoice-payment/" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="手数料率">3.0%(非課税)</td><td data-label="最低手数料">1回1,500円</td><td data-label="初期費用・月額">公式で確認できなかった(手数料「のみ」という記載はある)</td></tr>
             <tr><th>請求書カード払い byGMO<br><small class="tlink"><a href="https://www.gmo-pg.com/service/invoicecardpay/" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="手数料率">3.0%(3.0%部分の非課税は、GMOのページに記載なし。freeeのページにはあり)</td><td data-label="最低手数料">最低1,500円(非課税)</td><td data-label="初期費用・月額">無料</td></tr>
@@ -366,83 +406,231 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h3>各社の特徴(公式の記載から)</h3>
       <p>表に入りきらない特徴を、会社ごとに、一言ずつ足します。評価ではなく、公式に書かれていることの要点です。</p>
 
-      <div class="pick">
-        <h3>Fintoカード後払い(トラボックス株式会社)</h3>
-        <ul>
-          <li>通常2.5%(税抜)。利用開始月は2.2%(税抜)で、期限の記載はありません</li>
-          <li>初期費用・月額は0円です</li>
-          <li>対象外の支払いが細かく書かれています(税金、給与、ローン返済、保険料など)。申し込む前に確認してください</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>手数料は通常2.5%(税抜)</span><span>初期費用・月額は0円</span><span>対象外の支払いあり(税金、給与など)</span></div>
+        <p class="svc-co">トラボックス株式会社</p>
+        <h3>Fintoカード後払い</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>通常2.5%(税抜)。利用開始月は2.2%(税抜)で、期限の記載はありません</li>
+                <li>初期費用・月額は0円です</li>
+                <li>対象外の支払いが細かく書かれています(税金、給与、ローン返済、保険料など)。申し込む前に確認してください</li>
+              </ul>
+              <p class="svc-d">2026年11月25日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://finto.jp/bpsp" target="_blank" rel="noopener">Fintoカード後払い 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>手数料率</th><td>2.5%(税抜)。利用開始月は2.2%(税抜)で、「今ならCP期間中」とあるが期限の記載なし</td></tr>
+          <tr><th>最低手数料</th><td>1,400円を下回ると一律1,400円(税込・税抜の記載なし)</td></tr>
+          <tr><th>初期費用・月額</th><td>0円</td></tr>
+          <tr><th>振込のスピード</th><td>LP「最短当日利用、翌日振込」。FAQ「平日16時までの申請なら最短当日中に振り込み」(土日祝・休業日を除く)。公式ページ内で記載が異なる(申込画面で確認)。特急料金の記載なし</td></tr>
+          <tr><th>使える人</th><td>法人・個人事業主。請求書の宛名と登録名義をそろえる</td></tr>
+        </table>
         <p class="src">出典：<a href="https://finto.jp/bpsp" target="_blank" rel="noopener">Finto公式サイト</a>、FAQ(2026年11月25日確認、第11節)。</p>
       </div>
 
-      <div class="pick">
-        <h3>INVOYカード払い(FINUX株式会社)</h3>
-        <ul>
-          <li>振込の指定日を、最長30日後まで選べると書かれています</li>
-          <li>インボイス対応の書類(領収書など)は発行されません。カードの支払い履歴は、CSVで出せます</li>
-          <li>楽天カード、PayPayカード、ビューカードは使えない可能性があると書かれています</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>手数料3%(「消費税は非課税」と記載)</span><span>1万円未満は一律300円</span><span>振込の指定日は最長30日後まで</span></div>
+        <p class="svc-co">FINUX株式会社</p>
+        <h3>INVOYカード払い</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>振込の指定日を、最長30日後まで選べると書かれています</li>
+                <li>インボイス対応の書類(領収書など)は発行されません。カードの支払い履歴は、CSVで出せます</li>
+                <li>楽天カード、PayPayカード、ビューカードは使えない可能性があると書かれています</li>
+              </ul>
+              <p class="svc-d">2026年11月25日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://go.invoy.jp/lp/settlement/pay/" target="_blank" rel="noopener">INVOYカード払い 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>手数料率</th><td>3%(「消費税は非課税」)。月200万円以上は個別のキャンペーン案内(条件は非公開)</td></tr>
+          <tr><th>最低手数料</th><td>1万円未満は一律300円</td></tr>
+          <tr><th>初期費用・月額</th><td>無料</td></tr>
+          <tr><th>振込のスピード</th><td>LP「最短10分で振込」「最短当日を指定」。FAQ「カード決済から2営業日以内」。公式ページ内で記載が異なる(申込画面で確認)。最長30日後まで指定できる。特急料金の記載なし</td></tr>
+          <tr><th>使える人</th><td>法人・個人事業主(「事業者向けサービス」)</td></tr>
+        </table>
         <p class="src">出典：<a href="https://go.invoy.jp/lp/settlement/pay/" target="_blank" rel="noopener">INVOY公式サイト</a>、サポートページ(2026年11月25日確認、第11節)。上限、振込の速さは、公式ページ内で記載が異なります。</p>
       </div>
 
-      <div class="pick">
-        <h3>マネーフォワード 請求書カード払い(マネーフォワードケッサイ株式会社)</h3>
-        <ul>
-          <li>振込日は5日、10日、15日、20日、25日、末日の月6回に固定で、申込期限は各3営業日前です</li>
-          <li>個人事業主が使える場合、支払えるのは「法人へのお支払いのみ」です。個人事業主が発行した請求書は、支払う側が法人のときだけ払えます</li>
-          <li>否決になった理由は開示しない、と書かれています</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>手数料2.7%(税別)</span><span>振込日は月6回の固定</span><span>個人事業主は「法人へのお支払いのみ」</span></div>
+        <p class="svc-co">マネーフォワードケッサイ株式会社</p>
+        <h3>マネーフォワード 請求書カード払い</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>振込日は5日、10日、15日、20日、25日、末日の月6回に固定で、申込期限は各3営業日前です</li>
+                <li>個人事業主が使える場合、支払えるのは「法人へのお支払いのみ」です。個人事業主が発行した請求書は、支払う側が法人のときだけ払えます</li>
+                <li>否決になった理由は開示しない、と書かれています</li>
+              </ul>
+              <p class="svc-d">2026年11月25日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://mfkessai.co.jp/invoice-card-pay/top" target="_blank" rel="noopener">マネーフォワード 請求書カード払い 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>手数料率</th><td>2.7%(税別)。月200万円以上は低い料率を案内できる場合あり</td></tr>
+          <tr><th>最低手数料</th><td>10万円以下は一律3,000円(税別)</td></tr>
+          <tr><th>初期費用・月額</th><td>無料</td></tr>
+          <tr><th>振込のスピード</th><td>振込日は5日、10日、15日、20日、25日、末日に固定。申込期限は各3営業日前。LPの最短日の表示は、公式で確認できなかった</td></tr>
+          <tr><th>使える人</th><td>法人・個人事業主。個人事業主は「法人へのお支払いのみ」</td></tr>
+        </table>
         <p class="src">出典：<a href="https://mfkessai.co.jp/invoice-card-pay/top" target="_blank" rel="noopener">マネーフォワードケッサイ公式サイト</a>、FAQ(2026年11月25日確認、第11節)。</p>
       </div>
 
-      <div class="pick">
-        <h3>ラボル カード払い(株式会社ラボル)</h3>
-        <ul>
-          <li>振込手数料はかかりません。1円から使えると書かれています</li>
-          <li>営業時間内なら最短60分で審査が完了し、その後は24時間365日の即時振込です。審査そのものは24時間365日ではありません</li>
-          <li>法人向けでは、最初の会員登録ができるのは現任取締役のみです</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>Visa・Mastercardは3%、JCBは3.5%(税込)</span><span>振込手数料なし</span><span>営業時間内に審査が最短60分</span></div>
+        <p class="svc-co">株式会社ラボル</p>
+        <h3>ラボル カード払い</h3>
+        <div class="svc-top">
+          <!-- A8.net:ラボル バナー 300×250 素材ID 003(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLI+987WC2+40JM+1NJZN5" rel="sponsored nofollow noopener" target="_blank">
+<img border="0" width="300" height="250" alt="" src="https://www25.a8.net/svt/bgt?aid=261125334558&wid=001&eno=01&mid=s00000018733010003000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGTLI+987WC2+40JM+1NJZN5" alt="">
+<p class="bnr-note">バナーの『最短60分で振込完了』は同社の広告での表示で、本記事では、営業時間内に審査が最短60分で完了したあとの即時振込(審査そのものは24時間365日ではない)と、公式の記載どおりに書いています。手数料は、Visa・Mastercardが3%、JCBが3.5%で、11,000円未満は一律360円です(税込)。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>振込手数料はかかりません。1円から使えると書かれています</li>
+                <li>営業時間内なら最短60分で審査が完了し、その後は24時間365日の即時振込です。審査そのものは24時間365日ではありません</li>
+                <li>法人向けでは、最初の会員登録ができるのは現任取締役のみです</li>
+              </ul>
+              <p class="svc-d">2026年11月25日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net: a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLI+987WC2+40JM+1NJK7M" rel="sponsored nofollow noopener" target="_blank">銀行振込など現金が必要な支払いをお持ちのカードで決済 【ラボル カード払い】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGTLI+987WC2+40JM+1NJK7M" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>手数料率</th><td>Visa・Mastercardは3%、JCBは3.5%(税込)</td></tr>
+          <tr><th>最低手数料</th><td>11,000円未満は一律360円(税込)。振込手数料なし</td></tr>
+          <tr><th>初期費用・月額</th><td>無料(法人向けLP)</td></tr>
+          <tr><th>振込のスピード</th><td>営業時間内なら最短60分で審査が完了し、その後は24時間365日の即時振込。審査そのものは24時間365日ではない。土日祝も審査・入金できる</td></tr>
+          <tr><th>使える人</th><td>個人向けLPは「フリーランス・中小企業向け」と書かれている。法人向けは、最初の会員登録を現任取締役のみが行える。個人はフリーランス・個人事業主の確認書類を求められる場合がある</td></tr>
+        </table>
         <p class="src">出典：<a href="https://labol.co.jp/lp/bpsp" target="_blank" rel="noopener">ラボル公式サイト</a>(2026年11月25日確認、第11節)。</p>
-        <!-- A8.net: a8mat の値は変更しないこと -->
-        <p class="src"><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLI+987WC2+40JM+1NJK7M" rel="sponsored nofollow noopener" target="_blank">銀行振込など現金が必要な支払いをお持ちのカードで決済 【ラボル カード払い】</a>(広告)<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGTLI+987WC2+40JM+1NJK7M" alt=""></p>
       </div>
 
-      <div class="pick">
-        <h3>三井住友カード 請求書カード払い(提供：株式会社インフキュリオン、三井住友カードは取次)</h3>
-        <ul>
-          <li>新規登録のキャンペーンは、期間中何度でも1.95%で、他社カードでも対象と書かれています</li>
-          <li>個人(個人事業主を含む)への支払いは不可と書かれています</li>
-          <li>サービスの提供は株式会社インフキュリオンで、三井住友カードは取次です。申込の窓口と規約を確認してください</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>通常3%</span><span>新規登録は期間中1.95%(2027年1月31日まで)</span><span>個人(個人事業主を含む)への支払いは不可</span></div>
+        <p class="svc-co">提供：株式会社インフキュリオン、三井住友カードは取次</p>
+        <h3>三井住友カード 請求書カード払い</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>新規登録のキャンペーンは、期間中何度でも1.95%で、他社カードでも対象と書かれています</li>
+                <li>個人(個人事業主を含む)への支払いは不可と書かれています</li>
+                <li>サービスの提供は株式会社インフキュリオンで、三井住友カードは取次です。申込の窓口と規約を確認してください</li>
+              </ul>
+              <p class="svc-d">2026年11月25日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.smbc-card.com/hojin/service/shiharaidaiko.jsp" target="_blank" rel="noopener">三井住友カード 請求書カード払い 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>手数料率</th><td>3%(非課税の明記はキャンペーンページ)。新規登録で期間中何度でも1.95%(2026年10月13日〜2027年1月31日23:59。他社カードでも対象)</td></tr>
+          <tr><th>最低手数料</th><td>1万円未満は一律300円(法人ページ)。キャンペーンページは「手数料が300円未満なら最低手数料300円」</td></tr>
+          <tr><th>初期費用・月額</th><td>無料</td></tr>
+          <tr><th>振込のスピード</th><td>「最短即日」。FAQ「カード決済から最短即日〜3営業日以内」。指定日の振込も可</td></tr>
+          <tr><th>使える人</th><td>法人ページは同社の法人カードで利用できると書く。キャンペーンページは個人事業主も可(顔写真付きの身分証)。社会保険料・労働保険料の支払いは法人のみ。法人ページとキャンペーンページで記載が異なる(申込画面で確認)</td></tr>
+        </table>
         <p class="src">公式サイト：<a href="https://www.smbc-card.com/hojin/service/shiharaidaiko.jsp" target="_blank" rel="noopener">三井住友カード(法人ページ)</a>、<a href="https://www.smbc-card.com/camp/seikyusyobarai/index.html" target="_blank" rel="noopener">キャンペーンページ</a>(2026年11月25日確認)</p>
       </div>
 
-      <div class="pick">
-        <h3>freee 請求書カード払い(基盤：GMOペイメントゲートウェイ)</h3>
-        <ul>
-          <li>freeeとは別に、GMOペイメントゲートウェイのアカウントが必要です</li>
-          <li>freeeカード Unlimited などでは決済できない場合があります</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>手数料3.0%(非課税)</span><span>最低手数料は1回1,500円</span><span>freeeとは別にGMOのアカウントが必要</span></div>
+        <p class="svc-co">基盤：GMOペイメントゲートウェイ</p>
+        <h3>freee 請求書カード払い</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>freeeとは別に、GMOペイメントゲートウェイのアカウントが必要です</li>
+                <li>freeeカード Unlimited などでは決済できない場合があります</li>
+              </ul>
+              <p class="svc-d">2026年11月25日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.freee.co.jp/card/invoice-payment/" target="_blank" rel="noopener">freee 請求書カード払い 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>手数料率</th><td>3.0%(非課税)</td></tr>
+          <tr><th>最低手数料</th><td>1回1,500円</td></tr>
+          <tr><th>初期費用・月額</th><td>公式で確認できなかった(手数料「のみ」という記載はある)</td></tr>
+          <tr><th>振込のスピード</th><td>最短で登録当日。審査の状況で翌営業日以降</td></tr>
+          <tr><th>使える人</th><td>インボイス登録番号があれば、法人・個人事業主を問わない。freeeとは別に、GMOペイメントゲートウェイのアカウントが必要</td></tr>
+        </table>
         <p class="src">公式サイト：<a href="https://www.freee.co.jp/card/invoice-payment/" target="_blank" rel="noopener">freee 請求書カード払い</a>(2026年11月25日確認)。byGMOと同じ基盤です。</p>
       </div>
 
-      <div class="pick">
-        <h3>請求書カード払い byGMO(GMOペイメントゲートウェイ株式会社)</h3>
-        <ul>
-          <li>「税金も可(一部除く)」と書かれ、カードブランドによって取り扱える費目が違うとされています</li>
-          <li>freee、Amex、UCカードなど、提携先の窓口からも提供されています</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>手数料3.0%</span><span>最低1,500円(非課税)</span><span>「税金も可(一部除く)」と記載</span></div>
+        <p class="svc-co">GMOペイメントゲートウェイ株式会社</p>
+        <h3>請求書カード払い byGMO</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>「税金も可(一部除く)」と書かれ、カードブランドによって取り扱える費目が違うとされています</li>
+                <li>freee、Amex、UCカードなど、提携先の窓口からも提供されています</li>
+              </ul>
+              <p class="svc-d">2026年11月25日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.gmo-pg.com/service/invoicecardpay/" target="_blank" rel="noopener">請求書カード払い byGMO 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>手数料率</th><td>3.0%(3.0%部分の非課税は、GMOのページに記載なし。freeeのページにはあり)</td></tr>
+          <tr><th>最低手数料</th><td>最低1,500円(非課税)</td></tr>
+          <tr><th>初期費用・月額</th><td>無料</td></tr>
+          <tr><th>振込のスピード</th><td>「最短即日」。特急料金の記載なし</td></tr>
+          <tr><th>使える人</th><td>個人事業主も可(インボイス登録番号が必要)</td></tr>
+        </table>
         <p class="src">公式サイト：<a href="https://www.gmo-pg.com/service/invoicecardpay/" target="_blank" rel="noopener">請求書カード払い byGMO</a>、<a href="https://www.gmo-pg.com/lpc/invoicecardpay/" target="_blank" rel="noopener">LP</a>(2026年11月25日確認)。</p>
       </div>
 
-      <div class="pick">
-        <h3>請求書カード払い by 弥生(弥生株式会社)</h3>
-        <ul>
-          <li>利用額に応じて2.5%〜3.5%と書かれていますが、条件の記載はありません</li>
-          <li>個人事業主は、顔写真付きの本人確認書類が必要です。支払先が個人事業主の場合は、公式ページ内で記載が異なります(申込画面で確認)</li>
-          <li>支払いのたびに審査があり、審査は原則1営業日以内と書かれています</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>使い始め3.5%</span><span>登録月と翌月は1.5%</span><span>審査は原則1営業日以内と記載</span></div>
+        <p class="svc-co">弥生株式会社</p>
+        <h3>請求書カード払い by 弥生</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>利用額に応じて2.5%〜3.5%と書かれていますが、条件の記載はありません</li>
+                <li>個人事業主は、顔写真付きの本人確認書類が必要です。支払先が個人事業主の場合は、公式ページ内で記載が異なります(申込画面で確認)</li>
+                <li>支払いのたびに審査があり、審査は原則1営業日以内と書かれています</li>
+              </ul>
+              <p class="svc-d">2026年11月25日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.yayoi-kk.co.jp/lp/invoicecard/" target="_blank" rel="noopener">請求書カード払い by 弥生 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>手数料率</th><td>使い始め3.5%。利用額で2.5%〜3.5%と書かれているが、条件の記載なし。登録月と翌月は1.5%。税の扱いは公式で確認できなかった</td></tr>
+          <tr><th>最低手数料</th><td>最低390円(1請求あたり)</td></tr>
+          <tr><th>初期費用・月額</th><td>公式で確認できなかった(「詳細は会員登録後」)</td></tr>
+          <tr><th>振込のスピード</th><td>最短即日〜3営業日以内。審査は原則1営業日以内。指定日は3営業日前までに予約</td></tr>
+          <tr><th>使える人</th><td>個人事業主・法人を問わない。個人事業主は顔写真付きの本人確認書類</td></tr>
+        </table>
         <p class="src">公式サイト：<a href="https://www.yayoi-kk.co.jp/lp/invoicecard/" target="_blank" rel="noopener">請求書カード払い by 弥生</a>(2026年11月25日確認)。</p>
       </div>
 

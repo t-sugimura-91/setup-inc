@@ -119,6 +119,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .bnr{margin:0 0 18px; line-height:0; text-align:center;}
   .bnr .bnr-pr{display:block; max-width:100%; margin:0 auto 6px; text-align:left; line-height:1;}
   .bnr img{max-width:100%; height:auto;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .bnr .bnr-note{margin:8px 0 0; line-height:1.7; font-size:13.5px; color:var(--muted); text-align:left;}
   .pr-note{font-size:13px; color:var(--muted); background:var(--paper); padding:12px 16px; margin:0 0 22px; line-height:1.8;}
   .pick{border:1px solid var(--rule); border-top:2px solid var(--navy); padding:24px 26px 26px; margin:0 0 1.8em;}
@@ -188,7 +226,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="pr">PR</span>
       </div>
       <h1>バーチャルオフィスの比較。個人事業主は「1年目の総額」と郵便の受け取り方で選ぶ</h1>
-      <p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。リンクからお申し込みがあった場合、著者が報酬を受け取ることがあります。掲載する内容と比較の基準は、運営者の判断で決めています。</p>
+      <p class="pr-note">この記事には広告(アフィリエイトリンク)が含まれます。リンクからお申し込みがあった場合、著者が報酬を受け取ることがあります。掲載する内容と比較の基準は、著者の判断で決めています。</p>
       <figure class="eyecatch">
         <img src="ogp.png" width="1200" height="630" alt="バーチャルオフィスの比較 1年目の総額で選ぶ" decoding="async">
       </figure>
@@ -211,7 +249,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <div class="body">
       <p>「バーチャルオフィス おすすめ」で検索すると、上位に並ぶのはバーチャルオフィスの運営会社の記事がほとんどです。どれも参考になりますが、自社を上位に置くランキングになりやすく、各社を同じ物差しで比べた情報は見つけにくいのが現状です。</p>
-      <p>この記事では、運用型広告の運用代行を個人事業として営む運営者(SET UP 代表)が、個人事業主が使いやすい5社を、公式サイトに書かれている料金と条件だけで比べます。運営者は各社のサービスを使った感想は書いていません。料金と条件は、<strong>2026年11月20日に各社の公式サイトで確認</strong>した内容です(表示はすべて税込み)。</p>
+      <p>この記事では、運用型広告の運用代行を個人事業として営む著者(SET UP 代表)が、個人事業主が使いやすい5社を、公式サイトに書かれている料金と条件だけで比べます。著者は各社のサービスを使った感想は書いていません。料金と条件は、<strong>2026年11月20日に各社の公式サイトで確認</strong>した内容です(表示はすべて税込み)。</p>
 
       <h2 id="s1">結論：住所だけか、郵便も受け取るかで選ぶ</h2>
       <ul>
@@ -238,14 +276,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl tbl-card">
         <table>
           <thead>
-            <tr><th>サービス・プラン</th><th class="num">月額</th><th class="num">入会金</th><th class="num">1年目の総額</th><th>郵便の受け取り</th></tr>
+            <tr><th>サービス・プラン</th><th class="num">月額</th><th class="num">入会金</th><th class="num">1年目の総額</th><th>郵便の受け取り</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>GMO 転送なしプラン</th><td class="num" data-label="月額">660円</td><td class="num" data-label="入会金">0円</td><td class="num" data-label="1年目の総額">7,920円</td><td data-label="郵便の受け取り">受け取れない(来店受取も不可)</td></tr>
-            <tr><th>DMM ミニマムプラン</th><td class="num" data-label="月額">660円</td><td class="num" data-label="入会金">5,500円</td><td class="num" data-label="1年目の総額">13,420円</td><td data-label="郵便の受け取り">返品・返送品と、国や都道府県からの税金関連書類のみ</td></tr>
-            <tr><th>NAWABARI ネットショップ運営プラン</th><td class="num" data-label="月額">1,100円</td><td class="num" data-label="入会金">5,500円</td><td class="num" data-label="1年目の総額">18,700円</td><td data-label="郵便の受け取り">週1回転送</td></tr>
+            <tr><th>GMO 転送なしプラン</th><td class="num" data-label="月額">660円</td><td class="num" data-label="入会金">0円</td><td class="num" data-label="1年目の総額">7,920円</td><td data-label="郵便の受け取り">受け取れない(来店受取も不可)</td><td data-label="公式サイト"><a href="https://www.gmo-office.com/" target="_blank" rel="noopener">GMOバーチャルオフィス 公式サイト</a></td></tr>
+            <tr><th>DMM ミニマムプラン</th><td class="num" data-label="月額">660円</td><td class="num" data-label="入会金">5,500円</td><td class="num" data-label="1年目の総額">13,420円</td><td data-label="郵便の受け取り">返品・返送品と、国や都道府県からの税金関連書類のみ</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>NAWABARI ネットショップ運営プラン</th><td class="num" data-label="月額">1,100円</td><td class="num" data-label="入会金">5,500円</td><td class="num" data-label="1年目の総額">18,700円</td><td data-label="郵便の受け取り">週1回転送</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
-          <caption>運営者による計算(税込、郵送料・オプション別)。DMMミニマムは年間契約のみで法人登記は不可、住所の利用範囲にも制限があります。2026年11月20日に各社公式サイトで確認(NAWABARIは2026年11月24日確認)。NAWABARIは公式では「初期費用」と表記しており、この表では「入会金」の列に入れています。</caption>
+          <caption>著者による計算(税込、郵送料・オプション別)。DMMミニマムは年間契約のみで法人登記は不可、住所の利用範囲にも制限があります。2026年11月20日に各社公式サイトで確認(NAWABARIは2026年11月24日確認)。NAWABARIは公式では「初期費用」と表記しており、この表では「入会金」の列に入れています。</caption>
         </table>
       </div>
 
@@ -253,17 +291,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl">
         <table>
           <thead>
-            <tr><th>サービス・プラン</th><th class="num">月額</th><th class="num">入会金</th><th class="num">1年目の総額</th><th>転送の頻度</th></tr>
+            <tr><th>サービス・プラン</th><th class="num">月額</th><th class="num">入会金</th><th class="num">1年目の総額</th><th>転送の頻度</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>バーチャルオフィス1 基本プラン(年払い)</th><td class="num">880円</td><td class="num">5,500円</td><td class="num">16,060円</td><td>月4回</td></tr>
-            <tr><th>レゾナンス 月1回転送プラン(年間契約)</th><td class="num">990円</td><td class="num">5,500円</td><td class="num">17,380円</td><td>月1回</td></tr>
-            <tr><th>GMO 月1転送プラン</th><td class="num">1,650円</td><td class="num">0円</td><td class="num">19,800円</td><td>月1回</td></tr>
-            <tr><th>レゾナンス 週1回転送プラン(年間契約)</th><td class="num">1,650円</td><td class="num">0円 ※</td><td class="num">19,800円</td><td>週1回</td></tr>
-            <tr><th>NAWABARI ビジネスプラン(年間契約)</th><td class="num">1,650円</td><td class="num">5,500円</td><td class="num">25,300円</td><td>週1回</td></tr>
-            <tr><th>DMM ベーシックプラン(年間契約)</th><td class="num">2,530円〜</td><td class="num">5,500円</td><td class="num">35,860円〜</td><td>週1回(月1〜4回に変更可)</td></tr>
+            <tr><th>バーチャルオフィス1 基本プラン(年払い)</th><td class="num">880円</td><td class="num">5,500円</td><td class="num">16,060円</td><td>月4回</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" rel="sponsored nofollow noopener" target="_blank">【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>レゾナンス 月1回転送プラン(年間契約)</th><td class="num">990円</td><td class="num">5,500円</td><td class="num">17,380円</td><td>月1回</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" rel="sponsored nofollow noopener" target="_blank">【レゾナンス】</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>GMO 月1転送プラン</th><td class="num">1,650円</td><td class="num">0円</td><td class="num">19,800円</td><td>月1回</td><td><a href="https://www.gmo-office.com/" target="_blank" rel="noopener">GMOバーチャルオフィス 公式サイト</a></td></tr>
+            <tr><th>レゾナンス 週1回転送プラン(年間契約)</th><td class="num">1,650円</td><td class="num">0円 ※</td><td class="num">19,800円</td><td>週1回</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" rel="sponsored nofollow noopener" target="_blank">【レゾナンス】</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>NAWABARI ビジネスプラン(年間契約)</th><td class="num">1,650円</td><td class="num">5,500円</td><td class="num">25,300円</td><td>週1回</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>DMM ベーシックプラン(年間契約)</th><td class="num">2,530円〜</td><td class="num">5,500円</td><td class="num">35,860円〜</td><td>週1回(月1〜4回に変更可)</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
-          <caption>運営者による計算(税込、郵送料・オプション別)。※レゾナンスは週1回転送プラン・1年払いのみ入会金0円のキャンペーン中(通常5,500円)。GMOは2027年1月20日に値上げ予定(後述)。2026年11月20日に各社公式サイトで確認(NAWABARIは2026年11月24日確認)。NAWABARIは公式では「初期費用」と表記しており、この表では「入会金」の列に入れています。</caption>
+          <caption>著者による計算(税込、郵送料・オプション別)。※レゾナンスは週1回転送プラン・1年払いのみ入会金0円のキャンペーン中(通常5,500円)。GMOは2027年1月20日に値上げ予定(後述)。2026年11月20日に各社公式サイトで確認(NAWABARIは2026年11月24日確認)。NAWABARIは公式では「初期費用」と表記しており、この表では「入会金」の列に入れています。</caption>
         </table>
       </div>
 
@@ -286,7 +324,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <rect x="190" y="250" width="438" height="24" fill="#14213D"/><text x="636" y="267" font-size="13" fill="#14213D">35,860円〜</text>
           <text x="190" y="300" font-size="12" fill="#5B6475">入会金+月額×12か月で計算。金色は年払いが前提で月額が1,000円未満のプラン。</text>
         </svg>
-        <figcaption style="margin-top:10px;font-size:13px;color:#5B6475;line-height:1.7">運営者による計算。2026年11月20日に各社公式サイトで確認した料金をもとにしています。</figcaption>
+        <figcaption style="margin-top:10px;font-size:13px;color:#5B6475;line-height:1.7">著者による計算。2026年11月20日に各社公式サイトで確認した料金をもとにしています。</figcaption>
       </figure>
 
       <h3>郵送料も忘れずに</h3>
@@ -294,14 +332,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl">
         <table>
           <thead>
-            <tr><th>サービス</th><th>定期転送の郵送料(1回あたり)</th></tr>
+            <tr><th>サービス</th><th>定期転送の郵送料(1回あたり)</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>GMO</th><td>150gまで330円、150g超〜500gまで550円、500g超は実費相当</td></tr>
-            <tr><th>DMM</th><td>普通郵便150gまで330円、151〜500g 550円、レターパックライト550円</td></tr>
-            <tr><th>レゾナンス</th><td>100gまで300円(以降、重さに応じて加算)。書留など追跡付きの受け取りは1件300円</td></tr>
-            <tr><th>バーチャルオフィス1</th><td>50gまで150円、100gまで250円、150gまで350円、250gまで450円、500gまで600円</td></tr>
-            <tr><th>NAWABARI</th><td>転送は毎週水曜にまとめて、レターパックライト500円・プラス630円(税込)で送る。普通郵便での転送には未対応</td></tr>
+            <tr><th>GMO</th><td>150gまで330円、150g超〜500gまで550円、500g超は実費相当</td><td><a href="https://www.gmo-office.com/" target="_blank" rel="noopener">GMOバーチャルオフィス 公式サイト</a></td></tr>
+            <tr><th>DMM</th><td>普通郵便150gまで330円、151〜500g 550円、レターパックライト550円</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>レゾナンス</th><td>100gまで300円(以降、重さに応じて加算)。書留など追跡付きの受け取りは1件300円</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" rel="sponsored nofollow noopener" target="_blank">【レゾナンス】</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>バーチャルオフィス1</th><td>50gまで150円、100gまで250円、150gまで350円、250gまで450円、500gまで600円</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" rel="sponsored nofollow noopener" target="_blank">【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>NAWABARI</th><td>転送は毎週水曜にまとめて、レターパックライト500円・プラス630円(税込)で送る。普通郵便での転送には未対応</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
           <caption>各社公式サイトより(2026年11月20日確認、NAWABARIは2026年11月24日確認、税込)。</caption>
         </table>
@@ -309,68 +347,139 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s4">各社の特徴と注意点</h2>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>年払いで月880円</span><span>月4回の郵便転送を含む</span><span>途中解約には応じない(公式に明記)</span></div>
         <h3>バーチャルオフィス1</h3>
-        <p>東京(渋谷・神保町)と広島に拠点。年払いの月880円に、法人登記・住所利用・月4回の郵便転送が含まれます。郵便も受け取る場合の1年目の総額は、5社の中でいちばん低くなりました。</p>
-        <ul>
-          <li>入会金5,500円(初年度のみ)、保証金0円。2年目以降は年10,560円</li>
-          <li>簡易書留は無料で代理受領。来店での受け取りは平日11時〜16時</li>
-          <li><strong>途中解約には応じないと公式に明記</strong>。許認可の都合で使えない業種(古物商、宅地建物取引業、人材派遣業など)も公式に掲載</li>
-        </ul>
-        <p><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" rel="sponsored nofollow noopener" target="_blank">【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" alt=""></p>
+        <div class="svc-top">
+          <!-- A8.net:バーチャルオフィス1 バナー 300×250 素材ID 005(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5ZEMP" rel="sponsored nofollow noopener" target="_blank">
+<img border="0" width="300" height="250" alt="" src="https://www27.a8.net/svt/bgt?aid=261120266546&wid=001&eno=01&mid=s00000024633001005000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5ZEMP" alt="">
+<p class="bnr-note">『週1回』は同社の広告での表現で、本記事が公式サイトで確認した転送は月4回です。月880円は年払いの場合の月額で、入会金5,500円(初年度のみ)と郵送料は別にかかります。いずれも税込、2026年11月20日に公式サイトで確認。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>年払いの月880円に、法人登記・住所利用・月4回の郵便転送が含まれる</li>
+                <li>東京(渋谷・神保町)と広島に拠点がある</li>
+                <li><strong>途中解約には応じないと公式に明記</strong>。許認可の都合で使えない業種(古物商、宅地建物取引業、人材派遣業など)も公式に掲載</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" rel="sponsored nofollow noopener" target="_blank">【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>料金</th><td>年払いの月880円(2年目以降は年10,560円)。入会金5,500円(初年度のみ)、保証金0円</td></tr>
+          <tr><th>1年目の総額</th><td>郵便も受け取る場合の1年目の総額は、5社の中でいちばん低い(著者の計算。16,060円、郵送料・オプション別、2026年11月20日時点の料金)</td></tr>
+          <tr><th>郵便</th><td>簡易書留は無料で代理受領。来店での受け取りは平日11時〜16時</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>東京・横浜・大阪に14店舗</span><span>月1回転送は年間契約で月990円</span><span>週1回転送・1年払いは入会金0円(キャンペーン中)</span></div>
         <h3>レゾナンス</h3>
-        <p>東京・横浜・大阪に14店舗。月1回転送プランは年間契約で月990円、週1回転送プランは年間契約で月1,650円(半年契約は月2,750円)です。週1回転送プランは、1年払いなら入会金0円のキャンペーン中です。</p>
-        <ul>
-          <li>郵便の写真通知と、不要な郵便の破棄指示は無料。週1回転送プランは来店での受け取りも可(月1回転送プランは不可)</li>
-          <li>デポジット1,000円〜を先に入れ、郵送料などをそこから差し引く方式(残高は解約時に返金)</li>
-          <li>個人事業主の利用、特商法の表記への利用ができると公式に記載。転送電話や電話秘書代行とのセットもある</li>
-        </ul>
-        <p><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" rel="sponsored nofollow noopener" target="_blank">【レゾナンス】</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" alt=""></p>
+        <div class="svc-top">
+          <!-- A8.net:レゾナンス バナー 300×250 素材ID 004(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+5Z6WX" target="_blank" rel="sponsored nofollow noopener"><img border="0" width="300" height="250" alt="バーチャルオフィスのレゾナンス" src="https://www21.a8.net/svt/bgt?aid=261120266540&wid=001&eno=01&mid=s00000022012001004000&mc=1"></a><img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+5Z6WX" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>東京・横浜・大阪に14店舗がある</li>
+                <li>月1回転送プランは年間契約で月990円、週1回転送プランは年間契約で月1,650円(半年契約は月2,750円)</li>
+                <li>週1回転送プランは、1年払いなら入会金0円のキャンペーン中</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" rel="sponsored nofollow noopener" target="_blank">【レゾナンス】</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>郵便</th><td>郵便の写真通知と、不要な郵便の破棄指示は無料。週1回転送プランは来店での受け取りも可(月1回転送プランは不可)</td></tr>
+          <tr><th>デポジット</th><td>1,000円〜を先に入れ、郵送料などをそこから差し引く方式(残高は解約時に返金)</td></tr>
+          <tr><th>利用</th><td>個人事業主の利用、特商法の表記への利用ができると公式に記載。転送電話や電話秘書代行とのセットもある</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>入会金・保証金0円</span><span>転送なしプランは郵便を受け取れない</span><span>2027年1月20日に値上げ予定</span></div>
         <h3>GMOバーチャルオフィス</h3>
-        <p>2026年10月28日に「GMOオフィスサポート」から名称が変わりました。入会金・保証金が0円で、住所だけ使う転送なしプランは月660円です。</p>
-        <ul>
-          <li>転送なしプランは郵便物を一切受け取れない(来店受取も不可)。法人登記も不可</li>
-          <li>月1転送1,650円、隔週転送2,200円、週1転送2,750円</li>
-          <li><strong>2027年1月20日に月額を値上げ予定</strong>(転送なし990円、月1転送2,530円、隔週2,750円、週1 2,970円)</li>
-        </ul>
-        <!-- A8LINK-PENDING: s00000023181001 -->
-        <p><a href="https://www.gmo-office.com/" target="_blank" rel="noopener">GMOバーチャルオフィス 公式サイト</a></p>
+        <div class="svc-top svc-top1">
+          <!-- A8LINK-PENDING: s00000023181001 -->
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>2026年10月28日に「GMOオフィスサポート」から名称が変わった</li>
+                <li>入会金・保証金が0円で、住所だけ使う転送なしプランは月660円</li>
+                <li><strong>2027年1月20日に月額を値上げ予定</strong>(転送なし990円、月1転送2,530円、隔週2,750円、週1 2,970円)</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.gmo-office.com/" target="_blank" rel="noopener">GMOバーチャルオフィス 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>転送なしプラン</th><td>郵便物を一切受け取れない(来店受取も不可)。法人登記も不可</td></tr>
+          <tr><th>転送ありプラン</th><td>月1転送1,650円、隔週転送2,200円、週1転送2,750円</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>全拠点にスタッフが常駐</span><span>ベーシックは年間契約で月2,530円〜</span><span>年間・半年契約は途中解約でも返金なし</span></div>
         <h3>DMMバーチャルオフィス</h3>
-        <p>全拠点にスタッフが常駐し、来客対応もしています。ベーシックプランは年間契約で月2,530円〜。転送は週1回が基本で、会員サイトから月1〜4回などに無料で変えられます。</p>
-        <ul>
-          <li>ミニマムプラン(月660円、年間契約のみ)は、受け取れる荷物が返品・返送品と税金関連書類に限られ、住所の利用範囲にも制限がある</li>
-          <li>入会金5,500円。<strong>年間・半年契約は一括前払いで、途中解約しても返金なし</strong>と公式に明記</li>
-          <li>来店での受け取りは銀座・横浜・名古屋のみ。銀座は月440円高い</li>
-        </ul>
-        <!-- A8.net:DMMバーチャルオフィス(s00000022432001、提携済み)。a8mat の値は変更しないこと -->
-        <p><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt=""></p>
+        <div class="svc-top svc-top1">
+          <!-- バナーなし:DMMバーチャルオフィスのバナーは5種すべて「経営者・個人事業主が選ぶNo.1」入りで根拠を確認できないため載せない(2026-12-01) -->
+          <!-- A8.net:DMMバーチャルオフィス(s00000022432001、提携済み)。a8mat の値は変更しないこと -->
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>全拠点にスタッフが常駐し、来客対応もしている</li>
+                <li>ベーシックプランは年間契約で月2,530円〜。転送は週1回が基本で、会員サイトから月1〜4回などに無料で変えられる</li>
+                <li>入会金5,500円。<strong>年間・半年契約は一括前払いで、途中解約しても返金なし</strong>と公式に明記</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>ミニマムプラン</th><td>月660円、年間契約のみ。受け取れる荷物が返品・返送品と税金関連書類に限られ、住所の利用範囲にも制限がある</td></tr>
+          <tr><th>来店での受け取り</th><td>銀座・横浜・名古屋のみ。銀座は月440円高い</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>ネットショップ運営プランは月1,100円</span><span>ビジネスプランは年間契約で月1,650円</span><span>初期費用5,500円</span></div>
+        <p class="svc-co">株式会社Lucci(東京・目黒)</p>
         <h3>NAWABARI</h3>
-        <p>東京・目黒の株式会社Lucciが運営。ネットショップ運営プランは月1,100円で、月契約でも年間契約でも同じ料金です。ビジネスプランは年間契約で月1,650円、月契約で月3,300円です。</p>
-        <ul>
-          <li>初期費用5,500円(税込)、保証金0円。郵送料などは先に入れるデポジット(1,100円以上)から引かれる。ビジネスプランは法人登記・週1回転送・特商法の表記に利用可。ネットショップ運営プランは法人登記不可(週1回転送・特商法の表記は可)</li>
-          <li>申し込み後、アプリで本人確認書類を送り、1〜2営業日で審査</li>
-          <li>郵送料は、転送は毎週水曜にまとめて、レターパックライト500円・プラス630円(税込)で送る。普通郵便での転送には未対応</li>
-        </ul>
-        <!-- A8.net:NAWABARI(s00000023157001、提携済み)。a8mat の値は変更しないこと -->
-        <p><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt=""></p>
-      </div>
-      <!-- A8.net:NAWABARI バナー 素材006 300×250(提携済み)。a8mat の値は変更しないこと -->
-      <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5ZMCH" rel="sponsored nofollow noopener" target="_blank">
+        <div class="svc-top">
+          <!-- A8.net:NAWABARI(s00000023157001、提携済み)。a8mat の値は変更しないこと -->
+          <!-- A8.net:NAWABARI バナー 素材006 300×250(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5ZMCH" rel="sponsored nofollow noopener" target="_blank">
 <img border="0" width="300" height="250" alt="" src="https://www27.a8.net/svt/bgt?aid=261120266515&wid=001&eno=01&mid=s00000023157001006000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5ZMCH" alt="">
         <p class="bnr-note">月額1,650円は、ビジネスプランを年間契約した場合の月額です（一括19,800円。月契約は月3,300円）。ほかに初期費用5,500円（キャンペーンで変わる場合あり）がかかります。所在地は東京都目黒区自由が丘2丁目で、『都内一等地』は同社の案内での表現です。郵便物の開封・PDF化は有料オプションです（月1,100円に加えて1通110円から。枚数による加算あり。詳しくは公式サイトで確認してください）。いずれも税込、2026年11月25日に公式サイトで確認。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>ネットショップ運営プランは月1,100円で、月契約でも年間契約でも同じ料金。ビジネスプランは年間契約で月1,650円、月契約で月3,300円</li>
+                <li>初期費用5,500円(税込)、保証金0円。郵送料などは先に入れるデポジット(1,100円以上)から引かれる</li>
+                <li>申し込み後、アプリで本人確認書類を送り、1〜2営業日で審査</li>
+              </ul>
+              <p class="svc-d">2026年11月24日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>プランの違い</th><td>ビジネスプランは法人登記・週1回転送・特商法の表記に利用可。ネットショップ運営プランは法人登記不可(週1回転送・特商法の表記は可)</td></tr>
+          <tr><th>転送と郵送料</th><td>転送は毎週水曜にまとめて、レターパックライト500円・プラス630円(税込)で送る。普通郵便での転送には未対応</td></tr>
+        </table>
+      </div>
 
       <h2 id="s5">契約前に確認したい5つのこと</h2>
       <h3>1. 年払いの途中解約と返金</h3>
@@ -386,7 +495,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s6">開業届と納税地</h2>
       <p>個人事業主が開業届を出すとき、気になるのが「納税地」です。国税庁のタックスアンサーでは、所得税の納税地は一般に<strong>住所地</strong>とされています。住所のほかに事業所などがある場合は、その所在地を納税地にすることもできます。</p>
-      <p>バーチャルオフィスの住所が、ここでいう「事業所など」に当たるかは、事業の実態によって判断が分かれる可能性があります。運営者は税の専門家ではないので、納税地をバーチャルオフィスの住所にしたい場合は、所轄の税務署か税理士に確認してください。住所地のまま開業届を出し、名刺やホームページにだけバーチャルオフィスの住所を使う、という使い方もできます。</p>
+      <p>バーチャルオフィスの住所が、ここでいう「事業所など」に当たるかは、事業の実態によって判断が分かれる可能性があります。著者は税の専門家ではないので、納税地をバーチャルオフィスの住所にしたい場合は、所轄の税務署か税理士に確認してください。住所地のまま開業届を出し、名刺やホームページにだけバーチャルオフィスの住所を使う、という使い方もできます。</p>
       <p>ネットショップの特定商取引法の表記にバーチャルオフィスの住所を使えるかは、「<a href="../0011/">個人事業主の特定商取引法の表記に、バーチャルオフィスの住所は使える?</a>」で詳しく整理しています。</p>
 
       <h2 id="s7">よくある質問</h2>

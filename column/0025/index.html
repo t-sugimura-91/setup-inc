@@ -43,6 +43,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   a{color:inherit;}
   :focus-visible{outline:2px solid var(--gold-deep); outline-offset:3px;}
   img{max-width:100%;}
+  .body code{overflow-wrap:anywhere; word-break:break-all;}
   .wrap{max-width:1060px; margin:0 auto; padding:0 clamp(22px,5vw,44px);}
 
   .head{border-bottom:1px solid var(--rule); background:rgba(255,255,255,.94); backdrop-filter:blur(6px); position:sticky; top:0; z-index:20;}
@@ -118,6 +119,45 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .eyecatch svg, .eyecatch img{display:block; width:100%; height:auto;}
   .bnr{margin:0 0 18px; line-height:0;}
   .bnr img{max-width:100%; height:auto;}
+  .bnr .bnr-pr{display:block; max-width:100%; margin:0 0 6px; text-align:left; line-height:1;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.04em; padding:12px 26px; border-radius:2px;}
   .btn:hover{background:var(--navy-lift);}
   .btn::after{content:" →";}
@@ -340,14 +380,31 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>名刺の送料は、カートの中の配送先1か所につき、メール便242円、宅配便550円(税込)です。メール便は、標準的な名刺なら400枚まで選べます(1ケース100枚で4ケースまで。PP加工などは1ケース50枚で200枚まで)。公式の案内では、メール便は出荷後2〜4日ほどでポストに届き、<strong>ポストに入ったあとの紛失・破損・盗難は補償されない</strong>とされています。急ぐときや確実に受け取りたいときは宅配便を選びます。</p>
       <h3>紙:迷ったらマット紙の標準</h3>
       <p>私が選んだのは、いちばん標準的なマット紙です。ラクスルの案内では、マット紙の「標準」は220kgで、厚さは1枚0.25mm。180kg(郵便はがきとほぼ同じ厚さ)より厚く、名刺によく使われる厚さとされています。用紙は全部で13種類あり、光沢紙・ケント紙・普通紙、高級紙、特殊紙は、いずれもマット紙より高くなります(用紙ごとの料金は公式の料金表で確認してください)。</p>
-      <div class="pick">
-        <h3>ラクスル(ラクスル株式会社)</h3>
-        <ul>
-          <li>通常サイズ・マット紙・両面カラーの名刺100部が、5営業日出荷なら100円(税込、送料別。2026年11月27日の料金表)</li>
-          <li>サイズは通常・欧米・小型・正方形・二つ折り(縦)の5種類と箔押し、用紙は13種類</li>
-          <li>自分で作ったデータ(PDF、画像など)の入稿も、無料テンプレートでの作成もできる</li>
-        </ul>
-        <p class="src">公式サイト:<a href="https://raksul.com/print/businesscard/" target="_blank" rel="noopener">ラクスル 名刺作成・名刺印刷</a></p>
+      <div class="svc">
+        <div class="svc-tags"><span>著者が2026年11月に注文した</span><span>100部が5営業日出荷で100円(税込、送料別)</span><span>無料テンプレートで作成できる</span></div>
+        <p class="svc-co">ラクスル株式会社</p>
+        <h3>ラクスル</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>通常サイズ・マット紙・両面カラーの名刺100部が、5営業日出荷なら100円(税込、送料別。2026年11月27日の料金表)</li>
+                <li>サイズは通常・欧米・小型・正方形・二つ折り(縦)の5種類と箔押し、用紙は13種類</li>
+                <li>自分で作ったデータ(PDF、画像など)の入稿も、無料テンプレートでの作成もできる</li>
+              </ul>
+              <p class="svc-d">2026年11月27日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://raksul.com/print/businesscard/" target="_blank" rel="noopener">ラクスル 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>100部の料金</th><td>通常サイズ・マット紙(標準)・両面カラー・角丸なし・PP加工なし。1営業日出荷 1,334円、2営業日出荷 1,040円、3営業日出荷 499円、5営業日出荷 100円(税込、送料別)</td></tr>
+          <tr><th>送料</th><td>配送先1か所につき、メール便242円、宅配便550円(税込)</td></tr>
+          <tr><th>出荷まで</th><td>最短1営業日出荷</td></tr>
+          <tr><th>デザイン</th><td>無料テンプレート(オンラインデザイン)</td></tr>
+        </table>
+        <p class="src">公式サイト：<a href="https://raksul.com/print/businesscard/" target="_blank" rel="noopener">ラクスル 名刺作成・名刺印刷</a></p>
       </div>
 
       <h2 id="s8">ほかのネット印刷と比べるなら(いろぷり)</h2>
@@ -363,18 +420,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>出荷まで</th><td data-label="ラクスル">最短1営業日出荷</td><td data-label="いろぷり">名刺は1〜7日後出荷、オンデマンドは2〜3日後出荷</td></tr>
             <tr><th>配送</th><td data-label="ラクスル">メール便242円・宅配便550円(税込)</td><td data-label="いろぷり">400部以下はネコポス(ポスト投函)。ご利用ガイドでは配送先1か所目の送料は無料(一部商品を除く)</td></tr>
             <tr><th>デザイン</th><td data-label="ラクスル">無料テンプレート(オンラインデザイン)</td><td data-label="いろぷり">価格表のオプションに「デザインオーダー」がある</td></tr>
+            <tr><th>公式サイト</th><td data-label="ラクスル"><a href="https://raksul.com/print/businesscard/" target="_blank" rel="noopener">ラクスル公式</a></td><td data-label="いろぷり"><a href="https://www.iropuri.com/cards/" target="_blank" rel="noopener">いろぷり公式</a></td></tr>
           </tbody>
           <caption>各社の公式ページで2026年11月27日に確認。ラクスルの料金は税込、いろぷりの料金は価格表の税抜表示のまま。用紙の厚さ(220kgと180kg)と出荷日の条件は同じではありません。いろぷりの送料無料の対象に名刺が入るかは、カートで確認してください。</caption>
         </table>
       </div>
       <p>条件はそろっていませんが、100枚を安く作るなら、2026年11月27日時点の料金表ではラクスルのほうが安くなります(いろぷりは送料を除いた税抜の金額でも3,000円台)。いろぷりは、<strong>10枚だけ欲しい、1枚単位で枚数を決めたい、デザインも頼みたい</strong>という場合の候補です。</p>
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>10枚から頼めるオンデマンド印刷がある</span><span>名刺サイズ(91×55mm)限定の名刺もある</span><span>デザインオーダーのオプションがある</span></div>
         <h3>いろぷり</h3>
-        <ul>
-          <li>名刺サイズ(91×55mm)限定の名刺と、10枚から頼めるオンデマンド印刷の名刺がある</li>
-          <li>角丸加工(+1日)、デザインオーダーのオプションがある</li>
-        </ul>
-        <p class="src">公式サイト:<a href="https://www.iropuri.com/cards/" target="_blank" rel="noopener">いろぷり 名刺・カード</a></p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>名刺サイズ(91×55mm)限定の名刺と、10枚から頼めるオンデマンド印刷の名刺がある</li>
+                <li>角丸加工(+1日)、デザインオーダーのオプションがある</li>
+                <li>「名刺/オンデマンド印刷」は10枚から(上質紙180kg・両面で10枚3,014円、税抜)。1枚単位の端数の注文もできる</li>
+              </ul>
+              <p class="svc-d">2026年11月27日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.iropuri.com/cards/" target="_blank" rel="noopener">いろぷり 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>両面カラー100枚の料金の例</th><td>名刺(デジタルオフセット)・マットコート180kg・7日後出荷で3,599円(税抜)</td></tr>
+          <tr><th>出荷まで</th><td>名刺は1〜7日後出荷、オンデマンドは2〜3日後出荷</td></tr>
+          <tr><th>配送</th><td>400部以下はネコポス(ポスト投函)。ご利用ガイドでは配送先1か所目の送料は無料(一部商品を除く)</td></tr>
+        </table>
+        <p class="src">公式サイト：<a href="https://www.iropuri.com/cards/" target="_blank" rel="noopener">いろぷり 名刺・カード</a></p>
       </div>
 
       <h2 id="s9">名刺にQRコードを入れるなら、計測できる形にする</h2>

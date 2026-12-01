@@ -118,6 +118,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .bnr{margin:0 0 18px; line-height:0; text-align:center;}
   .bnr .bnr-pr{display:block; max-width:100%; margin:0 auto 6px; text-align:left; line-height:1;}
   .bnr img{max-width:100%; height:auto;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .bnr .bnr-note{margin:8px 0 0; line-height:1.7; font-size:13.5px; color:var(--muted); text-align:left;}
   .faq dt{font-weight:700; color:var(--navy); margin:0 0 6px;}
   .faq dd{margin:0 0 1.6em; color:var(--ink);}
@@ -242,7 +280,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>電話番号</th><td>確実に連絡が取れる番号</td><td>使われていない番号。意図的に電話を取らない状態にしている番号</td></tr>
             <tr><th>表示する場所</th><td>見やすい文字で、広告の冒頭から容易にたどれる場所</td><td>見つけにくい場所への掲載</td></tr>
           </tbody>
-          <caption>出典：消費者庁「特定商取引法ガイド」通信販売広告について、通信販売広告Q&amp;A(2026年11月20日確認)をもとに運営者が整理。</caption>
+          <caption>出典：消費者庁「特定商取引法ガイド」通信販売広告について、通信販売広告Q&amp;A(2026年11月20日確認)をもとに著者が整理。</caption>
         </table>
       </div>
       <p>表示場所については、「特定商取引法に基づく表記」「会社概要」など、内容が分かる言葉のリンクやタブを用意していれば、冒頭から容易にたどれる方法にあたると説明されています。営業時間外の電話については、留守番電話などを使ってもよいとされています(Q20)。</p>
@@ -260,7 +298,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>B. ネットショップ作成サービス(プラットフォーム)の住所・電話番号を表示</th><td data-label="ページに自宅は出るか">出ない</td><td data-label="費用">サービスによる</td><td data-label="注意点">そのサービス上で販売している場合に限られる。対応の有無と条件は各サービスで確認(Q18)</td></tr>
             <tr><th>C. バーチャルオフィスの住所・電話番号を表示</th><td data-label="ページに自宅は出るか">出ない</td><td data-label="費用">月額の利用料</td><td data-label="注意点">自分のサイトやLPでも使える。運営会社との合意など3つの条件がある(Q18)</td></tr>
           </tbody>
-          <caption>出典：消費者庁「特定商取引法ガイド」通信販売広告Q&amp;A(Q17・Q18、2026年11月20日確認)をもとに運営者が整理。</caption>
+          <caption>出典：消費者庁「特定商取引法ガイド」通信販売広告Q&amp;A(Q17・Q18、2026年11月20日確認)をもとに著者が整理。</caption>
         </table>
       </div>
       <h3>A. 省略は「誰にも知られない」方法ではない</h3>
@@ -282,7 +320,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>2. 運営会社が本人を把握</th><td data-label="契約前に確認すること">運営会社が、利用者の現住所と本人名義の電話番号を把握し、確実に連絡が取れる → <strong>契約時に本人確認があるか、連絡先を登録するか</strong></td></tr>
             <tr><th>3. 実際に連絡が取れる</th><td data-label="契約前に確認すること">利用者・運営会社のどちらかが不誠実で、消費者から連絡が取れない事態になれば、表示義務を果たしたことにならない → <strong>郵便物の通知や転送、返品の受け取りに、きちんと対応できるか</strong></td></tr>
           </tbody>
-          <caption>出典：消費者庁「特定商取引法ガイド」通信販売広告Q&amp;A Q18(2026年11月20日確認)。右列は、運営者が契約前の確認事項に言い換えたもの。</caption>
+          <caption>出典：消費者庁「特定商取引法ガイド」通信販売広告Q&amp;A Q18(2026年11月20日確認)。右列は、著者が契約前の確認事項に言い換えたもの。</caption>
         </table>
       </div>
       <p>3つ目の条件は、契約したあとの運用の話です。バーチャルオフィスに届いた消費者からの郵便に気づかない、返品の荷物を受け取れずに戻してしまう、といった状態では、条件を満たしているとは言えません。<strong>届いたものに気づける仕組み(写真での通知など)と、転送の頻度</strong>は、料金と同じくらい大事な比較の項目です。</p>
@@ -308,14 +346,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl tbl-card">
         <table>
           <thead>
-            <tr><th>サービス</th><th>特商法の表記</th><th>住所利用の主なプラン</th><th>返品の受け取り</th></tr>
+            <tr><th>サービス</th><th>特商法の表記</th><th>住所利用の主なプラン</th><th>返品の受け取り</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>レゾナンス</th><td data-label="特商法の表記">利用可と記載</td><td data-label="住所利用の主なプラン">月1回転送 990円/月(年間契約のみ)、週1回転送 1,650円/月(年間契約)。入会金5,500円、デポジット1,000円〜</td><td data-label="返品の受け取り">追跡つき郵便・宅配の受け取りは1件300円(デポジットから)</td></tr>
-            <tr><th>バーチャルオフィス1</th><td data-label="特商法の表記">利用可と記載</td><td data-label="住所利用の主なプラン">880円/月(年払い10,560円)。月4回の郵便転送を含む。入会金5,500円(初年度のみ)</td><td data-label="返品の受け取り">公式サイトで確認</td></tr>
-            <tr><th>DMMバーチャルオフィス</th><td data-label="特商法の表記">ミニマムプランは特商法表記・送り状は可、HP・名刺は不可</td><td data-label="住所利用の主なプラン">ミニマム 660円/月(年間契約のみ)。入会金5,500円</td><td data-label="返品の受け取り">ミニマムは返品・返送品と税金関連書類のみ受け取り可</td></tr>
-            <tr><th>GMOバーチャルオフィス</th><td data-label="特商法の表記">「ネットショップでの表記など、住所のみ必要な方」向けのプランあり</td><td data-label="住所利用の主なプラン">転送なし 660円/月(2027年1月20日から990円に改定予定)</td><td class="ng" data-label="返品の受け取り">転送なしは受け取り不可</td></tr>
-            <tr><th>NAWABARI</th><td data-label="特商法の表記">利用可と記載。規約第16条により、請求があれば遅滞なく開示する旨を書く。ネットオークションでは住所を使えない(FAQ)</td><td data-label="住所利用の主なプラン">月額1,100円〜</td><td data-label="返品の受け取り">公式サイトで確認</td></tr>
+            <tr><th>レゾナンス</th><td data-label="特商法の表記">利用可と記載</td><td data-label="住所利用の主なプラン">月1回転送 990円/月(年間契約のみ)、週1回転送 1,650円/月(年間契約)。入会金5,500円、デポジット1,000円〜</td><td data-label="返品の受け取り">追跡つき郵便・宅配の受け取りは1件300円(デポジットから)</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+609HU" target="_blank" rel="sponsored nofollow noopener">「安いだけじゃない！」バーチャルオフィスのレゾナンス</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+609HU" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>バーチャルオフィス1</th><td data-label="特商法の表記">利用可と記載</td><td data-label="住所利用の主なプラン">880円/月(年払い10,560円)。月4回の郵便転送を含む。入会金5,500円(初年度のみ)</td><td data-label="返品の受け取り">公式サイトで確認</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YJRM" target="_blank" rel="sponsored nofollow noopener">月額880円+郵送費用で法人登記&amp;月4回転送付【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>DMMバーチャルオフィス</th><td data-label="特商法の表記">ミニマムプランは特商法表記・送り状は可、HP・名刺は不可</td><td data-label="住所利用の主なプラン">ミニマム 660円/月(年間契約のみ)。入会金5,500円</td><td data-label="返品の受け取り">ミニマムは返品・返送品と税金関連書類のみ受け取り可</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>GMOバーチャルオフィス</th><td data-label="特商法の表記">「ネットショップでの表記など、住所のみ必要な方」向けのプランあり</td><td data-label="住所利用の主なプラン">転送なし 660円/月(2027年1月20日から990円に改定予定)</td><td class="ng" data-label="返品の受け取り">転送なしは受け取り不可</td><td data-label="公式サイト"><a href="https://www.gmo-office.com/price/" target="_blank" rel="noopener">GMOバーチャルオフィス 公式サイト</a></td></tr>
+            <tr><th>NAWABARI</th><td data-label="特商法の表記">利用可と記載。規約第16条により、請求があれば遅滞なく開示する旨を書く。ネットオークションでは住所を使えない(FAQ)</td><td data-label="住所利用の主なプラン">月額1,100円〜</td><td data-label="返品の受け取り">公式サイトで確認</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
           <caption>出典：各社公式サイト(2026年11月20日確認。NAWABARIの規約・FAQは2026年11月24日確認)。郵便の転送料などは別にかかります。料金・条件は変わることがあるため、契約前に公式サイトで確認してください。</caption>
         </table>
@@ -323,49 +361,136 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>レゾナンスは、ネットショップ(物販)の運営者向けに、特商法の表記用の住所プラン「R-INNOVATION」(550円/月、年間契約のみ、法人登記不可)も別のサイトで案内しています。コンテンツ販売やオンラインスクールは対象外とされています。</p>
       <p>入会金や転送料を含めた1年目の総額や、郵便の受け取り方の違いは、「<a href="../0010/">バーチャルオフィスの比較。個人事業主は「1年目の総額」と郵便の受け取り方で選ぶ</a>」で詳しく比べています。</p>
 
-      <!-- A8.net:レゾナンス(提携済み)。a8mat の値は変更しないこと -->
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>特商法の表記への利用ができると記載</span><span>郵便物の写真通知は無料</span><span>月1回転送は年間契約のみ</span></div>
         <h3>レゾナンス</h3>
-        <p>東京・横浜・大阪に店舗があるバーチャルオフィスです。公式サイトに、個人事業主の利用と、特商法の表記への利用ができることが記載されています。郵便物の写真通知は無料です。</p>
-        <ul>
-          <li>月1回転送プラン 990円/月(年間契約のみ)、週1回転送プラン 1,650円/月(年間契約)</li>
-          <li>入会金5,500円、デポジット1,000円〜(解約時に残高を返金)</li>
-          <li>追跡つき郵便・宅配の受け取りは1件300円</li>
-        </ul>
-        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+5Z6WX" target="_blank" rel="sponsored nofollow noopener"><img border="0" width="300" height="250" alt="バーチャルオフィスのレゾナンス" src="https://www21.a8.net/svt/bgt?aid=261120266540&wid=001&eno=01&mid=s00000022012001004000&mc=1"></a><img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+5Z6WX" alt=""></div>
-        <p style="margin:0">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+609HU" target="_blank" rel="sponsored nofollow noopener">「安いだけじゃない！」バーチャルオフィスのレゾナンス</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+609HU" alt=""></p>
+        <div class="svc-top">
+          <!-- A8.net:レゾナンス(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+5Z6WX" target="_blank" rel="sponsored nofollow noopener"><img border="0" width="300" height="250" alt="バーチャルオフィスのレゾナンス" src="https://www21.a8.net/svt/bgt?aid=261120266540&wid=001&eno=01&mid=s00000022012001004000&mc=1"></a><img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+5Z6WX" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>公式サイトに、個人事業主の利用と、特商法の表記への利用ができることが記載されている</li>
+                <li>郵便物の写真通知は無料</li>
+                <li>東京・横浜・大阪に店舗がある</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+609HU" target="_blank" rel="sponsored nofollow noopener">「安いだけじゃない！」バーチャルオフィスのレゾナンス</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+609HU" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>料金</th><td>月1回転送プラン 990円/月(年間契約のみ)、週1回転送プラン 1,650円/月(年間契約)</td></tr>
+          <tr><th>初期費用</th><td>入会金5,500円、デポジット1,000円〜(解約時に残高を返金)</td></tr>
+          <tr><th>受け取り</th><td>追跡つき郵便・宅配の受け取りは1件300円</td></tr>
+        </table>
       </div>
 
-      <!-- A8.net:バーチャルオフィス1(提携済み)。a8mat の値は変更しないこと -->
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>特商法の表記への利用ができると記載</span><span>月4回の郵便転送を含む</span><span>途中解約には応じない(公式に記載)</span></div>
         <h3>バーチャルオフィス1</h3>
-        <p>東京(渋谷・神保町)と広島に店舗があるバーチャルオフィスです。公式サイトに、特定商取引法に基づく表記への利用ができることが記載されています。申し込み時の本人確認は、オンライン(eKYC)で行います。</p>
-        <ul>
-          <li>基本プラン 880円/月(年払い10,560円)。月4回の郵便転送を含む</li>
-          <li>入会金5,500円(初年度のみ)、保証金0円。郵送費は別</li>
-          <li>途中解約には応じないと公式に記載。許認可の都合で利用できない業種あり</li>
-        </ul>
-        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5ZMCH" target="_blank" rel="sponsored nofollow noopener"><img border="0" width="300" height="250" alt="バーチャルオフィス1" src="https://www25.a8.net/svt/bgt?aid=261120266546&wid=001&eno=01&mid=s00000024633001006000&mc=1"></a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5ZMCH" alt=""></div>
-        <p style="margin:0">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YJRM" target="_blank" rel="sponsored nofollow noopener">月額880円+郵送費用で法人登記&amp;月4回転送付【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YJRM" alt=""></p>
+        <div class="svc-top">
+          <!-- A8.net:バーチャルオフィス1(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5ZMCH" target="_blank" rel="sponsored nofollow noopener"><img border="0" width="300" height="250" alt="バーチャルオフィス1" src="https://www25.a8.net/svt/bgt?aid=261120266546&wid=001&eno=01&mid=s00000024633001006000&mc=1"></a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5ZMCH" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>公式サイトに、特定商取引法に基づく表記への利用ができることが記載されている</li>
+                <li>東京(渋谷・神保町)と広島に店舗がある</li>
+                <li>申し込み時の本人確認は、オンライン(eKYC)で行う</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YJRM" target="_blank" rel="sponsored nofollow noopener">月額880円+郵送費用で法人登記&amp;月4回転送付【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YJRM" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>料金</th><td>基本プラン 880円/月(年払い10,560円)。月4回の郵便転送を含む</td></tr>
+          <tr><th>初期費用</th><td>入会金5,500円(初年度のみ)、保証金0円。郵送費は別</td></tr>
+          <tr><th>解約と業種</th><td>途中解約には応じないと公式に記載。許認可の都合で利用できない業種あり</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
-        <h3>DMMバーチャルオフィス・GMOバーチャルオフィス・NAWABARI</h3>
-        <p>住所だけを使う安いプランを選ぶ場合は、返品を受け取れるか、ホームページに住所を載せられるかを、プランごとに確認してください。</p>
-        <ul>
+      <p>住所だけを使う安いプランを選ぶ場合は、返品を受け取れるか、ホームページに住所を載せられるかを、プランごとに確認してください。</p>
+
+      <div class="svc">
+        <div class="svc-tags"><span>ミニマムは特商法の表記に使える</span><span>ミニマムはHP・名刺への住所掲載が不可</span><span>ミニマムは年間契約のみ</span></div>
+        <h3>DMMバーチャルオフィス</h3>
+        <div class="svc-top svc-top1">
+          <!-- バナーなし:DMMバーチャルオフィスのバナーは5種すべて「経営者・個人事業主が選ぶNo.1」入りで根拠を確認できないため載せない(2026-12-01) -->
           <!-- A8.net:DMMバーチャルオフィス(s00000022432001、提携済み)。a8mat の値は変更しないこと -->
-          <li><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt="">(ミニマムは特商法表記・返品の受け取りは可、HP・名刺への掲載は不可)</li>
-          <!-- A8LINK-PENDING: s00000023181001 -->
-          <li><a href="https://www.gmo-office.com/price/" target="_blank" rel="noopener">GMOバーチャルオフィスの料金プラン</a>(転送なしは郵便物の受け取り不可)</li>
-          <!-- A8.net:NAWABARI(s00000023157001、提携済み)。a8mat の値は変更しないこと -->
-          <li><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt="">(特定商取引法に基づく表記として住所利用が可能と記載。規約第16条の条件として、請求があれば遅滞なく開示する旨を書くこと。ネットオークションでは住所を使えないとFAQに記載)</li>
-        </ul>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>ミニマムプランは、特商法の表記と返品の受け取りは可で、HP・名刺への住所掲載は不可</li>
+                <li>ミニマムプランは660円/月(年間契約のみ)、入会金5,500円</li>
+                <li>ミニマムプランで受け取れるのは、返品・返送品と税金関連書類のみ</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>特商法の表記</th><td>ミニマムプランは、公式の料金表で「特商法表記や荷物の送り状への住所掲載」は可、「HPや名刺などの住所掲載(TOP/会社概要ページ等)」と法人登記は不可</td></tr>
+          <tr><th>返品の受け取り</th><td>ミニマムは返品・返送品と税金関連書類のみ受け取り可</td></tr>
+        </table>
       </div>
-      <!-- A8.net:NAWABARI バナー 素材020 300×250(提携済み)。a8mat の値は変更しないこと -->
-      <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+62MDD" rel="sponsored nofollow noopener" target="_blank">
+
+      <div class="svc">
+        <div class="svc-tags"><span>「住所のみ必要な方」向けのプランあり</span><span>転送なしは郵便物の受け取り不可</span><span>2027年1月20日から990円に改定予定</span></div>
+        <h3>GMOバーチャルオフィス</h3>
+        <div class="svc-top svc-top1">
+          <!-- A8LINK-PENDING: s00000023181001 -->
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>「ネットショップでの表記など、住所のみ必要な方」向けのプランがある</li>
+                <li>転送なしプランは660円/月(2027年1月20日から990円に改定予定)</li>
+                <li>転送なしプランは郵便物の受け取り不可</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.gmo-office.com/price/" target="_blank" rel="noopener">GMOバーチャルオフィス 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>料金</th><td>転送なし 660円/月(2027年1月20日から990円に改定予定)</td></tr>
+          <tr><th>返品の受け取り</th><td>転送なしは受け取り不可</td></tr>
+        </table>
+      </div>
+
+      <div class="svc">
+        <div class="svc-tags"><span>特商法の表記に使えると記載</span><span>請求があれば遅滞なく開示する旨を書く</span><span>ネットオークションでは住所を使えない</span></div>
+        <h3>NAWABARI</h3>
+        <div class="svc-top">
+          <!-- A8.net:NAWABARI(s00000023157001、提携済み)。a8mat の値は変更しないこと -->
+          <!-- A8.net:NAWABARI バナー 素材020 300×250(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+62MDD" rel="sponsored nofollow noopener" target="_blank">
 <img border="0" width="300" height="250" alt="" src="https://www22.a8.net/svt/bgt?aid=261120266515&wid=001&eno=01&mid=s00000023157001020000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+62MDD" alt="">
         <p class="bnr-note">月額1,100円はネットショップ運営プランの料金で、ほかに初期費用5,500円（キャンペーンで変わる場合あり）がかかります。このプランでは法人登記ができず、ネットオークションには住所を使えません。屋号を10個まで無料で追加できるのは、公式サイトでは個人利用の場合と案内されています。いずれも税込、2026年11月25日に公式サイトで確認。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>特定商取引法に基づく表記として住所利用が可能と記載されている</li>
+                <li>規約第16条で、請求があれば遅滞なく開示する旨を書くことが条件とされている</li>
+                <li>ネットオークションでは住所を使えないとFAQに記載</li>
+              </ul>
+              <p class="svc-d">2026年11月24日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>料金</th><td>月額1,100円〜</td></tr>
+        </table>
+      </div>
 
       <h2 id="s8">LPと表記はセットで管理する</h2>
       <p>最後に、広告運用の立場から、運用面の注意点を3つ挙げます。</p>

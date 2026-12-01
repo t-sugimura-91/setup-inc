@@ -118,8 +118,48 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .eyecatch svg, .eyecatch img{display:block; width:100%; height:auto;}
   .bnr{margin:0 0 18px; line-height:0; text-align:center;}
   .bnr .bnr-pr{display:block; max-width:100%; margin:0 auto 6px; text-align:left; line-height:1;}
-  .bnr .bnr-note{margin:8px 0 0; line-height:1.6; font-size:12.5px; color:var(--muted); text-align:center;}
+  .bnr .bnr-note{margin:8px 0 0; line-height:1.7; font-size:13.5px; color:var(--muted); text-align:left; max-width:336px;}
   .bnr img{max-width:100%; height:auto;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
+  .svc-top.svc-w336{grid-template-columns:336px 1fr;}
+  @media (max-width:640px){ .svc-top.svc-w336{grid-template-columns:1fr;} }
   .btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.04em; padding:12px 26px; border-radius:2px;}
   .btn:hover{background:var(--navy-lift);}
   .btn::after{content:" →";}
@@ -239,14 +279,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl w tbl-card">
         <table>
           <thead>
-            <tr><th>ツール</th><th>運営</th><th>公式の説明(要約)</th></tr>
+            <tr><th>ツール</th><th>運営</th><th>公式の説明(要約)</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>ロリポップ!AIホームページ</th><td data-label="運営">GMOペパボ株式会社</td><td data-label="公式の説明(要約)">AIの質問に答えるだけでサイトが完成し、最短10分で公開。テンプレートから作ることもでき、公開後もAIとの会話で修正できる</td></tr>
-            <tr><th>ジンドゥー AI ビルダー</th><td data-label="運営">株式会社KDDIウェブコミュニケーションズ</td><td data-label="公式の説明(要約)">直感的な編集と見た目の統一感を重視した、シンプルな操作性。細かく作り込む機能は、別サービスの「ジンドゥークリエイター」にある</td></tr>
-            <tr><th>ペライチ</th><td data-label="運営">ラクスル株式会社</td><td data-label="公式の説明(要約)">ホームページ作成サービス。全プランに「AIアシスト」が付く</td></tr>
+            <tr><th>ロリポップ!AIホームページ</th><td data-label="運営">GMOペパボ株式会社</td><td data-label="公式の説明(要約)">AIの質問に答えるだけでサイトが完成し、最短10分で公開。テンプレートから作ることもでき、公開後もAIとの会話で修正できる</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">【ロリポップ！AIホームページ】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ジンドゥー AI ビルダー</th><td data-label="運営">株式会社KDDIウェブコミュニケーションズ</td><td data-label="公式の説明(要約)">直感的な編集と見た目の統一感を重視した、シンプルな操作性。細かく作り込む機能は、別サービスの「ジンドゥークリエイター」にある</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ペライチ</th><td data-label="運営">ラクスル株式会社</td><td data-label="公式の説明(要約)">ホームページ作成サービス。全プランに「AIアシスト」が付く</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
-          <caption>各社の公式サイト・ヘルプをもとに運営者が要約(2026年11月20日確認)。</caption>
+          <caption>各社の公式サイト・ヘルプをもとに著者が要約(2026年11月20日確認)。</caption>
         </table>
       </div>
       <p>速い、安い、知識がいらない。このメリットは、どのツールにも共通しています。違いが出るのは、公開したあとに「ページを増やしたい」「広告を出して計測したい」「別のサービスに移りたい」となったときです。</p>
@@ -264,14 +304,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl w tbl-card">
         <table>
           <thead>
-            <tr><th>ツール</th><th>お試し・無料枠</th><th>有料プラン(税込)</th><th>払い方</th><th>途中解約</th></tr>
+            <tr><th>ツール</th><th>お試し・無料枠</th><th>有料プラン(税込)</th><th>払い方</th><th>途中解約</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>ロリポップ!AIホームページ</th><td data-label="お試し・無料枠">10日間無料(クレジットカード不要)。お試し中も公開できる</td><td data-label="有料プラン(税込)">1か月 1,540円/月、12か月 1,210円/月、24か月 1,100円/月、36か月 660円/月</td><td data-label="払い方">1か月は毎月払い。12か月以上は期間分を一括払い</td><td data-label="途中解約">期間の途中の解約・返金はできない(満了日まで使える)</td></tr>
-            <tr><th>ジンドゥー AI ビルダー</th><td data-label="お試し・無料枠">Freeプラン(5ページ、○○○.jimdosite.com のURL、広告表示あり)</td><td data-label="有料プラン(税込)">Start 1,290円/月、Grow 2,070円/月(12か月契約の月額換算)</td><td data-label="払い方">1・12・24か月から選び、期間分を一括請求</td><td data-label="途中解約">更新日の7日前までに解約。途中解約の返金はない</td></tr>
-            <tr><th>ペライチ</th><td data-label="お試し・無料枠">お試しビジネスプラン(1か月0円。タグ埋め込みは使えない)</td><td data-label="有料プラン(税込)">ライト 1,628円/月、レギュラー 3,278円/月、ビジネス 4,378円/月、プロフェッショナル 7,678円/月</td><td data-label="払い方">月契約、1・2・5年契約(年契約は割安と案内)</td><td data-label="途中解約">日割りの返金はない。契約終了日までは有料機能を使える</td></tr>
+            <tr><th>ロリポップ!AIホームページ</th><td data-label="お試し・無料枠">10日間無料(クレジットカード不要)。お試し中も公開できる</td><td data-label="有料プラン(税込)">1か月 1,540円/月、12か月 1,210円/月、24か月 1,100円/月、36か月 660円/月</td><td data-label="払い方">1か月は毎月払い。12か月以上は期間分を一括払い</td><td data-label="途中解約">期間の途中の解約・返金はできない(満了日まで使える)</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">【ロリポップ！AIホームページ】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ジンドゥー AI ビルダー</th><td data-label="お試し・無料枠">Freeプラン(5ページ、○○○.jimdosite.com のURL、広告表示あり)</td><td data-label="有料プラン(税込)">Start 1,290円/月、Grow 2,070円/月(12か月契約の月額換算)</td><td data-label="払い方">1・12・24か月から選び、期間分を一括請求</td><td data-label="途中解約">更新日の7日前までに解約。途中解約の返金はない</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ペライチ</th><td data-label="お試し・無料枠">お試しビジネスプラン(1か月0円。タグ埋め込みは使えない)</td><td data-label="有料プラン(税込)">ライト 1,628円/月、レギュラー 3,278円/月、ビジネス 4,378円/月、プロフェッショナル 7,678円/月</td><td data-label="払い方">月契約、1・2・5年契約(年契約は割安と案内)</td><td data-label="途中解約">日割りの返金はない。契約終了日までは有料機能を使える</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
-          <caption>各社の公式の料金ページ・ヘルプ・利用規約をもとに運営者が作成(2026年11月20日確認。ペライチは2026年11月24日確認)。ペライチの無料のフリープランは、2025年10月1日から公開できるページ数が0枚です。</caption>
+          <caption>各社の公式の料金ページ・ヘルプ・利用規約をもとに著者が作成(2026年11月20日確認。ペライチは2026年11月24日確認)。ペライチの無料のフリープランは、2025年10月1日から公開できるページ数が0枚です。</caption>
         </table>
       </div>
       <p>注意したいのは、<strong>「月額◯円」の表示と、最初に払う額が違う</strong>ことです。ロリポップ!AIホームページの660円は36か月分の一括払い(23,760円)のときの月あたりの金額で、ジンドゥーの金額も12か月契約の月額換算です。長い期間でまとめて払うほど月あたりは安くなりますが、途中でやめても残りの期間分は戻りません。</p>
@@ -280,16 +320,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl w3">
         <table style="min-width:0">
           <thead>
-            <tr><th>ツール(プラン)</th><th class="num">1年目(税込)</th></tr>
+            <tr><th>ツール(プラン)</th><th class="num">1年目(税込)</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>ロリポップ!AIホームページ(12か月)</th><td class="num">14,520円<br><span style="font-size:12.5px">1,210円×12</span></td></tr>
-            <tr><th>ジンドゥー AI ビルダー(Start・12か月)</th><td class="num">15,480円<br><span style="font-size:12.5px">1,290円×12</span></td></tr>
-            <tr><th>ペライチ(ライト・月払い)</th><td class="num">19,536円<br><span style="font-size:12.5px">1,628円×12</span></td></tr>
-            <tr><th>ジンドゥー AI ビルダー(Grow・12か月)</th><td class="num">24,840円<br><span style="font-size:12.5px">2,070円×12</span></td></tr>
-            <tr><th>ペライチ(レギュラー・月払い)</th><td class="num">39,336円<br><span style="font-size:12.5px">3,278円×12</span></td></tr>
+            <tr><th>ロリポップ!AIホームページ(12か月)</th><td class="num">14,520円<br><span style="font-size:12.5px">1,210円×12</span></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">【ロリポップ！AIホームページ】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ジンドゥー AI ビルダー(Start・12か月)</th><td class="num">15,480円<br><span style="font-size:12.5px">1,290円×12</span></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ペライチ(ライト・月払い)</th><td class="num">19,536円<br><span style="font-size:12.5px">1,628円×12</span></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ジンドゥー AI ビルダー(Grow・12か月)</th><td class="num">24,840円<br><span style="font-size:12.5px">2,070円×12</span></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ペライチ(レギュラー・月払い)</th><td class="num">39,336円<br><span style="font-size:12.5px">3,278円×12</span></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
-          <caption>運営者による計算(2026年11月20日時点の公式の料金)。ロリポップ!AIホームページの12か月プランは、独自ドメイン1年分の取得費用を含みます。ほかのツールのドメイン代は計算に含めていません。</caption>
+          <caption>著者による計算(2026年11月20日時点の公式の料金)。ロリポップ!AIホームページの12か月プランは、独自ドメイン1年分の取得費用を含みます。ほかのツールのドメイン代は計算に含めていません。</caption>
         </table>
       </div>
       <p>いちばん安いプランだけで比べると、どれも年2万円以内に収まります。ただし、あとの章で見るように、<strong>アクセス解析やタグの埋め込みは上位のプランにしかない</strong>ツールがあります。広告で使うつもりなら、使いたい機能が入ったプランの金額で比べてください。</p>
@@ -307,8 +347,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>お知らせ・ブログ</th><td data-label="ロリポップ!AIホームページ">CMS機能で追加・更新できる</td><td data-label="ジンドゥー AI ビルダー">ブログ機能はない</td><td data-label="ペライチ">ビジネスプラン以上(CMS)</td></tr>
             <tr><th>アクセス解析・GA4</th><td data-label="ロリポップ!AIホームページ">公式ヘルプに記載なし</td><td data-label="ジンドゥー AI ビルダー">有料プランでGA4を接続できる</td><td data-label="ペライチ">ライトは不可、レギュラー以上</td></tr>
             <tr><th>HTML埋め込み・外部タグ</th><td data-label="ロリポップ!AIホームページ">公式ヘルプに記載なし</td><td data-label="ジンドゥー AI ビルダー">できない</td><td data-label="ペライチ">ライトは不可、レギュラー以上(お試し中は不可)</td></tr>
+                      <tr><th>公式サイト</th><td data-label="ロリポップ!AIホームページ"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">【ロリポップ！AIホームページ】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""> <span class="pr">PR</span></td><td data-label="ジンドゥー AI ビルダー"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""> <span class="pr">PR</span></td><td data-label="ペライチ"><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
-          <caption>各社の公式の料金ページ・ヘルプをもとに運営者が作成(2026年11月20日確認)。「記載なし」は、公式のヘルプで見つからなかったという意味で、できないという意味ではありません。</caption>
+          <caption>各社の公式の料金ページ・ヘルプをもとに著者が作成(2026年11月20日確認)。「記載なし」は、公式のヘルプで見つからなかったという意味で、できないという意味ではありません。</caption>
         </table>
       </div>
       <p>ジンドゥー AI ビルダーの公式ヘルプ「AIビルダーで対応していない機能について」には、HTMLの編集(埋め込み)、ブログ機能、ショップ機能、ページのパスワード保護が挙がっています。これらは、同じジンドゥーの別サービス「ジンドゥークリエイター」の機能です。<strong>AIで手早く作れる代わりに、作り込める範囲は絞られている</strong>と考えると分かりやすくなります。</p>
@@ -319,14 +360,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl w tbl-card">
         <table>
           <thead>
-            <tr><th>ツール</th><th>解約後のサイト</th><th>独自ドメイン</th><th>サイトのデータの持ち出し</th></tr>
+            <tr><th>ツール</th><th>解約後のサイト</th><th>独自ドメイン</th><th>サイトのデータの持ち出し</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>ロリポップ!AIホームページ</th><td data-label="解約後のサイト">公式に記載なし</td><td data-label="独自ドメイン"><strong>解約後も残る</strong>。ムームードメインの契約で、2年目以降の更新料は利用契約が終わったあとも利用者の負担(利用規約)</td><td data-label="サイトのデータの持ち出し">公式に記載なし</td></tr>
-            <tr><th>ジンドゥー AI ビルダー</th><td data-label="解約後のサイト">Freeプランに戻り、サイトは削除されずに残る。独自ドメイン・広告非表示などは使えなくなる</td><td data-label="独自ドメイン"><strong>解約時に移管しないと廃止</strong>。そのドメインのメールも使えなくなる。移管には認証コード(AuthCode)が必要</td><td data-label="サイトのデータの持ち出し">公式に記載なし</td></tr>
-            <tr><th>ペライチ</th><td data-label="解約後のサイト">ページは非公開で残る(フリープランは公開0枚)。独自ドメインで公開していたページも非公開</td><td data-label="独自ドメイン"><strong>有料プランを解約しても、ペライチで取ったドメインは解約されない</strong>(自動更新を別に止める必要あり)</td><td data-label="サイトのデータの持ち出し">公式に記載なし</td></tr>
+            <tr><th>ロリポップ!AIホームページ</th><td data-label="解約後のサイト">公式に記載なし</td><td data-label="独自ドメイン"><strong>解約後も残る</strong>。ムームードメインの契約で、2年目以降の更新料は利用契約が終わったあとも利用者の負担(利用規約)</td><td data-label="サイトのデータの持ち出し">公式に記載なし</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">【ロリポップ！AIホームページ】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ジンドゥー AI ビルダー</th><td data-label="解約後のサイト">Freeプランに戻り、サイトは削除されずに残る。独自ドメイン・広告非表示などは使えなくなる</td><td data-label="独自ドメイン"><strong>解約時に移管しないと廃止</strong>。そのドメインのメールも使えなくなる。移管には認証コード(AuthCode)が必要</td><td data-label="サイトのデータの持ち出し">公式に記載なし</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ペライチ</th><td data-label="解約後のサイト">ページは非公開で残る(フリープランは公開0枚)。独自ドメインで公開していたページも非公開</td><td data-label="独自ドメイン"><strong>有料プランを解約しても、ペライチで取ったドメインは解約されない</strong>(自動更新を別に止める必要あり)</td><td data-label="サイトのデータの持ち出し">公式に記載なし</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
-          <caption>各社の公式ヘルプ・利用規約をもとに運営者が作成(2026年11月20日確認)。出典は記事の最後にまとめています。</caption>
+          <caption>各社の公式ヘルプ・利用規約をもとに著者が作成(2026年11月20日確認)。出典は記事の最後にまとめています。</caption>
         </table>
       </div>
 
@@ -371,41 +412,104 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>制作も更新も任せたいなら<a href="../0013/">月額制の制作サービス</a>、計測や表示速度まで自分で決めたいなら<a href="../0002/">サーバーに置く方法</a>も候補になります。どれが正解ということではなく、条件で選んでください。</p>
 
       <p>AIツールで作ると決めた場合に、3つのツールで申し込む前に確認したい点をまとめます。</p>
-      <div class="pick">
-        <h3>ロリポップ!AIホームページ(GMOペパボ株式会社)</h3>
-        <ul>
-          <li>10日間無料、クレジットカード不要。お試し期間中も公開できる</li>
-          <li>12か月以上のプランは独自ドメイン1年分の取得費用込み(2年目以降は更新料がかかる)</li>
-          <li>期間の途中で解約しても返金はないので、お試しで確認してから期間を選ぶ</li>
-        </ul>
-        <!-- A8.net:ロリポップ!AIホームページ(提携済み)。a8mat の値は変更しないこと -->
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">【ロリポップ！AIホームページ】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""></p>
+      <div class="svc">
+        <div class="svc-tags"><span>10日間無料(クレジットカード不要)</span><span>12か月以上は独自ドメイン1年分込み</span><span>期間途中の解約・返金は不可</span></div>
+        <p class="svc-co">GMOペパボ株式会社</p>
+        <h3>ロリポップ!AIホームページ</h3>
+        <div class="svc-top">
+          <!-- A8.net:ロリポップ!AIホームページ バナー 素材004 300×250(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" rel="sponsored nofollow noopener" target="_blank">
+      <img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261120269274&wid=001&eno=01&mid=s00000000404029004000&mc=1"></a>
+      <img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" alt="">
+              <p class="bnr-note">公開までの時間は、文章や写真の用意によって変わります。料金はこのブロックの表をご覧ください。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>10日間無料、クレジットカード不要。お試し期間中も公開できる</li>
+                <li>12か月以上のプランは独自ドメイン1年分の取得費用込み(2年目以降は更新料がかかる)</li>
+                <li>期間の途中で解約しても返金はないので、お試しで確認してから期間を選ぶ</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net:ロリポップ!AIホームページ(提携済み)。a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">【ロリポップ！AIホームページ】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>有料プラン(税込)</th><td>1か月 1,540円/月、12か月 1,210円/月、24か月 1,100円/月、36か月 660円/月</td></tr>
+          <tr><th>払い方</th><td>1か月は毎月払い。12か月以上は期間分を一括払い</td></tr>
+          <tr><th>ページ数の上限</th><td>50ページ</td></tr>
+          <tr><th>アクセス解析・GA4</th><td>公式ヘルプに記載なし</td></tr>
+          <tr><th>HTML埋め込み・外部タグ</th><td>公式ヘルプに記載なし</td></tr>
+          <tr><th>解約後</th><td>サイトは公式に記載なし。独自ドメインは解約後も残る(ムームードメインの契約で、2年目以降の更新料は利用契約が終わったあとも利用者の負担、利用規約)</td></tr>
+        </table>
       </div>
-      <div class="pick">
-        <h3>ジンドゥー AI ビルダー(株式会社KDDIウェブコミュニケーションズ)</h3>
-        <ul>
-          <li>Freeプランから始められる(5ページ、ジンドゥーのサブドメイン)</li>
-          <li>独自ドメイン・アクセス解析・GA4の接続はStart以上</li>
-          <li>HTMLの埋め込みやブログが必要なら、同じジンドゥーの「クリエイター」と比べる</li>
-        </ul>
-        <!-- A8.net:ジンドゥー(提携済み)。a8mat の値は変更しないこと -->
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""></p>
+      <div class="svc">
+        <div class="svc-tags"><span>Freeプランから始められる</span><span>独自ドメイン・アクセス解析・GA4はStart以上</span><span>HTML埋め込みやブログはクリエイターと比較</span></div>
+        <p class="svc-co">株式会社KDDIウェブコミュニケーションズ</p>
+        <h3>ジンドゥー AI ビルダー</h3>
+        <div class="svc-top">
+          <!-- A8.net:ジンドゥー バナー 300×250 素材ID 019(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TVQUP" rel="sponsored nofollow noopener" target="_blank">
+      <img border="0" width="300" height="250" alt="" src="https://www20.a8.net/svt/bgt?aid=261120269277&wid=001&eno=01&mid=s00000003166005019000&mc=1"></a>
+      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TVQUP" alt=""><p class="bnr-note">『登録無料』は無料のFreeプランのことで、独自ドメイン・アクセス解析・GA4の接続は有料のStart以上です。『100種類以上のテンプレート』は同社の広告での表示で、本記事では確認していません。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>Freeプランから始められる(5ページ、ジンドゥーのサブドメイン)</li>
+                <li>独自ドメイン・アクセス解析・GA4の接続はStart以上</li>
+                <li>HTMLの埋め込みやブログが必要なら、同じジンドゥーの「クリエイター」と比べる</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net:ジンドゥー(提携済み)。a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>お試し・無料枠</th><td>Freeプラン(5ページ、○○○.jimdosite.com のURL、広告表示あり)</td></tr>
+          <tr><th>有料プラン(税込)</th><td>Start 1,290円/月、Grow 2,070円/月(12か月契約の月額換算)</td></tr>
+          <tr><th>払い方</th><td>1・12・24か月から選び、期間分を一括請求</td></tr>
+          <tr><th>途中解約</th><td>更新日の7日前までに解約。途中解約の返金はない</td></tr>
+          <tr><th>ページ数の上限</th><td>Free 5 / Start 10 / Grow 50</td></tr>
+          <tr><th>解約後</th><td>Freeプランに戻り、サイトは削除されずに残る。独自ドメイン・広告非表示などは使えなくなる</td></tr>
+        </table>
       </div>
-      <div class="pick">
-        <h3>ペライチ(ラクスル株式会社)</h3>
-        <ul>
-          <li>全プランにAIアシストが付く。独自ドメインも全プランで使える</li>
-          <li>タグの埋め込みとアクセス解析はレギュラープラン以上</li>
-          <li>有料プランを解約しても、ペライチで取ったドメインは残る(更新は別に管理)</li>
-        </ul>
-        <!-- A8.net:ペライチ(s00000019081001、提携済み)。a8mat の値は変更しないこと -->
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""></p>
+      <div class="svc">
+        <div class="svc-tags"><span>AIアシストは全プランに付く</span><span>独自ドメインは全プランで可</span><span>お試しビジネスプランは1か月0円</span></div>
+        <p class="svc-co">ラクスル株式会社</p>
+        <h3>ペライチ</h3>
+        <div class="svc-top svc-w336">
+          <!-- A8.net:ペライチ バナー 素材016 336×280(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:336px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+61RI9" rel="sponsored nofollow noopener" target="_blank">
+      <img border="0" width="336" height="280" alt="" src="https://www24.a8.net/svt/bgt?aid=261119262444&wid=001&eno=01&mid=s00000019081001016000&mc=1"></a>
+      <img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+61RI9" alt="">
+              <p class="bnr-note">作成後に直せる範囲と計測タグの条件は、上の一覧のとおりプランで変わります。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>全プランにAIアシストが付く。独自ドメインも全プランで使える</li>
+                <li>タグの埋め込みとアクセス解析はレギュラープラン以上</li>
+                <li>有料プランを解約しても、ペライチで取ったドメインは残る(更新は別に管理)</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認(料金は2026年11月24日に確認)</p>
+            </div>
+            <!-- A8.net:ペライチ(s00000019081001、提携済み)。a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>お試し・無料枠</th><td>お試しビジネスプラン(1か月0円。タグ埋め込みは使えない)</td></tr>
+          <tr><th>有料プラン(税込)</th><td>ライト 1,628円/月、レギュラー 3,278円/月、ビジネス 4,378円/月、プロフェッショナル 7,678円/月</td></tr>
+          <tr><th>払い方</th><td>月契約、1・2・5年契約(年契約は割安と案内)</td></tr>
+          <tr><th>途中解約</th><td>日割りの返金はない。契約終了日までは有料機能を使える</td></tr>
+          <tr><th>ページ数の上限</th><td>ライト 3 / レギュラー 5 / ビジネス・プロ 20</td></tr>
+          <tr><th>解約後</th><td>ページは非公開で残る(フリープランは公開0枚)。独自ドメインで公開していたページも非公開</td></tr>
+        </table>
       </div>
-      <!-- A8.net:ペライチ バナー 素材016 336×280(提携済み)。a8mat の値は変更しないこと -->
-      <div class="bnr"><span class="bnr-pr" style="width:336px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+61RI9" rel="sponsored nofollow noopener" target="_blank">
-<img border="0" width="336" height="280" alt="" src="https://www24.a8.net/svt/bgt?aid=261119262444&wid=001&eno=01&mid=s00000019081001016000&mc=1"></a>
-<img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+61RI9" alt="">
-        <p class="bnr-note">作成後に直せる範囲と計測タグの条件は、上の一覧のとおりプランで変わります。</p></div>
 
       <h2 id="s9">よくある質問</h2>
       <dl class="faq">

@@ -119,6 +119,45 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .bnr{margin:0 0 18px; line-height:0;}
   .bnr .bnr-pr{display:block; max-width:100%; margin:0 0 6px; text-align:left; line-height:1;}
   .bnr img{max-width:100%; height:auto;}
+  .bnr .bnr-note{margin:8px 0 0; line-height:1.7; font-size:13.5px; color:var(--muted); text-align:left; max-width:336px;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.04em; padding:12px 26px; border-radius:2px;}
   .btn:hover{background:var(--navy-lift);}
   .btn::after{content:" →";}
@@ -229,7 +268,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <ul>
           <li>6サービスのうち、<strong>解約後にサイトのデータ(HTMLなど)を持ち出せる</strong>と公式に書いているところはなかった</li>
           <li>ドメインは扱いが分かれる。ビズサイは解約後に有償で譲渡、サクペジは13か月目以降に有償で移行できる。ロリポップ!AIホームページは、ドメインをムームードメインの別契約として持つ形</li>
-          <li>広告・名刺・チラシにURLを載せるなら、<strong>ドメインだけは自分の名義で持つ</strong>のが運営者の判断基準。契約前に、ドメインの名義と解約後の扱いを文面で確認する</li>
+          <li>広告・名刺・チラシにURLを載せるなら、<strong>ドメインだけは自分の名義で持つ</strong>のが著者の判断基準。契約前に、ドメインの名義と解約後の扱いを文面で確認する</li>
         </ul>
       </div>
 
@@ -246,7 +285,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>サイトのデータ</th><td>制作会社に権利がある形が多い</td><td>納品後は依頼者が持つ契約が多い</td></tr>
             <tr><th>解約・乗り換え</th><td>解約するとサイトの公開は終わることが多い</td><td>サーバーを移せば使い続けられる</td></tr>
           </tbody>
-          <caption>運営者による一般的な整理。実際の条件は契約によって違います。</caption>
+          <caption>著者による一般的な整理。実際の条件は契約によって違います。</caption>
         </table>
       </div>
       <p>サブスクは「サイトを借りている」形に近いと考えると分かりやすくなります。借りているので最初は安く、やめれば返す。だからこそ、<strong>返すときに何を持って帰れるか</strong>を、借りる前に確認しておく必要があります。</p>
@@ -256,89 +295,179 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl w tbl-card">
         <table>
           <thead>
-            <tr><th>サービス</th><th>月額(税込)</th><th>初期費用</th><th>最低契約期間</th><th>解約の申告</th></tr>
+            <tr><th>サービス</th><th>月額(税込)</th><th>初期費用</th><th>最低契約期間</th><th>解約の申告</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>ホームページドットコム</th><td data-label="月額(税込)">公式に掲載なし(見積もり)</td><td data-label="初期費用">0円から(公式の表記)</td><td data-label="最低契約期間">公式に記載なし</td><td data-label="解約の申告">公式に記載なし</td></tr>
-            <tr><th>サクペジ</th><td data-label="月額(税込)">11,000円(ライト。制作費0円+保守)</td><td data-label="初期費用">0円</td><td data-label="最低契約期間">12か月</td><td data-label="解約の申告">公式に記載なし</td></tr>
-            <tr><th>ロリポップ!定額ホームページ制作</th><td data-label="月額(税込)">10,063円(ベーシック・年払いの月あたり)</td><td data-label="初期費用">年払い0円/月払い5,500円</td><td data-label="最低契約期間">なし</td><td data-label="解約の申告">申告の1か月後に解約</td></tr>
-            <tr><th>ロリポップ!AIホームページ</th><td data-label="月額(税込)">660円(36か月一括)〜1,540円(1か月)</td><td data-label="初期費用">0円</td><td data-label="最低契約期間">選んだ期間(1〜36か月)</td><td data-label="解約の申告">期間の途中は解約できない</td></tr>
-            <tr><th>ビズサイ</th><td data-label="月額(税込)">5,478円(シンプル)</td><td data-label="初期費用">0円</td><td data-label="最低契約期間">なし</td><td data-label="解約の申告">30日前まで</td></tr>
-            <tr><th>ZIUS</th><td data-label="月額(税込)">3,630円(基本1,100円+スターターパック2,530円)</td><td data-label="初期費用">33,000円</td><td data-label="最低契約期間">1・6・12か月から選ぶ(自動更新)</td><td data-label="解約の申告">2か月前まで</td></tr>
+            <tr><th>ホームページドットコム</th><td data-label="月額(税込)">公式に掲載なし(見積もり)</td><td data-label="初期費用">0円から(公式の表記)</td><td data-label="最低契約期間">公式に記載なし</td><td data-label="解約の申告">公式に記載なし</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>サクペジ</th><td data-label="月額(税込)">11,000円(ライト。制作費0円+保守)</td><td data-label="初期費用">0円</td><td data-label="最低契約期間">12か月</td><td data-label="解約の申告">公式に記載なし</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" target="_blank" rel="sponsored nofollow noopener">【サクペジ】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ロリポップ!定額ホームページ制作</th><td data-label="月額(税込)">10,063円(ベーシック・年払いの月あたり)</td><td data-label="初期費用">年払い0円/月払い5,500円</td><td data-label="最低契約期間">なし</td><td data-label="解約の申告">申告の1か月後に解約</td><td data-label="公式サイト"><a href="https://lolipop.jp/lp/subscription-homepage/" target="_blank" rel="noopener">公式サイト</a></td></tr>
+            <tr><th>ロリポップ!AIホームページ</th><td data-label="月額(税込)">660円(36か月一括)〜1,540円(1か月)</td><td data-label="初期費用">0円</td><td data-label="最低契約期間">選んだ期間(1〜36か月)</td><td data-label="解約の申告">期間の途中は解約できない</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">ロリポップ!AIホームページ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ビズサイ</th><td data-label="月額(税込)">5,478円(シンプル)</td><td data-label="初期費用">0円</td><td data-label="最低契約期間">なし</td><td data-label="解約の申告">30日前まで</td><td data-label="公式サイト"><a href="https://www.webdeki.com/" target="_blank" rel="noopener">公式サイト</a></td></tr>
+            <tr><th>ZIUS</th><td data-label="月額(税込)">3,630円(基本1,100円+スターターパック2,530円)</td><td data-label="初期費用">33,000円</td><td data-label="最低契約期間">1・6・12か月から選ぶ(自動更新)</td><td data-label="解約の申告">2か月前まで</td><td data-label="公式サイト"><a href="https://zius.speever.jp/" target="_blank" rel="noopener">公式サイト</a></td></tr>
           </tbody>
-          <caption>各社の公式ページをもとに運営者が作成(2026年11月20日確認)。オプション料金は含みません。最新の料金は各社の公式サイトで確認してください。</caption>
+          <caption>各社の公式ページをもとに著者が作成(2026年11月20日確認)。オプション料金は含みません。最新の料金は各社の公式サイトで確認してください。</caption>
         </table>
       </div>
 
-      <div class="pick">
-        <h3>ホームページドットコム(株式会社ビジョン)</h3>
-        <p>東証プライム上場の株式会社ビジョンが運営する制作サービスです。担当者が訪問(またはオンライン)でヒアリングして制作します。公式サイトのプラン表は「ベーシック」「ブランディング」の2つで、5ページ・問い合わせフォーム1式・ライティング3ページ・最短2週間で納品と書かれています。</p>
-        <ul>
-          <li>料金は公式サイトに掲載がなく、要望を聞いたうえでの見積もり。支払いは現金一括・分割・クレジットから選べる(公式FAQ)</li>
-          <li>見積額には、サーバー・ドメインの取得とサポートの費用が含まれる(公式FAQ)</li>
-          <li>簡単な文字の修正は、自分で無料でできる(公式FAQ)</li>
-          <li>解約や最低契約期間、解約後のサイトの扱いは、公式サイトでは確認できなかった。見積もりのときに、下の「<a href="#s7">7つの質問</a>」で確認したい</li>
-        </ul>
-        <!-- A8.net:ホームページドットコム(提携済み)。a8mat の値は変更しないこと -->
-        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4AUMQ9" target="_blank" rel="sponsored nofollow noopener"><img border="0" width="300" height="250" alt="ホームページドットコム" src="https://www23.a8.net/svt/bgt?aid=261120266748&amp;wid=001&amp;eno=01&amp;mid=s00000007633026009000&amp;mc=1"></a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4AUMQ9" alt=""></div>
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""></p>
+      <div class="svc">
+        <div class="svc-tags"><span>料金は見積もり</span><span>訪問またはオンラインでヒアリング</span><span>簡単な文字の修正は無料(公式FAQ)</span></div>
+        <p class="svc-co">株式会社ビジョン(東証プライム上場)</p>
+        <h3>ホームページドットコム</h3>
+        <div class="svc-top">
+          <!-- A8.net:ホームページドットコム(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4AUMQ9" target="_blank" rel="sponsored nofollow noopener"><img border="0" width="300" height="250" alt="ホームページドットコム" src="https://www23.a8.net/svt/bgt?aid=261120266748&amp;wid=001&amp;eno=01&amp;mid=s00000007633026009000&amp;mc=1"></a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4AUMQ9" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>料金は公式サイトに掲載がなく、要望を聞いたうえでの見積もり。支払いは現金一括・分割・クレジットから選べる(公式FAQ)</li>
+                <li>見積額には、サーバー・ドメインの取得とサポートの費用が含まれる(公式FAQ)</li>
+                <li>解約や最低契約期間、解約後のサイトの扱いは、公式サイトでは確認できなかった</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net:ホームページドットコム(提携済み)。a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>制作の進め方</th><td>担当者が訪問(またはオンライン)でヒアリングして制作する</td></tr>
+          <tr><th>プラン</th><td>公式サイトのプラン表は「ベーシック」「ブランディング」の2つで、5ページ・問い合わせフォーム1式・ライティング3ページ・最短2週間で納品と書かれている</td></tr>
+          <tr><th>更新</th><td>簡単な文字の修正は、自分で無料でできる(公式FAQ)</td></tr>
+          <tr><th>確認したいこと</th><td>解約や最低契約期間、解約後のサイトの扱いは、見積もりのときに、下の「<a href="#s7">7つの質問</a>」で確認したい</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
-        <h3>サクペジ(Linklet株式会社)</h3>
-        <p>Web広告の運用やインサイドセールスも手がける Linklet株式会社 のサブスク型制作サービスです。料金は「制作費」と「保守費用」に分かれていて、いちばん安いライトプランは制作費0円・保守費用 月10,000円(税別)です。</p>
-        <ul>
-          <li>保守費用は全プランで最低12か月(12回払い)。スタンダード・プレミアムは制作費も12か月払い(一括払いも可)</li>
-          <li>13か月目以降は、①月2時間までの修正込みのサイト管理 月11,000円、②サイト管理のみ 月5,500円(いずれも税込)から選べる</li>
-          <li>ドメインとサーバーの契約はサクペジ側が行い、希望すれば<strong>13か月目以降に有償で移行</strong>できる(公式FAQ)</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>制作費0円(ライトプラン)</span><span>保守費用は最低12か月</span><span>ドメイン移行は13か月目以降(有償)</span></div>
+        <p class="svc-co">Linklet株式会社</p>
+        <h3>サクペジ</h3>
+        <div class="svc-top">
+          <!-- A8.net:サクペジ バナー 300×250 素材ID 008(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CBJYGI+2BZM+4GSR29" rel="sponsored nofollow noopener" target="_blank">
+      <img border="0" width="300" height="250" alt="" src="https://www23.a8.net/svt/bgt?aid=261120266745&wid=001&eno=01&mid=s00000010885027008000&mc=1"></a>
+      <img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOQ+CBJYGI+2BZM+4GSR29" alt=""><p class="bnr-note">『安心・高品質』は同社の広告での表現です。バナーの『月額1万円』は、ライトプランの保守費用(税別。税込11,000円、最低12か月)で、制作費は0円です。13か月目以降は、月11,000円または月5,500円(いずれも税込)のサイト管理から選びます。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>ライトプランは制作費0円、保守費用は月10,000円(税別)。保守費用は全プランで最低12か月(12回払い)</li>
+                <li>13か月目以降は、①月2時間までの修正込みのサイト管理 月11,000円、②サイト管理のみ 月5,500円(いずれも税込)から選べる</li>
+                <li>ドメインとサーバーの契約はサクペジ側が行い、希望すれば<strong>13か月目以降に有償で移行</strong>できる(公式FAQ)</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net:サクペジ(提携済み)。a8mat の値と文言は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" target="_blank" rel="sponsored nofollow noopener">【サクペジ】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>運営</th><td>Web広告の運用やインサイドセールスも手がける Linklet株式会社のサブスク型制作サービス</td></tr>
+          <tr><th>料金の分け方</th><td>料金は「制作費」と「保守費用」に分かれている</td></tr>
+          <tr><th>制作費の支払い</th><td>スタンダード・プレミアムは制作費も12か月払い(一括払いも可)</td></tr>
+        </table>
         <p class="src">※サクペジの公式ページは2つあり(lnkinc.net と sakupeji.lnkinc.net)、スタンダード・プレミアムの料金の書き方が違います。この記事は lnkinc.net の表記を基準にしています。</p>
-        <!-- A8.net:サクペジ(提携済み)。a8mat の値と文言は変更しないこと -->
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" target="_blank" rel="sponsored nofollow noopener">【サクペジ】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" alt=""></p>
       </div>
 
-      <div class="pick">
-        <h3>ロリポップ!定額ホームページ制作プラン(GMOペパボ株式会社)</h3>
-        <p>レンタルサーバーのロリポップ!が提供する、取材から制作・更新代行まで任せる定額プランです。基本は6ページ構成で、更新代行(月5回程度)が含まれます。</p>
-        <ul>
-          <li>ベーシック 年間払い120,758円(月あたり10,063円)、スタンダード 月払い12,078円(年間払いなら月あたり11,072円)、プレミアム 年間払いの月あたり13,088円。月払いは初回の契約手数料5,500円がかかる</li>
-          <li>最低利用期間・違約金はなし。解約は申告の1か月後。年間払いは期間内に解約しても返金なし(公式FAQ)</li>
-          <li>サーバーとドメインは、ロリポップが指定する事業者(ROS株式会社)が契約・管理する</li>
-          <li>個人事業主の申し込みも受け付けている(公式FAQ)</li>
-        </ul>
-        <p class="src">公式サイト：<a href="https://lolipop.jp/lp/subscription-homepage/" target="_blank" rel="noopener">ロリポップ!定額ホームページ制作プラン</a></p>
+      <div class="svc">
+        <div class="svc-tags"><span>最低利用期間・違約金なし</span><span>更新代行(月5回程度)が含まれる</span><span>個人事業主の申し込みも可</span></div>
+        <p class="svc-co">GMOペパボ株式会社</p>
+        <h3>ロリポップ!定額ホームページ制作プラン</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>レンタルサーバーのロリポップ!が提供する、取材から制作・更新代行まで任せる定額プラン。基本は6ページ構成で、更新代行(月5回程度)が含まれる</li>
+                <li>最低利用期間・違約金はなし。解約は申告の1か月後。年間払いは期間内に解約しても返金なし(公式FAQ)</li>
+                <li>サーバーとドメインは、ロリポップが指定する事業者(ROS株式会社)が契約・管理する</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://lolipop.jp/lp/subscription-homepage/" target="_blank" rel="noopener">ロリポップ!定額ホームページ制作プラン 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>料金</th><td>ベーシック 年間払い120,758円(月あたり10,063円)、スタンダード 月払い12,078円(年間払いなら月あたり11,072円)、プレミアム 年間払いの月あたり13,088円。月払いは初回の契約手数料5,500円がかかる</td></tr>
+          <tr><th>申し込み</th><td>個人事業主の申し込みも受け付けている(公式FAQ)</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
-        <h3>ロリポップ!AIホームページ(GMOペパボ株式会社)</h3>
-        <p>ほかの5つと違い、<strong>制作を任せるのではなく、AIとの会話で自分で作る</strong>サービスです。10日間の無料お試しがあり、契約期間(1・12・24・36か月)を選んで一括で払います。</p>
-        <ul>
-          <li>1か月 1,540円/月、12か月 1,210円/月、24か月 1,100円/月、36か月 660円/月(いずれも税込)</li>
-          <li>12か月以上のプランは、独自ドメイン1年分の取得費用が含まれる。ドメインは姉妹サービスのムームードメインで管理し、2年目以降の更新料は利用者の負担</li>
-          <li>契約期間の途中での解約・返金はできない(期間満了日までは使える)</li>
-        </ul>
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">ロリポップ!AIホームページ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""></p>
+      <div class="svc">
+        <div class="svc-tags"><span>AIとの会話で自分で作る</span><span>無料お試し10日間</span><span>期間途中の解約・返金は不可</span></div>
+        <p class="svc-co">GMOペパボ株式会社</p>
+        <h3>ロリポップ!AIホームページ</h3>
+        <div class="svc-top">
+          <!-- A8.net:ロリポップ!AIホームページ バナー 素材004 300×250(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" rel="sponsored nofollow noopener" target="_blank">
+      <img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261120269274&wid=001&eno=01&mid=s00000000404029004000&mc=1"></a>
+      <img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" alt="">
+              <p class="bnr-note">公開までの時間は、文章や写真の用意によって変わります。料金はこのブロックの表をご覧ください。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>ほかの5つと違い、制作を任せるのではなく、AIとの会話で自分で作るサービス。10日間の無料お試しがある</li>
+                <li>12か月以上のプランは、独自ドメイン1年分の取得費用が含まれる。ドメインは姉妹サービスのムームードメインで管理し、2年目以降の更新料は利用者の負担</li>
+                <li>契約期間の途中での解約・返金はできない(期間満了日までは使える)</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net: a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">ロリポップ!AIホームページ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>契約期間</th><td>1・12・24・36か月から選んで一括で払う</td></tr>
+          <tr><th>月額(税込)</th><td>1か月 1,540円/月、12か月 1,210円/月、24か月 1,100円/月、36か月 660円/月</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
-        <h3>ビズサイ(株式会社アクセスジャパン)</h3>
-        <p>札幌の株式会社アクセスジャパンが運営する、月額定額制の制作サービスです。初期費用・制作費・解約料が0円で、テンプレートを使わずに制作すると書かれています。</p>
-        <ul>
-          <li>シンプル 5,478円、スタンダード 8,778円、プレミアム 10,978円、EC 14,278円(いずれも税込の月額)。12か月契約にすると1か月分が無料</li>
-          <li>最低契約期間なし。解約は希望月の30日前までに申し出て、申告後1か月分の料金はかかる。解約後1年間は再契約できない</li>
-          <li>ドメイン・サーバー代は月額に含まれる(.jp系のドメインは別料金)</li>
-        </ul>
-        <p class="src">公式サイト：<a href="https://www.webdeki.com/" target="_blank" rel="noopener">ビズサイ</a></p>
+      <div class="svc">
+        <div class="svc-tags"><span>初期費用・制作費・解約料が0円</span><span>最低契約期間なし</span><span>解約後1年間は再契約できない</span></div>
+        <p class="svc-co">札幌の株式会社アクセスジャパン</p>
+        <h3>ビズサイ</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>初期費用・制作費・解約料が0円で、テンプレートを使わずに制作すると書かれている</li>
+                <li>最低契約期間なし。解約は希望月の30日前までに申し出て、申告後1か月分の料金はかかる。解約後1年間は再契約できない</li>
+                <li>ドメイン・サーバー代は月額に含まれる(.jp系のドメインは別料金)</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.webdeki.com/" target="_blank" rel="noopener">ビズサイ 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>運営</th><td>札幌の株式会社アクセスジャパンが運営する、月額定額制の制作サービス</td></tr>
+          <tr><th>月額(税込)</th><td>シンプル 5,478円、スタンダード 8,778円、プレミアム 10,978円、EC 14,278円。12か月契約にすると1か月分が無料</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
-        <h3>ZIUS(ライド株式会社)</h3>
-        <p>月額1,100円からのテンプレート型の制作サービスです。ただし、サーバー・独自ドメイン(.comなど)・SSL証明書をまとめた「スターターパック」月2,530円が別にかかり、すべてのプランで初期費用33,000円がかかります。</p>
-        <ul>
-          <li>基本プラン(5ページ以下)1,100円、カスタマイズプラン 3,520円、オリジナルプラン 5,720円(いずれも税込の月額)</li>
-          <li>支払いのサイクルは1・6・12か月から選び、自動更新。解約は解約予定日の2か月前までに手続き。途中解約は残り期間の返金なし</li>
-        </ul>
-        <p class="src">公式サイト：<a href="https://zius.speever.jp/" target="_blank" rel="noopener">ZIUS</a></p>
+      <div class="svc">
+        <div class="svc-tags"><span>初期費用33,000円</span><span>スターターパック月2,530円が別</span><span>途中解約は残り期間の返金なし</span></div>
+        <p class="svc-co">ライド株式会社</p>
+        <h3>ZIUS</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>月額1,100円からのテンプレート型の制作サービス</li>
+                <li>サーバー・独自ドメイン(.comなど)・SSL証明書をまとめた「スターターパック」月2,530円が別にかかり、すべてのプランで初期費用33,000円がかかる</li>
+                <li>支払いのサイクルは1・6・12か月から選び、自動更新。解約は解約予定日の2か月前までに手続き。途中解約は残り期間の返金なし</li>
+              </ul>
+              <p class="svc-d">2026年11月20日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://zius.speever.jp/" target="_blank" rel="noopener">ZIUS 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>月額(税込)</th><td>基本プラン(5ページ以下)1,100円、カスタマイズプラン 3,520円、オリジナルプラン 5,720円</td></tr>
+        </table>
       </div>
 
       <h2 id="s4">3年間の総額で比べる</h2>
@@ -346,17 +475,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl w3">
         <table>
           <thead>
-            <tr><th>サービス(プラン)</th><th>計算</th><th class="num">3年間の総額(税込)</th></tr>
+            <tr><th>サービス(プラン)</th><th>計算</th><th class="num">3年間の総額(税込)</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>ロリポップ!AIホームページ(36か月)</th><td>660円×36</td><td class="num">23,760円</td></tr>
-            <tr><th>ZIUS(基本プラン)</th><td>33,000円+3,630円×36</td><td class="num">163,680円</td></tr>
-            <tr><th>ビズサイ(シンプル・月払い)</th><td>5,478円×36</td><td class="num">197,208円</td></tr>
-            <tr><th>サクペジ(ライト)</th><td>11,000円×12+5,500円×24</td><td class="num">264,000円</td></tr>
-            <tr><th>ロリポップ!定額(ベーシック・年払い)</th><td>120,758円×3</td><td class="num">362,274円</td></tr>
-            <tr><th>ホームページドットコム</th><td>見積もり</td><td class="num">―</td></tr>
+            <tr><th>ロリポップ!AIホームページ(36か月)</th><td>660円×36</td><td class="num">23,760円</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">ロリポップ!AIホームページ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ZIUS(基本プラン)</th><td>33,000円+3,630円×36</td><td class="num">163,680円</td><td><a href="https://zius.speever.jp/" target="_blank" rel="noopener">公式サイト</a></td></tr>
+            <tr><th>ビズサイ(シンプル・月払い)</th><td>5,478円×36</td><td class="num">197,208円</td><td><a href="https://www.webdeki.com/" target="_blank" rel="noopener">公式サイト</a></td></tr>
+            <tr><th>サクペジ(ライト)</th><td>11,000円×12+5,500円×24</td><td class="num">264,000円</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" target="_blank" rel="sponsored nofollow noopener">【サクペジ】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ロリポップ!定額(ベーシック・年払い)</th><td>120,758円×3</td><td class="num">362,274円</td><td><a href="https://lolipop.jp/lp/subscription-homepage/" target="_blank" rel="noopener">公式サイト</a></td></tr>
+            <tr><th>ホームページドットコム</th><td>見積もり</td><td class="num">―</td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
-          <caption>運営者による計算(2026年11月20日時点の公式の料金)。サクペジは13か月目以降に「サイト管理のみ」を選んだ場合。AIホームページは2年目以降のドメイン更新料が別にかかります。ビズサイは12か月契約にすると1年あたり1か月分安くなります。</caption>
+          <caption>著者による計算(2026年11月20日時点の公式の料金)。サクペジは13か月目以降に「サイト管理のみ」を選んだ場合。AIホームページは2年目以降のドメイン更新料が別にかかります。ビズサイは12か月契約にすると1年あたり1か月分安くなります。</caption>
         </table>
       </div>
       <p>読み方の注意が3つあります。</p>
@@ -371,17 +500,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="tbl w tbl-card">
         <table>
           <thead>
-            <tr><th>サービス</th><th>解約後のサイト</th><th>サイトのデータ</th><th>ドメイン</th><th>素材(写真・文章)</th></tr>
+            <tr><th>サービス</th><th>解約後のサイト</th><th>サイトのデータ</th><th>ドメイン</th><th>素材(写真・文章)</th><th>公式サイト</th></tr>
           </thead>
           <tbody>
-            <tr><th>ホームページドットコム</th><td data-label="解約後のサイト">公式に記載なし</td><td data-label="サイトのデータ">公式に記載なし</td><td data-label="ドメイン">公式に記載なし</td><td data-label="素材(写真・文章)">公式に記載なし</td></tr>
-            <tr><th>サクペジ</th><td data-label="解約後のサイト">公式に記載なし</td><td data-label="サイトのデータ">公式に記載なし</td><td data-label="ドメイン">13か月目以降に有償で移行できる</td><td data-label="素材(写真・文章)">公式に記載なし</td></tr>
-            <tr><th>ロリポップ!定額</th><td data-label="解約後のサイト">削除される</td><td data-label="サイトのデータ">渡せない(権利はROS株式会社)</td><td data-label="ドメイン">利用管理権限はROS株式会社</td><td data-label="素材(写真・文章)">提供した写真・自分で書いたブログ文は返却される</td></tr>
-            <tr><th>ロリポップ!AIホームページ</th><td data-label="解約後のサイト">公式に記載なし</td><td data-label="サイトのデータ">持ち出し方法の記載は見当たらない</td><td data-label="ドメイン">ムームードメインの別契約として残る(更新料は自己負担)</td><td data-label="素材(写真・文章)">AIが作ったコンテンツの著作権は利用者に帰属</td></tr>
-            <tr><th>ビズサイ</th><td data-label="解約後のサイト">公開停止</td><td data-label="サイトのデータ">公式に記載なし</td><td data-label="ドメイン">希望すれば譲渡できる(手数料あり)</td><td data-label="素材(写真・文章)">希望すれば譲渡できる(手数料あり)</td></tr>
-            <tr><th>ZIUS</th><td data-label="解約後のサイト">移管は禁止</td><td data-label="サイトのデータ">持ち出しは禁止</td><td data-label="ドメイン">公式に記載なし</td><td data-label="素材(写真・文章)">公式に記載なし</td></tr>
+            <tr><th>ホームページドットコム</th><td data-label="解約後のサイト">公式に記載なし</td><td data-label="サイトのデータ">公式に記載なし</td><td data-label="ドメイン">公式に記載なし</td><td data-label="素材(写真・文章)">公式に記載なし</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>サクペジ</th><td data-label="解約後のサイト">公式に記載なし</td><td data-label="サイトのデータ">公式に記載なし</td><td data-label="ドメイン">13か月目以降に有償で移行できる</td><td data-label="素材(写真・文章)">公式に記載なし</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" target="_blank" rel="sponsored nofollow noopener">【サクペジ】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ロリポップ!定額</th><td data-label="解約後のサイト">削除される</td><td data-label="サイトのデータ">渡せない(権利はROS株式会社)</td><td data-label="ドメイン">利用管理権限はROS株式会社</td><td data-label="素材(写真・文章)">提供した写真・自分で書いたブログ文は返却される</td><td data-label="公式サイト"><a href="https://lolipop.jp/lp/subscription-homepage/" target="_blank" rel="noopener">公式サイト</a></td></tr>
+            <tr><th>ロリポップ!AIホームページ</th><td data-label="解約後のサイト">公式に記載なし</td><td data-label="サイトのデータ">持ち出し方法の記載は見当たらない</td><td data-label="ドメイン">ムームードメインの別契約として残る(更新料は自己負担)</td><td data-label="素材(写真・文章)">AIが作ったコンテンツの著作権は利用者に帰属</td><td data-label="公式サイト"><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">ロリポップ!AIホームページ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""> <span class="pr">PR</span></td></tr>
+            <tr><th>ビズサイ</th><td data-label="解約後のサイト">公開停止</td><td data-label="サイトのデータ">公式に記載なし</td><td data-label="ドメイン">希望すれば譲渡できる(手数料あり)</td><td data-label="素材(写真・文章)">希望すれば譲渡できる(手数料あり)</td><td data-label="公式サイト"><a href="https://www.webdeki.com/" target="_blank" rel="noopener">公式サイト</a></td></tr>
+            <tr><th>ZIUS</th><td data-label="解約後のサイト">移管は禁止</td><td data-label="サイトのデータ">持ち出しは禁止</td><td data-label="ドメイン">公式に記載なし</td><td data-label="素材(写真・文章)">公式に記載なし</td><td data-label="公式サイト"><a href="https://zius.speever.jp/" target="_blank" rel="noopener">公式サイト</a></td></tr>
           </tbody>
-          <caption>各社の公式FAQ・利用規約をもとに運営者が作成(2026年11月20日確認)。出典は記事の最後にまとめています。</caption>
+          <caption>各社の公式FAQ・利用規約をもとに著者が作成(2026年11月20日確認)。出典は記事の最後にまとめています。</caption>
         </table>
       </div>
 
@@ -423,7 +552,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <text x="567" y="290" font-size="13" fill="#5B6475" text-anchor="middle">作り直すのはサイトの中身だけ</text>
         </svg>
         <svg class="fig-narrow" viewBox="0 0 380 590" role="img" aria-label="解約したときの違い。ドメインを制作会社が持っている場合は、URLが使えなくなり、広告・QRコード・検索の評価・メールが止まる。ドメインを自分で持っている場合は、新しいサイトに同じURLをつなげば、そのまま使える。" style="width:100%;height:auto" font-family="'Zen Kaku Gothic New','Hiragino Sans',Meiryo,sans-serif"><text x="190" y="22" font-size="17" font-weight="700" fill="#14213D" text-anchor="middle">解約したとき、URLはどうなるか</text><rect x="10" y="38" width="360" height="262" rx="8" fill="#FBEFEF" stroke="#E7B9B5"/><text x="190" y="68" font-size="17" font-weight="700" fill="#B42318" text-anchor="middle">ドメインを制作会社が持っている</text><rect x="40" y="82" width="300" height="38" rx="6" fill="#fff" stroke="#E7B9B5"/><text x="190" y="107" font-size="15" fill="#14213D" text-anchor="middle">example.jp → 使えなくなる</text><text x="28" y="150" font-size="15" fill="#14213D">✕ 広告のリンク先がエラーで不承認</text><text x="28" y="178" font-size="15" fill="#14213D">✕ 名刺・チラシのQRコードが無効に</text><text x="28" y="206" font-size="15" fill="#14213D">✕ 新サイトへ転送(リダイレクト)できない</text><text x="28" y="234" font-size="15" fill="#14213D">✕ 独自ドメインのメールも止まる</text><text x="190" y="284" font-size="14" fill="#5B6475" text-anchor="middle">新しいドメインで一から出直し</text><rect x="10" y="316" width="360" height="262" rx="8" fill="#EEF3F9" stroke="#B9C8DC"/><text x="190" y="346" font-size="17" font-weight="700" fill="#14213D" text-anchor="middle">ドメインを自分で持っている</text><rect x="40" y="360" width="300" height="38" rx="6" fill="#fff" stroke="#B9C8DC"/><text x="190" y="385" font-size="15" fill="#14213D" text-anchor="middle">example.jp → 新サイトへつなぐ</text><text x="28" y="428" font-size="15" fill="#14213D">○ 広告のURLはそのまま使える</text><text x="28" y="456" font-size="15" fill="#14213D">○ 印刷物のQRコードも有効なまま</text><text x="28" y="484" font-size="15" fill="#14213D">○ 旧ページから新ページへ転送できる</text><text x="28" y="512" font-size="15" fill="#14213D">○ メールアドレスも変えずに済む</text><text x="190" y="562" font-size="14" fill="#5B6475" text-anchor="middle">作り直すのはサイトの中身だけ</text></svg>
-        <figcaption style="margin-top:10px;font-size:13px;color:#5B6475;line-height:1.7">運営者による整理。サイトのデータを持ち出せない場合でも、ドメインが手元にあれば、作り直したサイトを同じURLで公開できます。</figcaption>
+        <figcaption style="margin-top:10px;font-size:13px;color:#5B6475;line-height:1.7">著者による整理。サイトのデータを持ち出せない場合でも、ドメインが手元にあれば、作り直したサイトを同じURLで公開できます。</figcaption>
       </figure>
 
       <h3>URLが消えると止まるもの</h3>
@@ -454,11 +583,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div style="margin:32px 0;padding:26px 22px;background:#14213D;border-radius:10px;text-align:center">
         <p style="margin:0 0 6px;color:#FFE08A;font-weight:700;font-size:18px">ホームページドットコムに見積もりを依頼する</p>
         <p style="margin:0 0 16px;color:#fff;font-size:14px;line-height:1.7">料金は公式サイトに掲載がなく、要望に合わせた見積もりになります。上の7つの質問を、見積もりのときに一緒に確認してください。</p>
-        <a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;padding:14px 28px;background:#FFE08A;color:#14213D;font-weight:700;border-radius:6px;text-decoration:none">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt="">
+        <a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;padding:14px 28px;background:#FFE08A;color:#14213D;font-weight:700;border-radius:6px;text-decoration:none">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""> <span class="pr">PR</span>
       </div>
 
       <h2 id="s8">目的別の選び方</h2>
-      <p>どれが一番よいかは、何を優先するかで変わります。運営者は次の3つの条件で分けて考えます。</p>
+      <p>どれが一番よいかは、何を優先するかで変わります。著者は次の3つの条件で分けて考えます。</p>
       <h3>とにかく早く・安く公開したい、自分で触れる</h3>
       <p>自分で作るツールが候補です。ロリポップ!AIホームページは36か月プランなら月660円で、ドメインもムームードメインの契約として手元に残ります。ただし長期プランは途中で解約できないので、まず10日間の無料お試しで、作れるかどうかを確かめてから期間を選ぶのが安全です。AIで自分で作るツールの注意点は「<a href="../0014/">AIでホームページを作るデメリット</a>」で、3つのツールを比べています。1ページの小さなサイトで足りるなら、ペライチのようなホームページ作成サービスもあります(「<a href="../0006/">ペライチの料金プランを比較</a>」)。</p>
       <h3>制作も更新も任せたい、数年は使う</h3>

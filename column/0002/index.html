@@ -119,6 +119,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .bnr{margin:0 0 18px; line-height:0;}
   .bnr .bnr-pr{display:block; max-width:100%; margin:0 0 6px; text-align:left; line-height:1;}
   .bnr img{max-width:100%; height:auto;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.04em; padding:12px 26px; border-radius:2px;}
   .btn:hover{background:var(--navy-lift);}
   .btn::after{content:" →";}
@@ -284,35 +322,68 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <tbody>
             <tr><th>月額料金(税込)</th><td>990円〜<br>(36ヶ月契約時)</td><td>1,078円〜<br>(36ヶ月契約時)</td></tr>
             <tr><th>無料お試し</th><td>10日間</td><td>あり(期間は公式サイトで確認)</td></tr>
+            <tr><th>公式サイト</th><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+B0IPO2+CO4+6AZAQ" rel="sponsored nofollow noopener" target="_blank">エックスサーバーの公式サイトを見る</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGOWR+B0IPO2+CO4+6AZAQ" alt=""> <span class="pr">PR</span></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+BRWNHU+5GDG+5YRHE" rel="sponsored nofollow noopener" target="_blank">シンレンタルサーバーの公式サイトを見る</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGOWR+BRWNHU+5GDG+5YRHE" alt=""> <span class="pr">PR</span></td></tr>
           </tbody>
           <caption>出典：エックスサーバー公式サイト「料金プラン比較」、シンレンタルサーバー公式サイト「料金」「トップページ」(2026年11月19日確認)。料金・特典は変わることがあるため、申し込み前に公式サイトで確認してください。</caption>
         </table>
       </div>
 
-      <div class="pick">
-        <h3>エックスサーバー</h3>
-        <p>公式サイトでは、W3Techsの調査(2026年6月時点)をもとに国内シェアNo.1と案内されています。稼働率99.99%以上の実績や、サーバーデータの自動バックアップも公開されています。</p>
-        <ul>
-          <li><strong>向いている人</strong>：会社のLPを初めて自前で置く人、利用者の多さと安定性を重視する人</li>
-          <li>10日間の無料お試しがあり、契約前に管理画面の使い勝手を確認できます</li>
-        </ul>
-        <!-- A8.net バナー:エックスサーバー(素材ID 130 / 300×250 高解像度)。a8mat の値は変更しないこと -->
-        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+B0IPO2+CO4+6Q74X" rel="sponsored nofollow noopener" target="_blank"><img border="0" width="300" height="250" alt="" src="https://www22.a8.net/svt/bgt?aid=261119259666&wid=001&eno=01&mid=s00000001642001130000&mc=1"></a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGOWR+B0IPO2+CO4+6Q74X" alt=""></div>
-        <!-- A8.net 広告リンク:エックスサーバー(素材ID 059 テキスト)。a8mat の値は変更しないこと -->
-        <a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+B0IPO2+CO4+6AZAQ" rel="sponsored nofollow noopener" target="_blank">エックスサーバーの公式サイトを見る</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGOWR+B0IPO2+CO4+6AZAQ" alt="">
+      <div class="svc">
+        <div class="svc-tags"><span>初期費用0円</span><span>稼働率99.99%以上の実績(公式の案内)</span><span>無料お試し10日間</span></div>
+        <p class="svc-co">エックスサーバー株式会社</p>
+        <h3>エックスサーバー(スタンダード)</h3>
+        <div class="svc-top">
+          <!-- A8.net バナー:エックスサーバー(素材ID 130 / 300×250 高解像度)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+B0IPO2+CO4+6Q74X" rel="sponsored nofollow noopener" target="_blank"><img border="0" width="300" height="250" alt="" src="https://www22.a8.net/svt/bgt?aid=261119259666&wid=001&eno=01&mid=s00000001642001130000&mc=1"></a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGOWR+B0IPO2+CO4+6Q74X" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>公式サイトでは、W3Techsの調査(2026年6月時点)をもとに国内シェアNo.1と案内されている</li>
+                <li>稼働率99.99%以上の実績や、サーバーデータの自動バックアップも公開されている</li>
+                <li>10日間の無料お試しがあり、契約前に管理画面の使い勝手を確認できる</li>
+              </ul>
+              <p class="svc-d">2026年11月19日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net: a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+B0IPO2+CO4+6AZAQ" rel="sponsored nofollow noopener" target="_blank">エックスサーバーの公式サイトを見る</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGOWR+B0IPO2+CO4+6AZAQ" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>月額料金(税込)</th><td>990円〜(36ヶ月契約時)</td></tr>
+          <tr><th>初期費用など</th><td>初期費用0円。無料の独自SSLと自動バックアップあり</td></tr>
+          <tr><th>無料お試し</th><td>10日間</td></tr>
+          <tr><th>向いている人</th><td>会社のLPを初めて自前で置く人、利用者の多さと安定性を重視する人</td></tr>
+        </table>
       </div>
 
-      <div class="pick">
-        <h3>シンレンタルサーバー</h3>
-        <p>エックスサーバー社が、新しい技術を積極的に取り入れる方針で提供しているサービスです。最安のベーシックプランで仮想CPU 6コア・メモリ8GB・容量700GBと公式に案内されています。運用できるコンテンツのジャンルに制限がない点も公式に案内されています。</p>
-        <ul>
-          <li><strong>向いている人</strong>：最安プランの仕様を重視する人、新しい機能を早く使いたい人</li>
-          <li>最安プランの月額は、エックスサーバーより少し高めです</li>
-        </ul>
-        <!-- A8.net バナー:シンレンタルサーバー(素材ID 009 / 300×250 高解像度)。a8mat の値は変更しないこと -->
-        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+BRWNHU+5GDG+609HT" rel="sponsored nofollow noopener" target="_blank"><img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261119259712&wid=001&eno=01&mid=s00000025450001009000&mc=1"></a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGOWR+BRWNHU+5GDG+609HT" alt=""></div>
-        <!-- A8.net 広告リンク:シンレンタルサーバー(素材ID 002 テキスト)。a8mat の値は変更しないこと -->
-        <a class="btn" href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+BRWNHU+5GDG+5YRHE" rel="sponsored nofollow noopener" target="_blank">シンレンタルサーバーの公式サイトを見る</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGOWR+BRWNHU+5GDG+5YRHE" alt="">
+      <div class="svc">
+        <div class="svc-tags"><span>エックスサーバー社が提供</span><span>最安プランは仮想CPU 6コア・メモリ8GB・容量700GB</span><span>ジャンルの制限なし</span></div>
+        <p class="svc-co">エックスサーバー株式会社</p>
+        <h3>シンレンタルサーバー(ベーシック)</h3>
+        <div class="svc-top">
+          <!-- A8.net バナー:シンレンタルサーバー(素材ID 009 / 300×250 高解像度)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+BRWNHU+5GDG+609HT" rel="sponsored nofollow noopener" target="_blank"><img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261119259712&wid=001&eno=01&mid=s00000025450001009000&mc=1"></a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGOWR+BRWNHU+5GDG+609HT" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>エックスサーバー社が、新しい技術を積極的に取り入れる方針で提供しているサービスと案内されている</li>
+                <li>最安のベーシックプランで仮想CPU 6コア・メモリ8GB・容量700GBと公式に案内されている</li>
+                <li>運用できるコンテンツのジャンルに制限がない点も公式に案内されている</li>
+              </ul>
+              <p class="svc-d">2026年11月19日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net: a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWR+BRWNHU+5GDG+5YRHE" rel="sponsored nofollow noopener" target="_blank">シンレンタルサーバーの公式サイトを見る</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGOWR+BRWNHU+5GDG+5YRHE" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>月額料金(税込)</th><td>1,078円〜(36ヶ月契約時)。最安プランの月額は、エックスサーバーより少し高め</td></tr>
+          <tr><th>初期費用など</th><td>初期費用0円。無料の独自SSLと自動バックアップあり</td></tr>
+          <tr><th>無料お試し</th><td>あり(期間は公式サイトで確認)</td></tr>
+          <tr><th>向いている人</th><td>最安プランの仕様を重視する人、新しい機能を早く使いたい人</td></tr>
+        </table>
       </div>
 
       <div class="note">

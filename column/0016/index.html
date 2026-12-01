@@ -11,12 +11,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>スマホからPCを遠隔操作する方法｜iPhoneでChromeリモートデスクトップの代わり｜SET UP コラム</title>
-<meta name="description" content="外出先のスマホから自宅や事務所のPCを遠隔操作する方法です。iPhoneでChromeリモートデスクトップのアプリが見つからなかった運営者が、代わりにTailscaleとMicrosoftのWindows AppでWindows 11 ProのPCにつないでいる手順を書きました。スマホからPCを遠隔操作する3つの方法の比較、Proが必要なこと、商用は有料になる条件も公式情報で整理しました(2026年11月22日確認)。">
+<meta name="description" content="外出先のスマホから自宅や事務所のPCを遠隔操作する方法です。iPhoneでChromeリモートデスクトップのアプリが見つからなかった著者が、代わりにTailscaleとMicrosoftのWindows AppでWindows 11 ProのPCにつないでいる手順を書きました。スマホからPCを遠隔操作する3つの方法の比較、Proが必要なこと、商用は有料になる条件も公式情報で整理しました(2026年11月22日確認)。">
 <link rel="canonical" href="https://setup-inc.com/column/0016/">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="SET UP">
 <meta property="og:title" content="スマホからPCを遠隔操作する方法｜iPhoneでChromeリモートデスクトップの代わり">
-<meta property="og:description" content="外出先のスマホから自宅や事務所のPCを遠隔操作する方法です。iPhoneでChromeリモートデスクトップのアプリが見つからなかった運営者が、代わりにTailscaleとMicrosoftのWindows AppでWindows 11 ProのPCにつないでいる手順を書きました。スマホからPCを遠隔操作する3つの方法の比較、Proが必要なこと、商用は有料になる条件も公式情報で整理しました(2026年11月22日確認)。">
+<meta property="og:description" content="外出先のスマホから自宅や事務所のPCを遠隔操作する方法です。iPhoneでChromeリモートデスクトップのアプリが見つからなかった著者が、代わりにTailscaleとMicrosoftのWindows AppでWindows 11 ProのPCにつないでいる手順を書きました。スマホからPCを遠隔操作する3つの方法の比較、Proが必要なこと、商用は有料になる条件も公式情報で整理しました(2026年11月22日確認)。">
 <meta property="og:url" content="https://setup-inc.com/column/0016/">
 <meta property="og:image" content="https://setup-inc.com/column/0016/ogp.png">
 <meta property="og:image:width" content="1200">
@@ -43,6 +43,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   a{color:inherit;}
   :focus-visible{outline:2px solid var(--gold-deep); outline-offset:3px;}
   img{max-width:100%;}
+  .body code{overflow-wrap:anywhere; word-break:break-all;}
   .wrap{max-width:1060px; margin:0 auto; padding:0 clamp(22px,5vw,44px);}
 
   .head{border-bottom:1px solid var(--rule); background:rgba(255,255,255,.94); backdrop-filter:blur(6px); position:sticky; top:0; z-index:20;}
@@ -166,7 +167,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tbl.tbl-card caption{padding-top:2px;}
   }
 </style>
-<script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "スマホからPCを遠隔操作する方法｜iPhoneでChromeリモートデスクトップの代わり", "description": "外出先のスマホから自宅や事務所のPCを遠隔操作する方法です。iPhoneでChromeリモートデスクトップのアプリが見つからなかった運営者が、代わりにTailscaleとMicrosoftのWindows AppでWindows 11 ProのPCにつないでいる手順を書きました。スマホからPCを遠隔操作する3つの方法の比較、Proが必要なこと、商用は有料になる条件も公式情報で整理しました(2026年11月22日確認)。", "image": ["https://setup-inc.com/column/0016/ogp.png"], "datePublished": "2026-11-22T09:00:00+09:00", "dateModified": "2026-11-22T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0016/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "スマホからPCを遠隔操作する方法｜iPhoneでChromeリモートデスクトップの代わり"}]}]</script>
+<script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "スマホからPCを遠隔操作する方法｜iPhoneでChromeリモートデスクトップの代わり", "description": "外出先のスマホから自宅や事務所のPCを遠隔操作する方法です。iPhoneでChromeリモートデスクトップのアプリが見つからなかった著者が、代わりにTailscaleとMicrosoftのWindows AppでWindows 11 ProのPCにつないでいる手順を書きました。スマホからPCを遠隔操作する3つの方法の比較、Proが必要なこと、商用は有料になる条件も公式情報で整理しました(2026年11月22日確認)。", "image": ["https://setup-inc.com/column/0016/ogp.png"], "datePublished": "2026-11-22T09:00:00+09:00", "dateModified": "2026-11-22T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0016/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "スマホからPCを遠隔操作する方法｜iPhoneでChromeリモートデスクトップの代わり"}]}]</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -235,11 +236,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>方法</th><th>操作される側のPC</th><th>スマホ側</th><th>料金</th><th>気をつけたいこと</th></tr>
           </thead>
           <tbody>
-            <tr><th>Chrome リモート デスクトップ(Google)</th><td data-label="操作される側のPC">Windows・Mac・Linux</td><td data-label="スマホ側">Androidはアプリ(Google Play)。iPhoneは公式ヘルプではアプリ、またはブラウザで開く案内</td><td data-label="料金">Googleアカウントで使える。アプリは無料でインストールできる</td><td data-label="気をつけたいこと">運営者のiPhoneでは、App Storeの検索に公式アプリが出ず、ブラウザでも「サポートされていません」と表示された(<a href="#s3">3章</a>)</td></tr>
+            <tr><th>Chrome リモート デスクトップ(Google)</th><td data-label="操作される側のPC">Windows・Mac・Linux</td><td data-label="スマホ側">Androidはアプリ(Google Play)。iPhoneは公式ヘルプではアプリ、またはブラウザで開く案内</td><td data-label="料金">Googleアカウントで使える。アプリは無料でインストールできる</td><td data-label="気をつけたいこと">著者のiPhoneでは、App Storeの検索に公式アプリが出ず、ブラウザでも「サポートされていません」と表示された(<a href="#s3">3章</a>)</td></tr>
             <tr><th>Windows App+VPN(Tailscale)</th><td data-label="操作される側のPC"><strong>WindowsのPro</strong>など(Homeは不可)</td><td data-label="スマホ側">iPhone(iOS 16以降)・Android(10以降)のWindows App</td><td data-label="料金">Windows Appは無料。Tailscaleは個人なら無料のPersonal、商用はStandard(1ユーザー月8ドル)</td><td data-label="気をつけたいこと">PCとスマホの両方にTailscaleを入れる。ポート開放は不要</td></tr>
             <tr><th>有料のリモートソフト</th><td data-label="操作される側のPC">製品ごとの動作環境による</td><td data-label="スマホ側">製品による(例のSplashtopは、iOS・Androidからの接続に対応)</td><td data-label="料金">例：Splashtop Remote Access Proは年額18,000円(税別)/ユーザー。14日間の無料トライアルあり</td><td data-label="気をつけたいこと">料金の払い方(年額か月額か)、対応OS、台数の上限を公式サイトで確認する</td></tr>
           </tbody>
-          <caption>各社の公式ページで2026年11月22日に確認。Chrome リモート デスクトップの欄の「運営者のiPhone」は、2026年11月21日の運営者の環境での結果です。</caption>
+          <caption>各社の公式ページで2026年11月22日に確認。Chrome リモート デスクトップの欄の「著者のiPhone」は、2026年11月21日の著者の環境での結果です。</caption>
         </table>
       </div>
       <p>操作される側のPCがWindows 11 Proなら、2つ目の方法が使えます。費用はWindows Appが無料で、Tailscaleは個人なら無料、仕事で使うならStandardの月8ドルです。一方で、PCがWindowsのHomeの場合は、2つ目の方法は使えません。Proにアップグレードするか、Chrome リモート デスクトップや有料のリモートソフトを検討することになります。</p>
@@ -250,14 +251,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>そこで、iPhoneのブラウザで <code>remotedesktop.google.com/access</code> を開くと、次のメッセージが出ました。</p>
       <figure>
         <img src="crd-iphone.jpg" width="600" height="965" alt="iPhoneのブラウザでChrome リモート デスクトップを開くと「このデバイスではリモート アクセスはサポートされていません」と表示された画面" loading="lazy" decoding="async" style="max-width:340px; width:100%; height:auto; border:1px solid var(--rule);">
-        <figcaption>運営者のiPhoneのブラウザで開いた画面(2026年11月21日)。「このデバイスではリモート アクセスはサポートされていません。…Windows パソコンまたは Mac OS コンピュータでリモート アクセスを設定してください」と表示された</figcaption>
+        <figcaption>著者のiPhoneのブラウザで開いた画面(2026年11月21日)。「このデバイスではリモート アクセスはサポートされていません。…Windows パソコンまたは Mac OS コンピュータでリモート アクセスを設定してください」と表示された</figcaption>
       </figure>
       <h3>公式ヘルプには、今もiPhoneでの使い方が書かれている</h3>
       <p>一方で、Googleの公式ヘルプ「Chrome リモート デスクトップを使って他のパソコンにアクセスする」のiPhoneとiPadの手順には、2026年11月22日の時点でも「Chrome リモート デスクトップ アプリを開く」「まだインストールしていない場合は、ブラウザで remotedesktop.google.com/access にアクセス」と書かれています。</p>
-      <p>iOS版のアプリの提供が終わったと伝えるウェブ上の記事もありますが、Googleの公式の発表は確認できませんでした。そのため、この記事では「iPhoneでは使えない」とは書きません。<strong>運営者の環境では、アプリが見つからず、ブラウザでもつながらなかった</strong>、というのが事実です。同じ状況で困っている方は、次の章の方法を試してみてください。</p>
+      <p>iOS版のアプリの提供が終わったと伝えるウェブ上の記事もありますが、Googleの公式の発表は確認できませんでした。そのため、この記事では「iPhoneでは使えない」とは書きません。<strong>著者の環境では、アプリが見つからず、ブラウザでもつながらなかった</strong>、というのが事実です。同じ状況で困っている方は、次の章の方法を試してみてください。</p>
 
       <h2 id="s4">外出先からPCにつなぐ手順(Tailscale+Windows App)</h2>
-      <p>ここからは、運営者が実際に使っている組み合わせの手順です。PCはWindows 11 Pro、スマホはiPhoneです。</p>
+      <p>ここからは、著者が実際に使っている組み合わせの手順です。PCはWindows 11 Pro、スマホはiPhoneです。</p>
       <h3>しくみ：Tailscaleで「同じネットワーク」にして、Windows Appでつなぐ</h3>
       <p>Windowsのリモート デスクトップは、もともと同じネットワークの中でつなぐ機能です。外出先からつなぐには、ルーターのポートを開けてインターネットにPCを公開する方法が紹介されることもありますが、PCが外から見える状態になります。</p>
       <p>Tailscaleは、PCやスマホを自分専用のネットワーク(tailnet)につなぐVPNのサービスです。公式ドキュメントでは、ファイアウォールやNATをまたいでも、<strong>ポート開放や複雑なファイアウォールの設定なしで</strong>端末どうしがつながると説明されています。PCとスマホにTailscaleを入れておけば、外出先のスマホからも、PCに同じネットワークの中にいるようにつなげます。</p>
@@ -271,7 +272,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>ログインすると、それぞれの端末に <code>100.x.y.z</code> の形のIPアドレスが割り当てられます。Tailscaleの公式ドキュメントによると、このIPアドレスは、端末を登録し直さない限り変わりません。PCのIPアドレスは、Tailscaleの管理画面の「Machines」で確認できます。次の手順で使うので、メモしておきます。</p>
       <figure>
         <img src="tailscale-machines.jpg" width="1250" height="345" alt="Tailscaleの管理画面「Machines」。WindowsのPCとiPhoneを含む3台が並び、使っているPCとiPhoneに「Connected」と表示されている(端末名・メールアドレス・IPアドレスは塗りつぶし)" loading="lazy" decoding="async" style="width:100%; height:auto; border:1px solid var(--rule);">
-        <figcaption>運営者のTailscaleの管理画面「Machines」(2026年11月22日)。ADDRESSES の列に、各端末の 100. で始まるIPアドレスが表示される(端末名・アカウント・IPアドレスなどは塗りつぶしています)</figcaption>
+        <figcaption>著者のTailscaleの管理画面「Machines」(2026年11月22日)。ADDRESSES の列に、各端末の 100. で始まるIPアドレスが表示される(端末名・アカウント・IPアドレスなどは塗りつぶしています)</figcaption>
       </figure>
 
       <h3>手順2:PCでリモートデスクトップを有効にする</h3>
@@ -282,7 +283,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ol>
       <figure>
         <img src="win-rdp-settings.jpg" width="886" height="612" alt="Windows 11の[設定]→[システム]→[リモート デスクトップ]の画面。いちばん上の「リモート デスクトップ」のスイッチがオンになっている(PC名はぼかし)" loading="lazy" decoding="async" style="width:100%; height:auto; border:1px solid var(--rule);">
-        <figcaption>運営者のPCの[設定]→[システム]→[リモート デスクトップ]。「リモート デスクトップ」がオンになっている(PC名はぼかしています)</figcaption>
+        <figcaption>著者のPCの[設定]→[システム]→[リモート デスクトップ]。「リモート デスクトップ」がオンになっている(PC名はぼかしています)</figcaption>
       </figure>
       <p>Microsoftは、<strong>接続先のPCはProエディションのWindowsである必要がある</strong>と案内しています。接続する側(スマホなど)の条件はありません。</p>
 
@@ -294,25 +295,25 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ol>
       <figure>
         <img src="wapp-add-pc.jpg" width="600" height="634" alt="iPhoneのWindows Appの「PC の追加」画面。いちばん上の[PC 名]の欄に「ホスト名または IP アドレス」と表示されている" loading="lazy" decoding="async" style="max-width:340px; width:100%; height:auto; border:1px solid var(--rule);">
-        <figcaption>Windows Appの「PC の追加」画面(運営者のiPhone)。[PC 名]の欄に、PCのTailscaleのIPアドレスを入れる</figcaption>
+        <figcaption>Windows Appの「PC の追加」画面(著者のiPhone)。[PC 名]の欄に、PCのTailscaleのIPアドレスを入れる</figcaption>
       </figure>
       <p>MicrosoftのWindows Appの手順では、[PC 名]にはPCの名前かIPアドレスを入れます。外出先から使うので、ここではTailscaleのIPアドレスを入れます。つなぐときは、スマホのTailscaleアプリで接続がオンになっていることを確認してください。</p>
       <p>保存すると、Windows Appの「保存されたデバイス」に登録したPCが並びます。次からは、ここをタップするだけでつながります。</p>
       <figure>
         <img src="wapp-saved.jpg" width="600" height="512" alt="iPhoneのWindows Appの「保存されたデバイス」に、登録したPCが1台表示されている画面(IPアドレスなどはぼかし)" loading="lazy" decoding="async" style="max-width:340px; width:100%; height:auto; border:1px solid var(--rule);">
-        <figcaption>PCを登録したあとの「保存されたデバイス」(運営者のiPhone)。IPアドレスなどはぼかしています</figcaption>
+        <figcaption>PCを登録したあとの「保存されたデバイス」(著者のiPhone)。IPアドレスなどはぼかしています</figcaption>
       </figure>
 
       <h3>手順4:ユーザー アカウントを保存しておく</h3>
-      <p>PCを登録するときに、PCにサインインするユーザー アカウントもあわせて登録できます。運営者の環境では、資格情報を保存しておけば、<strong>つなぐたびに入力しなくて済みました</strong>。保存しない場合は、つなぐたびに入力を求められます。</p>
+      <p>PCを登録するときに、PCにサインインするユーザー アカウントもあわせて登録できます。著者の環境では、資格情報を保存しておけば、<strong>つなぐたびに入力しなくて済みました</strong>。保存しない場合は、つなぐたびに入力を求められます。</p>
 
       <h3>手順5:マウスとタッチの操作を切り替える</h3>
       <p>つないでいる間は、PCの画面の上にWindows Appのメニュー(拡大、スタート、キーボード)が出ます。</p>
       <figure>
         <img src="wapp-connected.jpg" width="1200" height="612" alt="iPhoneのWindows AppからPCにつないでいる画面。上に拡大・スタート・キーボードの3つのボタンのメニューが出ている(PCの画面の内容はぼかし)" loading="lazy" decoding="async" style="width:100%; height:auto; border:1px solid var(--rule);">
-        <figcaption>iPhoneからPCにつないでいる画面(運営者の環境、2026年11月22日)。上に拡大・スタート・キーボードのメニューが出る(PCの画面の内容はぼかしています)</figcaption>
+        <figcaption>iPhoneからPCにつないでいる画面(著者の環境、2026年11月22日)。上に拡大・スタート・キーボードのメニューが出る(PCの画面の内容はぼかしています)</figcaption>
       </figure>
-      <p>つないだ直後は、画面にマウスのカーソルが出て、指でカーソルを動かして操作する形でした。運営者の環境では、接続中に、画面を直接タップして操作する形へ切り替えられました。</p>
+      <p>つないだ直後は、画面にマウスのカーソルが出て、指でカーソルを動かして操作する形でした。著者の環境では、接続中に、画面を直接タップして操作する形へ切り替えられました。</p>
       <p>Microsoftの説明では、iPhoneとiPadのWindows Appには次の2つのモードがあります。</p>
       <ul>
         <li><strong>マウス ポインター</strong>：画面にマウスのカーソルが出る。指を動かすとカーソルが動き、タップでクリック、2本指のタップで右クリック</li>
@@ -322,18 +323,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s5">外出先で使うときの注意</h2>
       <h3>PCをスリープにしない</h3>
-      <p>PCがスリープ中や電源が切れていると、外からはつながりません。運営者は、自宅のPCの電源の設定でスリープを「なし」にして出かけています。</p>
+      <p>PCがスリープ中や電源が切れていると、外からはつながりません。著者は、自宅のPCの電源の設定でスリープを「なし」にして出かけています。</p>
       <h3>ロック画面のままでよい</h3>
       <p>PCは、ロック画面のまま出かけても、Windows Appからつながりました。PCの前に誰かがいても画面を見られないように、出かける前にロックしておくと安心です。</p>
       <h3>モバイル回線でも使える。通信量には気をつける</h3>
-      <p>運営者は、Wi-Fiのない場所でも、スマホのモバイル回線(4G/5G)でつないで使っています。画面を送り続けるので、長く使うとスマホのデータ通信量が増えます。料金プランの容量に余裕がないときは、Wi-Fiのある場所で使うほうが安心です。</p>
+      <p>著者は、Wi-Fiのない場所でも、スマホのモバイル回線(4G/5G)でつないで使っています。画面を送り続けるので、長く使うとスマホのデータ通信量が増えます。料金プランの容量に余裕がないときは、Wi-Fiのある場所で使うほうが安心です。</p>
       <h3>仕事で使うならTailscaleは有料プラン</h3>
       <p>Tailscaleの料金ページでは、無料のPersonalプランは「自宅で使う個人向け」で、<strong>非商用の利用に限る</strong>と書かれています。仕事で使う場合は有料のStandardプラン(1ユーザー月8ドル)が対象なので、申し込む前に料金ページを確認してください。</p>
       <h3>スマホの画面ロックをかけておく</h3>
       <p>スマホのWindows AppにPCのユーザー アカウントを保存すると、スマホを開ける人なら誰でもPCを操作できる状態になります。スマホにはパスコードなどの画面ロックを必ずかけておきましょう。</p>
 
       <h2 id="s6">広告運用の現場での使いどころ</h2>
-      <p>運営者は広告運用の仕事で、外出先から次のような場面で使っています。</p>
+      <p>著者は広告運用の仕事で、外出先から次のような場面で使っています。</p>
       <ul>
         <li><strong>事務所のPCでログイン済みの管理画面を開く</strong>：ふだん使っているPCのブラウザで、広告の管理画面や計測ツールを開いて確認する。スマホのブラウザで新しくログインし直さなくてよい</li>
         <li><strong>PCにしかないファイルを見る</strong>：入稿用のファイル、レポートの表計算ファイル、クライアントから受け取った資料など</li>
@@ -341,7 +342,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </ul>
       <h3>スマホのアプリで済むなら、リモートは要らない</h3>
       <p>逆に、予算の残りや配信状況の確認、広告の一時停止くらいなら、各媒体のスマホアプリや、スマホのブラウザで管理画面を開けば済みます。リモートでPCを動かすと、小さな画面で細かい操作をすることになり、かえって時間がかかります。</p>
-      <p>運営者の線引きは、<strong>「PCにしかないもの(ログイン済みの環境・ファイル・PCの表示)が要るときだけリモートでつなぐ」</strong>です。入札や予算を大きく変える作業は、誤操作を避けるためにPCの前に戻ってから行っています。</p>
+      <p>著者の線引きは、<strong>「PCにしかないもの(ログイン済みの環境・ファイル・PCの表示)が要るときだけリモートでつなぐ」</strong>です。入札や予算を大きく変える作業は、誤操作を避けるためにPCの前に戻ってから行っています。</p>
 
       <h2 id="s7">よくある質問</h2>
       <dl class="faq">
@@ -350,17 +351,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <dt>Q. 全部無料で使えますか?</dt>
         <dd>Windows Appは無料です。Tailscaleは、個人で使うなら無料のPersonalプランで使えますが、Personalは非商用の利用向けです。仕事で使う場合は有料のStandardプラン(1ユーザー月8ドル)になります(2026年11月22日に公式サイトで確認)。</dd>
         <dt>Q. Androidのスマホでもできますか?</dt>
-        <dd>Microsoftの案内では、Windows AppはAndroid 10以降に対応していて、Google Playから入手できます。TailscaleもAndroidのアプリがあります。運営者が試したのはiPhoneです。</dd>
+        <dd>Microsoftの案内では、Windows AppはAndroid 10以降に対応していて、Google Playから入手できます。TailscaleもAndroidのアプリがあります。著者が試したのはiPhoneです。</dd>
         <dt>Q. ルーターの設定(ポート開放)は必要ですか?</dt>
         <dd>この記事の方法では必要ありません。Tailscaleの公式ドキュメントでは、ポート開放や複雑なファイアウォールの設定なしで端末どうしがつながると説明されています。</dd>
         <dt>Q. Chrome リモート デスクトップは、もうiPhoneで使えないのですか?</dt>
-        <dd>運営者のiPhoneでは、App Storeでアプリが見つからず、ブラウザでも「サポートされていません」と表示されました。ただし、Googleの公式ヘルプには、2026年11月22日の時点でもiPhoneでの使い方が書かれています。お使いの環境で確認してください。</dd>
+        <dd>著者のiPhoneでは、App Storeでアプリが見つからず、ブラウザでも「サポートされていません」と表示されました。ただし、Googleの公式ヘルプには、2026年11月22日の時点でもiPhoneでの使い方が書かれています。お使いの環境で確認してください。</dd>
       </dl>
 
       <h2 id="s8">まとめ</h2>
       <ul>
         <li>スマホからPCを遠隔操作する方法は、Chrome リモート デスクトップ、Windows App+VPN(Tailscale)、有料のリモートソフトの3つ</li>
-        <li>運営者のiPhoneでは、Chrome リモート デスクトップのアプリが見つからず、ブラウザでも使えなかった。Googleの公式ヘルプには、今もiPhoneでの使い方が書かれている</li>
+        <li>著者のiPhoneでは、Chrome リモート デスクトップのアプリが見つからず、ブラウザでも使えなかった。Googleの公式ヘルプには、今もiPhoneでの使い方が書かれている</li>
         <li>操作される側がWindows 11 Proなら、TailscaleとWindows Appで、ポート開放なしに外出先からつなげる。Homeは不可</li>
         <li>Tailscaleは個人なら無料のPersonal、仕事(商用)なら有料のStandard(1ユーザー月8ドル)</li>
         <li>PCはスリープにしない。スマホには画面ロックをかける。PCにしかないものが要るときだけリモートを使う</li>

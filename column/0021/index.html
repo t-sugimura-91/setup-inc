@@ -126,6 +126,44 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .bnr .bnr-pr{display:block; max-width:100%; margin:0 auto 6px; text-align:left; line-height:1;}
   .bnr .bnr-note{margin:8px 0 0; line-height:1.6; font-size:12.5px; color:var(--muted); text-align:center;}
   .bnr img{max-width:100%; height:auto;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.04em; padding:12px 26px; border-radius:2px;}
   .btn:hover{background:var(--navy-lift);}
   .btn::after{content:" →";}
@@ -293,7 +331,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <tr><th>ハタラクティブ<br><small>若手・未経験</small><br><small class="tlink"><a href="https://hataractive.jp/" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="公式の対象・得意分野">フリーター・既卒・未経験の就職・再就職支援</td><td data-label="求人数(時点)">表示なし</td><td data-label="面談方法">現在はすべてのカウンセリングをオンライン方式</td><td data-label="運営会社">レバレジーズ株式会社</td></tr>
             <tr><th>マイナビジョブ20's<br><small>若手</small><br><small class="tlink"><a href="https://mynavi-job20s.jp/" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="公式の対象・得意分野">20代・第二新卒・既卒向け転職エージェント(公式の表記)</td><td data-label="求人数(時点)">表示なし</td><td data-label="面談方法">来社不要。WEB・電話でもカウンセリング実施中</td><td data-label="運営会社">株式会社マイナビ</td></tr>
             <tr><th>レバテックキャリア<br><small>IT特化</small><br><small class="tlink"><a href="https://career.levtech.jp/" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="公式の対象・得意分野">IT・Webエンジニアの転職に特化</td><td data-label="求人数(時点)">53,000件以上(2026年1月時点、非公開含む)</td><td data-label="面談方法">電話・オンライン、LINEも可。カウンセリングは1〜1.5時間</td><td data-label="運営会社">レバテック株式会社</td></tr>
-            <tr><th>マスメディアン<br><small>広告・マーケ特化</small><br><small class="tlink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLV+7OUL2Q+3JN0+5YJRM" rel="sponsored nofollow noopener" target="_blank">【マスメディアン】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGTLV+7OUL2Q+3JN0+5YJRM" alt="">(広告)</small></th><td data-label="公式の対象・得意分野">マーケティング・クリエイティブ職種に強み</td><td data-label="求人数(時点)">表示なし</td><td data-label="面談方法">登録面談はWebまたは電話</td><td data-label="運営会社">株式会社マスメディアン(宣伝会議のグループ会社)</td></tr>
+            <tr><th>マスメディアン<br><small>広告・マーケ特化</small><br><small class="tlink"><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLV+7OUL2Q+3JN0+5YJRM" rel="sponsored nofollow noopener" target="_blank">【マスメディアン】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGTLV+7OUL2Q+3JN0+5YJRM" alt=""> <span class="pr">PR</span></small></th><td data-label="公式の対象・得意分野">マーケティング・クリエイティブ職種に強み</td><td data-label="求人数(時点)">表示なし</td><td data-label="面談方法">登録面談はWebまたは電話</td><td data-label="運営会社">株式会社マスメディアン(宣伝会議のグループ会社)</td></tr>
             <tr><th>アドキャリ転職<br><small>広告・マーケ特化</small><br><small class="tlink"><a href="https://adope-tensyoku.jp/" target="_blank" rel="noopener">公式サイト</a></small></th><td data-label="公式の対象・得意分野">「WEB広告運用に特化した 20代・30代のための 転職サービス」(公式の表記)</td><td data-label="求人数(時点)">「非公開求人多数」の表示のみ</td><td data-label="面談方法">基本的にZoomやGoogle Meet等を使ったオンライン面談</td><td data-label="運営会社">HypeAgency株式会社(有料職業紹介 13-ユ-312944)</td></tr>
           </tbody>
           <caption>出典：各社の公式サイト(2026年11月26日確認。URLは参考文献に記載)。「表示なし」は、確認した公式ページに数字が見当たらなかったことを指し、求人がないという意味ではありません。年齢の表記は、各社の公式が示す対象をそのまま引用したもので、この記事が年齢で限定するものではありません。</caption>
@@ -305,68 +343,131 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>総合型は、特定の職種に絞らず、幅広い業界・職種の求人を持つタイプです。「いまの職種を続けるか、変えるかを、まだ決めていない」という段階で、選択肢を広く見たい人が、最初に見ることの多いタイプです。この記事では、リクルートエージェント、doda、マイナビ転職エージェント、type転職エージェント、ワークポートの5社を紹介します。</p>
       <p>総合型の注意点は、サービスの性質上、求人の幅が広いぶん、「自分の職種の求人が、どのくらいあるか」が見えにくいことです。第10節で書く、広告運用者の求人票の見方を、総合型でも使えます。</p>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>総合型</span><span>公開求人 約82万件・非公開 約24万件(2026年9月29日時点)</span><span>面談はオンライン・電話が基本</span></div>
+        <p class="svc-co">株式会社インディードリクルートパートナーズ</p>
         <h3>リクルートエージェント(総合型)</h3>
-        <p>運営は、株式会社インディードリクルートパートナーズです。</p>
-        <ul>
-          <li>求人数：公開 約82万件、非公開 約24万件(2026年9月29日時点。件数は採用予定数)。公式の別の箇所に「非公開25万件」(2026年3月31日時点)の表示もあり、この記事では新しい時点の数字を使っています</li>
-          <li>実績：公式は「転職決定数No.1」と表示しています。根拠は、厚生労働省「人材サービス総合サイト」の、有料職業紹介事業者の就職者数(4か月以上の有期と無期、2025年度実績)で、2026年5月時点の表示です。この表示は、その条件の集計でのものです</li>
-          <li>面談：「Zoomでのオンライン面談や電話面談が基本」。東京本社のほか、北海道から福岡までの支社があります</li>
-          <li>登録の流れ(公式)：会員登録、キャリア面談、求人紹介、書類・面接対策、内定・入社</li>
-        </ul>
-        <p>向いていると考えられるのは、求人の選択肢を広く見たい人です。注意点：求人数が多いため、希望条件を決めておかないと、紹介される求人の幅が広がりやすいことです。面談で、優先する条件の順番を伝えると、絞り込みやすくなります。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人数：公開 約82万件、非公開 約24万件(2026年9月29日時点。件数は採用予定数)。公式の別の箇所に「非公開25万件」(2026年3月31日時点)の表示もあり、この記事では新しい時点の数字を使っています</li>
+                <li>実績：公式は「転職決定数No.1」と表示しています。根拠は、厚生労働省「人材サービス総合サイト」の、有料職業紹介事業者の就職者数(4か月以上の有期と無期、2025年度実績)で、2026年5月時点の表示です。この表示は、その条件の集計でのものです</li>
+                <li>面談：「Zoomでのオンライン面談や電話面談が基本」。東京本社のほか、北海道から福岡までの支社があります</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://r-agent.com/" target="_blank" rel="noopener">リクルートエージェント 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>登録の流れ(公式)</th><td>会員登録、キャリア面談、求人紹介、書類・面接対策、内定・入社</td></tr>
+          <tr><th>補足</th><td>向いていると考えられるのは、求人の選択肢を広く見たい人です。注意点：求人数が多いため、希望条件を決めておかないと、紹介される求人の幅が広がりやすいことです。面談で、優先する条件の順番を伝えると、絞り込みやすくなります。</td></tr>
+        </table>
         <p class="src">出典：リクルートエージェント公式サイト(2026年11月26日確認)</p>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>総合型</span><span>料金は完全無料(公式の表記)</span><span>面談は原則オンラインか電話</span></div>
+        <p class="svc-co">パーソルキャリア株式会社</p>
         <h3>doda エージェントサービス(総合型)</h3>
-        <p>運営は、パーソルキャリア株式会社です。</p>
-        <ul>
-          <li>求人数：時点の記載がある求人数を確認できなかったため、この記事では書きません</li>
-          <li>料金：完全無料。職業紹介優良事業者に認定されています(公式の表記)</li>
-          <li>面談：原則としてオンラインまたは電話。拠点は12か所。登録から面談まで、2週間程度かかることがあると公式が案内しています</li>
-          <li>登録の流れ(公式)：登録、キャリアカウンセリング、求人紹介、書類作成・応募</li>
-        </ul>
-        <p>注意点：公式が、登録から面談まで2週間程度かかることがあると案内している点です。転職の時期が決まっている場合は、登録の時期を早めに考えておくと、予定に合わせやすくなります。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人数：時点の記載がある求人数を確認できなかったため、この記事では書きません</li>
+                <li>料金：完全無料。職業紹介優良事業者に認定されています(公式の表記)</li>
+                <li>面談：原則としてオンラインまたは電話。拠点は12か所。登録から面談まで、2週間程度かかることがあると公式が案内しています</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://doda.jp/consultant/" target="_blank" rel="noopener">doda エージェントサービス 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>登録の流れ(公式)</th><td>登録、キャリアカウンセリング、求人紹介、書類作成・応募</td></tr>
+          <tr><th>注意点</th><td>公式が、登録から面談まで2週間程度かかることがあると案内している点です。転職の時期が決まっている場合は、登録の時期を早めに考えておくと、予定に合わせやすくなります。</td></tr>
+        </table>
         <p class="src">出典：doda公式サイト(2026年11月26日確認)</p>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>総合型</span><span>公開求人 164,214件(2026年11月26日閲覧時)</span><span>夜間・土曜(10〜17時)の相談も可</span></div>
+        <p class="svc-co">株式会社マイナビ</p>
         <h3>マイナビ転職エージェント(総合型)</h3>
-        <p>運営は、株式会社マイナビです。公式は、業界・職種ごとの専任アドバイザー制をとっていると案内しています。</p>
-        <ul>
-          <li>求人数：公開 164,214件(2026年11月26日閲覧時の公式サイトの表示)。非公開の数は表示がありません</li>
-          <li>実績：定着率98.6%(2023年10月1日から2024年9月30日の入社者の、90日定着率)と、公式が表示しています</li>
-          <li>面談：来社、Web、電話など。夜間や土曜(10〜17時)の相談も可能です。拠点は、銀座、北海道、宮城、名古屋、大阪、岡山、福岡です</li>
-          <li>登録の流れ(公式)：無料申込、面談、求人紹介、応募、面接、内定・入社</li>
-        </ul>
-        <p>仕事をしながら動く人にとっては、夜間や土曜に相談できる点が、使いやすさにつながる可能性があります。注意点：定着率は、特定の期間の入社者を対象にした数字であることです。数字の条件を、読んだうえで判断してください。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人数：公開 164,214件(2026年11月26日閲覧時の公式サイトの表示)。非公開の数は表示がありません</li>
+                <li>実績：定着率98.6%(2023年10月1日から2024年9月30日の入社者の、90日定着率)と、公式が表示しています</li>
+                <li>面談：来社、Web、電話など。夜間や土曜(10〜17時)の相談も可能です。拠点は、銀座、北海道、宮城、名古屋、大阪、岡山、福岡です</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://mynavi-agent.jp/" target="_blank" rel="noopener">マイナビ転職エージェント 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式は、業界・職種ごとの専任アドバイザー制をとっていると案内しています。</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>無料申込、面談、求人紹介、応募、面接、内定・入社</td></tr>
+          <tr><th>補足</th><td>仕事をしながら動く人にとっては、夜間や土曜に相談できる点が、使いやすさにつながる可能性があります。注意点：定着率は、特定の期間の入社者を対象にした数字であることです。数字の条件を、読んだうえで判断してください。</td></tr>
+        </table>
         <p class="src">出典：マイナビ転職エージェント公式サイトほか(2026年11月26日確認)</p>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>総合型・首都圏中心</span><span>求人総数 38,289件(2026年11月25日時点)</span><span>面談は主に電話かオンライン</span></div>
+        <p class="svc-co">株式会社キャリアデザインセンター</p>
         <h3>type転職エージェント(総合型・首都圏中心)</h3>
-        <p>運営は、株式会社キャリアデザインセンターです。公式は「一都三県、ITエンジニア・営業職・ハイキャリアの求人・転職に強い」と案内しています。</p>
-        <ul>
-          <li>求人数：求人総数 38,289件、非公開 27,596件(2026年11月25日時点)</li>
-          <li>実績：定着率97.4%(2023年4月1日から2024年3月31日の入社者が対象)。古い自社調べの数字は、この記事では使いません</li>
-          <li>面談：主に電話かオンライン。面談場所は東京・赤坂です</li>
-          <li>登録の流れ(公式)：登録、電話面談、求人紹介、応募、選考</li>
-        </ul>
-        <p>公式が首都圏中心と案内しているため、サービスの性質上、勤務地が首都圏以外の人は、紹介の範囲を事前に確かめる必要があります。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人数：求人総数 38,289件、非公開 27,596件(2026年11月25日時点)</li>
+                <li>実績：定着率97.4%(2023年4月1日から2024年3月31日の入社者が対象)。古い自社調べの数字は、この記事では使いません</li>
+                <li>面談：主に電話かオンライン。面談場所は東京・赤坂です</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://type.career-agent.jp/" target="_blank" rel="noopener">type転職エージェント 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式は「一都三県、ITエンジニア・営業職・ハイキャリアの求人・転職に強い」と案内しています。</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>登録、電話面談、求人紹介、応募、選考</td></tr>
+          <tr><th>補足</th><td>公式が首都圏中心と案内しているため、サービスの性質上、勤務地が首都圏以外の人は、紹介の範囲を事前に確かめる必要があります。</td></tr>
+        </table>
         <p class="src">出典：type転職エージェント公式サイト(2026年11月26日確認)</p>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>総合型</span><span>全国47都道府県に拠点</span><span>料金は完全無料(公式の表記)</span></div>
+        <p class="svc-co">株式会社ワークポート</p>
         <h3>ワークポート(総合型)</h3>
-        <p>運営は、株式会社ワークポートです。公式は「全国47都道府県すべてに拠点展開」と案内しています。</p>
-        <ul>
-          <li>求人数：求人数15万件以上(2026年4月1日時点)</li>
-          <li>料金：完全無料</li>
-          <li>面談：47都道府県の拠点での対面相談が確認できました。オンラインや電話の対応は、確認した公式ページでは分かりませんでした</li>
-          <li>登録の流れ(公式)：申込、カウンセリング、求人紹介、応募・面接、内定</li>
-        </ul>
-        <p>注意点：オンラインや電話の対応が公式ページで確認できなかったことです。遠方の人や、平日の拠点訪問が難しい人は、申し込む前に、面談の方法を公式で確かめてください。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人数：求人数15万件以上(2026年4月1日時点)</li>
+                <li>料金：完全無料</li>
+                <li>面談：47都道府県の拠点での対面相談が確認できました。オンラインや電話の対応は、確認した公式ページでは分かりませんでした</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://workport.co.jp/" target="_blank" rel="noopener">ワークポート 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式は「全国47都道府県すべてに拠点展開」と案内しています。</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>申込、カウンセリング、求人紹介、応募・面接、内定</td></tr>
+          <tr><th>注意点</th><td>オンラインや電話の対応が公式ページで確認できなかったことです。遠方の人や、平日の拠点訪問が難しい人は、申し込む前に、面談の方法を公式で確かめてください。</td></tr>
+        </table>
         <p class="src">出典：ワークポート公式サイト(2026年11月26日確認)</p>
       </div>
 
@@ -376,43 +477,81 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>エージェント型は、面談で希望を伝えると、担当者が求人を紹介します。スカウト型は、職務経歴書を登録しておくと、企業やヘッドハンターから連絡が届きます。ビズリーチの公式FAQは、求人の紹介はしないと説明しています。</p>
       <p>広告の運用に例えるなら、エージェント型は「こちらから狙って配信する」、スカウト型は「経歴を見せておいて、反応を待つ」形です。スカウト型は、経歴の書き方が、受け取るスカウトの内容に直結します。第12節の職務経歴書の書き方が、特に重要になります。</p>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>ハイクラス</span><span>求人 約8万7,000件(非公開を含む。2026年9月17日時点)</span><span>費用は企業から(公式の説明)</span></div>
+        <p class="svc-co">株式会社ジェイエイシーリクルートメント</p>
         <h3>JACリクルートメント(ハイクラス)</h3>
-        <p>運営は、株式会社ジェイエイシーリクルートメントです。公式は「エグゼクティブ・専門職のハイクラス転職」を対象にしています。</p>
-        <ul>
-          <li>求人数：約8万7,000件(非公開を含む)。うち、管理職は約1万7,500件、下限年収600万円以上は約4万4,000件(2026年9月17日時点)</li>
-          <li>実績：転職決定者の想定年収の平均は858.9万円(公式の表示。2025年9月〜2026年8月の決定者)。No.1の表示は確認できませんでした</li>
-          <li>料金：無料(費用は企業から、と公式が説明)</li>
-          <li>面談：来社、WEB、電話。紹介できる求人がある場合に面談。国内13拠点、海外11か国</li>
-          <li>登録の流れ(公式)：登録、面談・求人紹介、応募・面接、内定・入社、アフターフォロー</li>
-        </ul>
-        <p>注意点：公式が「紹介できる求人がある場合に面談」としている点です。登録したすべての人が面談に進むとは限らないと読めるため、登録前に公式のFAQで、条件を確かめてください。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人数：約8万7,000件(非公開を含む)。うち、管理職は約1万7,500件、下限年収600万円以上は約4万4,000件(2026年9月17日時点)</li>
+                <li>実績：転職決定者の想定年収の平均は858.9万円(公式の表示。2025年9月〜2026年8月の決定者)。No.1の表示は確認できませんでした</li>
+                <li>料金：無料(費用は企業から、と公式が説明)</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://jac-recruitment.jp/" target="_blank" rel="noopener">JACリクルートメント 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式は「エグゼクティブ・専門職のハイクラス転職」を対象にしています。</td></tr>
+          <tr><th>面談</th><td>来社、WEB、電話。紹介できる求人がある場合に面談。国内13拠点、海外11か国</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>登録、面談・求人紹介、応募・面接、内定・入社、アフターフォロー</td></tr>
+          <tr><th>注意点</th><td>公式が「紹介できる求人がある場合に面談」としている点です。登録したすべての人が面談に進むとは限らないと読めるため、登録前に公式のFAQで、条件を確かめてください。</td></tr>
+        </table>
         <p class="src">出典：JACリクルートメント公式サイト、よくある質問(2026年11月26日確認)</p>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>スカウト型・ハイクラス</span><span>エージェントではなく転職プラットフォーム(公式FAQ)</span><span>一部の機能は有料会員向け(自動更新)</span></div>
+        <p class="svc-co">株式会社ビズリーチ</p>
         <h3>ビズリーチ(スカウト型・ハイクラス)</h3>
-        <p>運営は、株式会社ビズリーチです。公式FAQは、エージェントではなく「転職プラットフォーム」と説明しています。</p>
-        <ul>
-          <li>求人：総数の表示は確認できませんでした。年収1,000万円以上の求人が5割以上(2026年1月末時点)と、公式が表示しています</li>
-          <li>規模：導入企業は45,800社以上(累計)、ヘッドハンターは9,500人以上(2026年7月末時点)</li>
-          <li>料金：無料でも使えますが、一部の機能は有料会員向けです(自動更新。価格は公式で確認)。そのため、この記事では「完全無料」とは書きません</li>
-          <li>面談：スカウトを受けた企業やヘッドハンターと行う形です</li>
-          <li>登録の流れ(公式)：職務経歴書の作成、スカウトの受信、面談・面接、内定・入社</li>
-        </ul>
-        <p>注意点：有料の機能がある点と、求人を紹介してもらう形ではない点です。自動更新の条件は、申し込む前に、公式の「特定商取引法に基づく表示」のページで確認してください。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人：総数の表示は確認できませんでした。年収1,000万円以上の求人が5割以上(2026年1月末時点)と、公式が表示しています</li>
+                <li>規模：導入企業は45,800社以上(累計)、ヘッドハンターは9,500人以上(2026年7月末時点)</li>
+                <li>料金：無料でも使えますが、一部の機能は有料会員向けです(自動更新。価格は公式で確認)。そのため、この記事では「完全無料」とは書きません</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://bizreach.jp/" target="_blank" rel="noopener">ビズリーチ 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式FAQは、エージェントではなく「転職プラットフォーム」と説明しています。</td></tr>
+          <tr><th>面談</th><td>スカウトを受けた企業やヘッドハンターと行う形です</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>職務経歴書の作成、スカウトの受信、面談・面接、内定・入社</td></tr>
+          <tr><th>注意点</th><td>有料の機能がある点と、求人を紹介してもらう形ではない点です。自動更新の条件は、申し込む前に、公式の「特定商取引法に基づく表示」のページで確認してください。</td></tr>
+        </table>
         <p class="src">出典：ビズリーチ公式サイト、特定商取引法に基づく表示(2026年11月26日確認)</p>
       </div>
 
-      <div class="pick">
-        <h3>LHH転職エージェント(ハイクラス)</h3>
-        <p>公式は「ハイクラス層のキャリア支援に特化」と案内しています。アデコグループのサービスです。</p>
-        <ul>
-          <li>求人数：公開 20,855件(2026年11月26日閲覧時の公式サイトの表示)</li>
-          <li>料金：無料</li>
-          <li>面談：拠点は、秋葉原、名古屋、大阪です</li>
-          <li>登録の流れ(公式)：キャリアの整理、求人紹介、書類・面接対策</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>ハイクラス</span><span>公開求人 20,855件(2026年11月26日閲覧時)</span><span>料金は無料(公式の表記)</span></div>
+                <h3>LHH転職エージェント(ハイクラス)</h3>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人数：公開 20,855件(2026年11月26日閲覧時の公式サイトの表示)</li>
+                <li>料金：無料</li>
+                <li>面談：拠点は、秋葉原、名古屋、大阪です</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://lhh.com/ja-jp/individuals" target="_blank" rel="noopener">LHH転職エージェント 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式は「ハイクラス層のキャリア支援に特化」と案内しています。アデコグループのサービスです。</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>キャリアの整理、求人紹介、書類・面接対策</td></tr>
+        </table>
         <p class="src">出典：LHH転職エージェント公式サイトほか(2026年11月26日確認)</p>
       </div>
 
@@ -420,82 +559,147 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>若手向けのサービスは、社会人としての経験が浅い人や、既卒、フリーターなどを対象にしたものです。この記事では、ハタラクティブとマイナビジョブ20'sの2社を紹介します。公式が示す対象の表記は、引用として載せています。この記事が、年齢で対象を限定するものではありません。</p>
       <p>経験が浅い段階では、職務経歴書に書ける実績が少ないため、「何を考えて、どう動いたか」を整理するのが、相談の中心になります。担当者との面談で、これを整理していくことになると考えられます。ただし、具体的な支援の内容は、各社の公式で確認してください。</p>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>若手・未経験</span><span>カウンセリングは現在すべてオンライン(公式の案内)</span><span>対象エリアは限定</span></div>
+        <p class="svc-co">レバレジーズ株式会社</p>
         <h3>ハタラクティブ(若手・未経験)</h3>
-        <p>運営は、レバレジーズ株式会社です。公式は「フリーター・既卒・未経験の就職・再就職支援」を対象にしています。</p>
-        <ul>
-          <li>実績：「26万人以上サポート」(開始から2026年3月までのカウンセリング件数)と、公式が表示しています。内定率や定着率は、この記事では扱いません</li>
-          <li>求人数：確認した公式ページに、表示はありませんでした</li>
-          <li>料金：すべて無料</li>
-          <li>面談：現在は、すべてのカウンセリングをオンライン方式で行うと、公式が案内しています。対象エリアは限定で、北海道、宮城、関東7都県、愛知、岐阜、静岡、三重、大阪、兵庫、京都、広島、岡山、福岡です</li>
-          <li>登録の流れ(公式)：登録・予約、相談、面接対策、面接</li>
-        </ul>
-        <p>注意点：対象エリアが決まっていることです。対象外のエリアの人は、登録前に、公式で確かめてください。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>実績：「26万人以上サポート」(開始から2026年3月までのカウンセリング件数)と、公式が表示しています。内定率や定着率は、この記事では扱いません</li>
+                <li>料金：すべて無料</li>
+                <li>面談：現在は、すべてのカウンセリングをオンライン方式で行うと、公式が案内しています。対象エリアは限定で、北海道、宮城、関東7都県、愛知、岐阜、静岡、三重、大阪、兵庫、京都、広島、岡山、福岡です</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://hataractive.jp/" target="_blank" rel="noopener">ハタラクティブ 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式は「フリーター・既卒・未経験の就職・再就職支援」を対象にしています。</td></tr>
+          <tr><th>求人数</th><td>確認した公式ページに、表示はありませんでした</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>登録・予約、相談、面接対策、面接</td></tr>
+          <tr><th>注意点</th><td>対象エリアが決まっていることです。対象外のエリアの人は、登録前に、公式で確かめてください。</td></tr>
+        </table>
         <p class="src">出典：ハタラクティブ公式サイトほか(2026年11月26日確認)</p>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>若手</span><span>来社不要。WEB・電話でも可</span><span>料金は全て無料(公式の表記)</span></div>
+        <p class="svc-co">株式会社マイナビ</p>
         <h3>マイナビジョブ20's(若手)</h3>
-        <p>運営は、株式会社マイナビです。公式は「20代・第二新卒・既卒向け転職エージェント」と案内しています。</p>
-        <ul>
-          <li>実績：定着率94.6%(2024年10月1日から2025年9月30日の入社者の、3か月定着率)。ほかの数字は、根拠を確認できなかったため、書きません</li>
-          <li>求人数：確認した公式ページに、表示はありませんでした</li>
-          <li>料金：全て無料</li>
-          <li>面談：「来社不要！WEB・電話でもカウンセリング実施中」と、公式が案内しています。拠点は、銀座、横浜、大阪、神戸、名古屋、福岡です</li>
-          <li>登録の流れ(公式)：申込、個別カウンセリング、応募、選考・面接、内定・入社</li>
-        </ul>
-        <p>注意点：公式が示す対象が決まっていることです。対象に当てはまるかは、登録前に、公式の案内で確かめてください。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>実績：定着率94.6%(2024年10月1日から2025年9月30日の入社者の、3か月定着率)。ほかの数字は、根拠を確認できなかったため、書きません</li>
+                <li>料金：全て無料</li>
+                <li>面談：「来社不要！WEB・電話でもカウンセリング実施中」と、公式が案内しています。拠点は、銀座、横浜、大阪、神戸、名古屋、福岡です</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://mynavi-job20s.jp/" target="_blank" rel="noopener">マイナビジョブ20's 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式は「20代・第二新卒・既卒向け転職エージェント」と案内しています。</td></tr>
+          <tr><th>求人数</th><td>確認した公式ページに、表示はありませんでした</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>申込、個別カウンセリング、応募、選考・面接、内定・入社</td></tr>
+          <tr><th>注意点</th><td>公式が示す対象が決まっていることです。対象に当てはまるかは、登録前に、公式の案内で確かめてください。</td></tr>
+        </table>
         <p class="src">出典：マイナビジョブ20's公式サイトほか(2026年11月26日確認)</p>
       </div>
 
       <h2 id="s7">IT特化：エンジニアなど、IT職の転職を考える人向け</h2>
       <p>IT特化のサービスは、IT・Web業界の職種を中心に扱うタイプです。この記事では、レバテックキャリアを紹介します。広告運用者やWebマーケターが、データ分析や計測の領域に近づきたい場合などには、IT職の求人も視野に入ることがあります。ただ、公式が示す得意分野は「エンジニア」であり、広告運用の求人が中心かどうかは、公式では確認できません。</p>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>IT特化</span><span>対象はIT・Webエンジニア(公式の案内)</span><span>面談は電話・オンライン・LINEでも可</span></div>
+        <p class="svc-co">レバテック株式会社</p>
         <h3>レバテックキャリア(IT特化)</h3>
-        <p>運営は、レバテック株式会社です。公式は「IT・Webエンジニアの転職に特化」と案内しています。</p>
-        <ul>
-          <li>求人数：53,000件以上(2026年1月時点、非公開を含む)</li>
-          <li>料金：無料</li>
-          <li>面談：電話、オンライン、LINEでも可能。カウンセリングは1〜1.5時間です</li>
-          <li>登録の流れ(公式)：相談、カウンセリング、求人紹介、応募・面接</li>
-        </ul>
-        <p>注意点：対象が「エンジニア」である点です。広告運用やマーケティング職の求人を探している人は、第8節の広告・マーケ特化のサービスも、あわせて見てください。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人数：53,000件以上(2026年1月時点、非公開を含む)</li>
+                <li>料金：無料</li>
+                <li>面談：電話、オンライン、LINEでも可能。カウンセリングは1〜1.5時間です</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://career.levtech.jp/" target="_blank" rel="noopener">レバテックキャリア 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式は「IT・Webエンジニアの転職に特化」と案内しています。</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>相談、カウンセリング、求人紹介、応募・面接</td></tr>
+          <tr><th>注意点</th><td>対象が「エンジニア」である点です。広告運用やマーケティング職の求人を探している人は、第8節の広告・マーケ特化のサービスも、あわせて見てください。</td></tr>
+        </table>
         <p class="src">出典：レバテックキャリア公式サイト(2026年11月26日確認)</p>
       </div>
 
       <h2 id="s8">広告・マーケ特化：広告運用やWebマーケの転職を考える人向け</h2>
       <p>広告運用やマーケティングの職種を考えている人が、まず確認したいのが、このタイプです。総合型でも、これらの職種の求人は扱われますが、特化型は、対象の職種を絞っている点が総合型と違います。ここでは、マスメディアンとアドキャリ転職の2社を紹介します。</p>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>広告・マーケ特化</span><span>料金はすべて無料(公式の表記)</span><span>フルリモートの求人は「ほとんどありません」(公式FAQ)</span></div>
+        <p class="svc-co">株式会社マスメディアン</p>
         <h3>マスメディアン(広告・マーケ特化)</h3>
-        <p>運営は、株式会社マスメディアンで、宣伝会議のグループ会社です。公式は「マーケティング・クリエイティブ職種に強み」と案内しています。</p>
-        <ul>
-          <li>求人数：確認した公式ページに、表示はありませんでした</li>
-          <li>料金：すべて無料</li>
-          <li>面談：登録面談は、Webまたは電話です。拠点は、東京、名古屋、大阪、福岡です</li>
-          <li>公式のFAQの記述：フルリモートの求人は「ほとんどありません」。未経験向けの求人は、営業職が中心です</li>
-          <li>登録の流れ(公式)：申込、面談・相談、求人紹介、内定・条件交渉、入社(途中の段階は省略)</li>
-        </ul>
-        <p>注意点：公式のFAQが、フルリモートの求人は少ないと案内していることです。勤務の場所や働き方を重視する場合は、登録前にFAQを読み、面談で確かめてください。また、未経験向けの求人が営業職中心という点は、マーケティング職の経験が浅い人が、希望の職種に就く場合の判断材料になります。</p>
-        <p class="src">出典：マスメディアン公式サイト、よくある質問(2026年11月26日確認)</p>
-        <p>公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGTLV+7OUL2Q+3JN0+5YJRM" rel="sponsored nofollow noopener" target="_blank">【マスメディアン】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGTLV+7OUL2Q+3JN0+5YJRM" alt="">(広告)</p>
-        <!-- A8.net:マスメディアン バナー 素材037 300×250(提携済み)。a8mat の値は変更しないこと -->
-        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLV+7OUL2Q+3JN0+669JL" rel="sponsored nofollow noopener" target="_blank">
+        <div class="svc-top">
+          <!-- A8.net:マスメディアン バナー 素材037 300×250(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLV+7OUL2Q+3JN0+669JL" rel="sponsored nofollow noopener" target="_blank">
 <img border="0" width="300" height="250" alt="" src="https://www27.a8.net/svt/bgt?aid=261125347465&wid=001&eno=01&mid=s00000016542001037000&mc=1"></a>
 <img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGTLV+7OUL2Q+3JN0+669JL" alt=""></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>料金：すべて無料</li>
+                <li>面談：登録面談は、Webまたは電話です。拠点は、東京、名古屋、大阪、福岡です</li>
+                <li>公式のFAQの記述：フルリモートの求人は「ほとんどありません」。未経験向けの求人は、営業職が中心です</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net: a8mat の値は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLV+7OUL2Q+3JN0+5YJRM" rel="sponsored nofollow noopener" target="_blank">【マスメディアン】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGTLV+7OUL2Q+3JN0+5YJRM" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>運営は、株式会社マスメディアンで、宣伝会議のグループ会社です。公式は「マーケティング・クリエイティブ職種に強み」と案内しています。</td></tr>
+          <tr><th>求人数</th><td>確認した公式ページに、表示はありませんでした</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>申込、面談・相談、求人紹介、内定・条件交渉、入社(途中の段階は省略)</td></tr>
+          <tr><th>注意点</th><td>公式のFAQが、フルリモートの求人は少ないと案内していることです。勤務の場所や働き方を重視する場合は、登録前にFAQを読み、面談で確かめてください。また、未経験向けの求人が営業職中心という点は、マーケティング職の経験が浅い人が、希望の職種に就く場合の判断材料になります。</td></tr>
+        </table>
+        <p class="src">出典：マスメディアン公式サイト、よくある質問(2026年11月26日確認)</p>
       </div>
 
-      <div class="pick">
+      <div class="svc">
+        <div class="svc-tags"><span>広告運用特化</span><span>相談料・紹介料なし(公式の表記)</span><span>面談は基本的にオンライン</span></div>
+        <p class="svc-co">HypeAgency株式会社(有料職業紹介 13-ユ-312944)</p>
         <h3>アドキャリ転職(広告運用特化)</h3>
-        <p>運営は、HypeAgency株式会社(有料職業紹介 13-ユ-312944)です。公式は「WEB広告運用に特化した 20代・30代のための 転職サービス」と案内しています(公式の対象の引用です)。</p>
-        <ul>
-          <li>求人数：「非公開求人多数」という表示のみで、数字は確認できませんでした</li>
-          <li>料金：相談料・紹介料なし</li>
-          <li>面談：基本的に、ZoomやGoogle Meetなどを使ったオンライン面談です。所在地は東京・港区芝です</li>
-          <li>登録の流れ(公式)：無料登録、キャリア面談、求人紹介、面接対策・選考、内定・入社</li>
-        </ul>
-        <p>注意点：公式が示す対象が決まっていることと、求人数の数字が確認できないことです。実際の求人の中身は、面談で確かめてください。</p>
+        <div class="svc-top svc-top1">
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>求人数：「非公開求人多数」という表示のみで、数字は確認できませんでした</li>
+                <li>料金：相談料・紹介料なし</li>
+                <li>面談：基本的に、ZoomやGoogle Meetなどを使ったオンライン面談です。所在地は東京・港区芝です</li>
+              </ul>
+              <p class="svc-d">2026年11月26日に公式サイトで確認</p>
+            </div>
+            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://adope-tensyoku.jp/" target="_blank" rel="noopener">アドキャリ転職 公式サイト</a></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>公式の案内</th><td>公式は「WEB広告運用に特化した 20代・30代のための 転職サービス」と案内しています(公式の対象の引用です)。</td></tr>
+          <tr><th>登録の流れ(公式)</th><td>無料登録、キャリア面談、求人紹介、面接対策・選考、内定・入社</td></tr>
+          <tr><th>注意点</th><td>公式が示す対象が決まっていることと、求人数の数字が確認できないことです。実際の求人の中身は、面談で確かめてください。</td></tr>
+        </table>
         <p class="src">出典：アドキャリ転職公式サイト、HypeAgency株式会社の会社概要(2026年11月26日確認)</p>
       </div>
 

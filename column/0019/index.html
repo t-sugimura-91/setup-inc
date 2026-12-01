@@ -119,8 +119,46 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .eyecatch svg, .eyecatch img{display:block; width:100%; height:auto;}
   .bnr{margin:0 0 18px; line-height:0; text-align:center;}
   .bnr .bnr-pr{display:block; max-width:100%; margin:0 auto 6px; text-align:left; line-height:1;}
-  .bnr .bnr-note{margin:8px 0 0; line-height:1.6; font-size:12.5px; color:var(--muted); text-align:center;}
+  .bnr .bnr-note{margin:8px 0 0; line-height:1.7; font-size:13.5px; color:var(--muted); text-align:left; max-width:336px;}
   .bnr img{max-width:100%; height:auto;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
+  .svc-cta a:hover{background:var(--navy-lift);}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
   .btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.04em; padding:12px 26px; border-radius:2px;}
   .btn:hover{background:var(--navy-lift);}
   .btn::after{content:" →";}
@@ -254,9 +292,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <caption>出典は各社の公式サイト、公式ヘルプ、各社が示す目安のページ(2026年11月24日確認)。税込・税抜・記載なしは出どころごとに違うため、行の中に書きました。数字は足し合わせたり平均したりしていません。「月額換算」は、長い契約を一括で払うときの1か月あたりの金額です。</caption>
         </table>
       </div>
-      <div class="pick">
-        <h3>ロリポップ！AIホームページ(GMOペパボ)</h3>
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">【ロリポップ！AIホームページ】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""></p>
+      <div class="svc">
+        <div class="svc-tags"><span>36ヵ月一括払いの月額換算で660円</span><span>10日間の無料期間(カード登録不要)</span><span>独自ドメインは12ヵ月以上で1年分込み</span></div>
+        <p class="svc-co">GMOペパボ</p>
+        <h3>ロリポップ！AIホームページ</h3>
+        <div class="svc-top">
+          <!-- A8.net:ロリポップ!AIホームページ バナー 素材004 300×250(提携済み)。a8mat の値は変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" rel="sponsored nofollow noopener" target="_blank">
+      <img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261120269274&wid=001&eno=01&mid=s00000000404029004000&mc=1"></a>
+      <img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" alt="">
+              <p class="bnr-note">公開までの時間は、文章や写真の用意によって変わります。料金はこのブロックの表をご覧ください。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>36ヵ月一括払いの月額換算で660円、毎月払い(1ヵ月)は1,540円(税込、1サイト)</li>
+                <li>10日間の無料期間があり、クレジットカードの登録は要らないと公式に書かれている</li>
+                <li>独自ドメインは12ヵ月以上の契約で、1年分の取得費用が含まれる。含まれるのは初年度だけで、2年目からは通常の更新料金がかかり、自動更新になる</li>
+              </ul>
+              <p class="svc-d">2026年11月24日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net:ロリポップ!AIホームページ(提携済み)。a8mat の値と文言は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">【ロリポップ！AIホームページ】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>月額(税込)</th><td>1ヵ月 1,540円(毎月払い・独自ドメインなし)、12ヵ月 1,210円、24ヵ月 1,100円、36ヵ月 660円(12ヵ月以上は一括払いで、月額は換算した金額)</td></tr>
+          <tr><th>ドメインの管理</th><td>ムームードメインで管理。すでに持っているドメインをつなぐこともできる(公式のヘルプに案内あり)</td></tr>
+          <tr><th>解約後の扱い</th><td>サイトとドメインの扱いは、<a href="../0014/">AIでホームページを作るデメリット</a>にまとめている</td></tr>
+        </table>
       </div>
       <p>早見表の「自分で作る」の中身は、後ろの節で順に書きます。サブスクとAIの詳しい比較は、それぞれ別の記事に分けました。ここでは、全体の見取り図を持つことを優先してください。</p>
 
@@ -266,16 +330,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h3>自分で作る：費用は小さく、手間と責任は自分に来る</h3>
       <p>自分で作る場合の費用は、作成サービスの月額と、独自ドメインの費用が中心です。制作を人に頼む費用がない分、金額は小さくなります。そのかわり、文章、写真、ページの構成、公開後の更新まで、自分の仕事になります。</p>
       <p>ここで、ジンドゥー AIビルダーの公式の記載を例に、料金の見え方を整理します。ジンドゥーの料金は、見る場所で数字が変わります。特定商取引法に基づく表記では、Startは1ヶ月1,720円、1年15,480円、2年27,600円(いずれも初回、税込)です。料金ページでは、Startが月1,290円、Growが月2,070円(いずれも12か月契約の月額換算、消費税込み)と書かれています。1年分の15,480円を12で割ると1,290円で、料金ページの数字と合います。<strong>「月いくら」と見える数字と、実際に払う金額は、契約期間で変わる</strong>ことを、この例が示しています。</p>
-      <div class="pick">
-        <h3>ジンドゥー AIビルダー(KDDIウェブコミュニケーションズ)</h3>
-        <ul>
-          <li>無料のFreeプラン(0円)は、5ページ、サブドメイン、独自ドメインは使えない、アクセス解析なし、広告が表示される</li>
-          <li>有料のStartは10ページ・30GB、Growは50ページ・50GB。フォームは全プランで使える</li>
-          <li>Startの初回は、1ヶ月1,720円、1年15,480円、2年27,600円。Growの初回は、1ヶ月2,720円、1年24,840円、2年44,640円</li>
-          <li>更新のときは、ドメインの利用枠が加わる(1ヶ月220円、1年2,110円、2年4,220円)</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>無料のFreeプランあり(広告が表示される)</span><span>独自ドメインはStartとGrowに含まれる</span><span>フォームは全プランで使える</span></div>
+        <p class="svc-co">KDDIウェブコミュニケーションズ</p>
+        <h3>ジンドゥー AIビルダー</h3>
+        <div class="svc-top">
+          <!-- A8.net:ジンドゥー バナー 300×250 素材ID 019(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TVQUP" rel="sponsored nofollow noopener" target="_blank">
+      <img border="0" width="300" height="250" alt="" src="https://www20.a8.net/svt/bgt?aid=261120269277&wid=001&eno=01&mid=s00000003166005019000&mc=1"></a>
+      <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TVQUP" alt=""><p class="bnr-note">『登録無料』は無料のFreeプランのことで、Freeは独自ドメインが使えず、アクセス解析もありません(独自ドメインはStartとGrowに含まれます)。『100種類以上のテンプレート』は同社の広告での表示で、本記事では確認していません。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>無料のFreeプラン(0円)は、5ページ、サブドメイン、独自ドメインは使えない、アクセス解析なし、広告が表示される</li>
+                <li>有料のStartは10ページ・30GB、Growは50ページ・50GB。フォームは全プランで使える</li>
+                <li>Startの初回は、1ヶ月1,720円、1年15,480円、2年27,600円。Growの初回は、1ヶ月2,720円、1年24,840円、2年44,640円</li>
+              </ul>
+              <p class="svc-d">2026年11月24日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net:ジンドゥー(提携済み)。a8mat の値と文言は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>更新のとき</th><td>ドメインの利用枠が加わる(1ヶ月220円、1年2,110円、2年4,220円)</td></tr>
+          <tr><th>料金ページの表示</th><td>Startが月1,290円、Growが月2,070円(いずれも12か月契約の月額換算、消費税込み)。1年分の15,480円を12で割ると1,290円で、料金ページの数字と合う</td></tr>
+        </table>
         <p class="src">出典：ジンドゥー「特定商取引法に基づく表記」「料金ページ」(2026年11月24日確認、税込)。独自ドメインはStartとGrowに含まれるが、取得費用の扱いは確認できなかった。</p>
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" target="_blank" rel="sponsored nofollow noopener">ジンドゥー</a><img border="0" width="1" height="1" src="https://www15.a8.net/0.gif?a8mat=4BGPOT+4KX3CI+OFG+TRVYQ" alt=""></p>
       </div>
       <p>自分で作る方法が向くのは、ページ数が少なくて内容が頻繁に変わらないとき、あるいは、まず小さく出して反応を見たいときです。逆に、デザインの細部まで作り込みたい、文章を整えたいという場合は、自分の時間がいちばん高い費用になります。</p>
 
@@ -300,17 +382,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h3>制作会社：任せる範囲が広いぶん、見積もりの読み方が大事</h3>
       <p>制作会社は、デザイン、文章、公開の設定までを一括で頼める形です。料金は見積もり制の会社が多く、含まれる範囲も会社ごとに違います。例として、ホームページドットコム(株式会社ビジョン、東証プライム)の公式の記載を整理します。</p>
-      <div class="pick">
-        <h3>ホームページドットコム(株式会社ビジョン)</h3>
-        <ul>
-          <li>形は制作。訪問またはオンラインで聞き取り、デザイナーが制作する。料金は要望によって異なり、複数のプランから選ぶことが多い、オーダーメイドもできる、と公式のよくある質問に書かれている</li>
-          <li>トップページには「初期費用0円〜」とある。公式サイトでは、初期設定費(通常165,000円・税込)が0円になるサービスを実施中と表示している(コーポレート・ブランディングどちらのプランも対象。予告なく終了する場合あり。2026年11月24日時点)</li>
-          <li>見積もりに含まれるものは、サーバー、ドメイン取得、サポート。ページ数の上限はなく、簡単な更新はCMSで自分でできる(更新の費用は無料)。大幅なページ追加や更新は、追加費用になる</li>
-          <li>問い合わせや申し込みのフォームを付けられる。メールアカウントは10。保守(改ざん監視、アップデートの代行、復旧、バックアップ)があるが、料金の記載は確認できなかった</li>
-          <li>支払いは、現金一括、分割、カードが選べる(契約後)</li>
-        </ul>
+      <div class="svc">
+        <div class="svc-tags"><span>初期設定費0円のサービスを実施中(予告なく終了する場合あり)</span><span>料金は要望によって見積もり</span><span>見積もりにサーバー・ドメイン取得・サポートを含む</span></div>
+        <p class="svc-co">株式会社ビジョン(東証プライム)</p>
+        <h3>ホームページドットコム</h3>
+        <div class="svc-top">
+          <!-- A8.net:ホームページ.com バナー 300×250 素材ID 020(提携済み)。a8mat の値とバナーは変更しないこと -->
+          <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4AWZLT" rel="sponsored nofollow noopener" target="_blank">
+      <img border="0" width="300" height="250" alt="" src="https://www25.a8.net/svt/bgt?aid=261120266748&wid=001&eno=01&mid=s00000007633026020000&mc=1"></a>
+      <img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4AWZLT" alt=""><p class="bnr-note">『0円』は、バナーにある初期提案・初期設定・チラシ制作のキャンペーンの表示です。本記事で確認できたのは初期設定費(通常165,000円・税込)が0円になるサービスを実施中という点で、月額や最低契約期間は確認できていません。</p></div>
+          <div>
+            <div class="svc-facts">
+              <b>公式サイトで確認できたこと</b>
+              <ul>
+                <li>形は制作。訪問またはオンラインで聞き取り、デザイナーが制作する。料金は要望によって異なり、複数のプランから選ぶことが多い、オーダーメイドもできる、と公式のよくある質問に書かれている</li>
+                <li>トップページには「初期費用0円〜」とある。公式サイトでは、初期設定費(通常165,000円・税込)が0円になるサービスを実施中と表示している(コーポレート・ブランディングどちらのプランも対象。予告なく終了する場合あり。2026年11月24日時点)</li>
+                <li>見積もりに含まれるものは、サーバー、ドメイン取得、サポート。ページ数の上限はなく、簡単な更新はCMSで自分でできる(更新の費用は無料)。大幅なページ追加や更新は、追加費用になる</li>
+              </ul>
+              <p class="svc-d">2026年11月24日に公式サイトで確認</p>
+            </div>
+            <!-- A8.net:ホームページ.com(提携済み)。a8mat の値と文言は変更しないこと -->
+            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""></p>
+          </div>
+        </div>
+        <table class="svc-spec">
+          <tr><th>フォーム・メール</th><td>問い合わせや申し込みのフォームを付けられる。メールアカウントは10</td></tr>
+          <tr><th>保守</th><td>改ざん監視、アップデートの代行、復旧、バックアップがあるが、料金の記載は確認できなかった</td></tr>
+          <tr><th>支払い</th><td>現金一括、分割、カードが選べる(契約後)</td></tr>
+        </table>
         <p class="src">出典：ホームページドットコム「トップページ」「よくある質問」「会社概要」(2026年11月24日確認)。月額、最低契約期間、解約の条件、ドメインの名義、計測タグ(GA4など)の設置は、確認できなかった。</p>
-        <p class="src">公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""></p>
       </div>
       <p>この例で大事なのは、「初期費用0円」と書かれていても、それが全体の費用が0円という意味ではない点です。確認できなかった項目(月額、契約期間、解約、ドメインの名義、計測タグ)は、契約の前に必ず質問する項目になります。これは、後ろの「見積もりで確かめる項目」にまとめています。</p>
       <h3>制作会社の公開料金と、各社が示す目安を分けて見る</h3>
@@ -370,11 +470,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </table>
       </div>
       <p>10日間の無料期間があり、クレジットカードの登録は要らないと公式に書かれています。独自ドメインは、12ヵ月以上の契約で、1年分の取得費用が含まれます。ただし、含まれるのは初年度だけで、2年目からは通常の更新料金がかかり、自動更新になります。ドメインの管理はムームードメインで、すでに持っているドメインをつなぐこともできます(公式のヘルプに案内あり)。</p>
-      <!-- A8.net:ロリポップ!AIホームページ バナー 素材004 300×250(提携済み)。a8mat の値は変更しないこと -->
-      <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" rel="sponsored nofollow noopener" target="_blank">
-<img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261120269274&wid=001&eno=01&mid=s00000000404029004000&mc=1"></a>
-<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" alt="">
-        <p class="bnr-note">公開までの時間は、文章や写真の用意によって変わります。料金は上の表をご覧ください。</p></div>
       <p>ロリポップ！レンタルサーバーを使っている人も、AIホームページは別の契約です。解約したあとのサイトとドメインの扱いは、<a href="../0014/">AIでホームページを作るデメリット</a>にまとめています。</p>
       <h3>無料から始められる：ジンドゥーのFree</h3>
       <p>ジンドゥーには、0円のFreeプランがあります。5ページまで、サブドメインで公開、独自ドメインは使えない、アクセス解析がない、広告が表示される、という条件です。費用をかけずに試す入口としては使えますが、広告のリンク先として使うには、アクセス解析がない点が引っかかります(後ろの「広告を出すなら」の節で触れます)。</p>
