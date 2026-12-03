@@ -208,6 +208,19 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tbl.tbl-card tbody td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:12px;font-weight:500;color:var(--navy);margin-bottom:2px;}
     .tbl.tbl-card caption{padding-top:2px;}
   }
+  /* tbl-card-all: 文章の多い表は、PCでも1サービス1枚のカードにする(項目名を左、内容を右) */
+  .tbl.tbl-card-all{background:none;overflow:visible;}
+  .tbl.tbl-card-all table{min-width:0 !important;width:100%;}
+  .tbl.tbl-card-all thead{display:none;}
+  .tbl.tbl-card-all tbody tr{display:block;border:1px solid var(--rule);border-top:2px solid var(--navy);margin:0 0 14px;}
+  .tbl.tbl-card-all tbody th{display:block;width:auto !important;white-space:normal;border:none;border-bottom:1px solid var(--rule);background:var(--paper);padding:10px 16px;font-size:15.5px;}
+  .tbl.tbl-card-all tbody td{display:grid;grid-template-columns:9.5em 1fr;gap:12px;border:none;border-bottom:1px dashed var(--rule);padding:9px 16px;line-height:1.8;color:var(--ink);}
+  .tbl.tbl-card-all tbody td:last-child{border-bottom:none;}
+  .tbl.tbl-card-all tbody td[data-label]::before{content:attr(data-label);font-size:12.5px;font-weight:500;color:var(--navy);line-height:2;}
+  @media (max-width:560px){
+    .tbl.tbl-card-all tbody td{display:block;}
+    .tbl.tbl-card-all tbody td[data-label]::before{display:block;margin-bottom:2px;}
+  }
   .tlink{display:inline-block; margin-top:4px;}
   .tlink a{font-size:12.5px;}
   .nw{white-space:nowrap;}
@@ -326,7 +339,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s5">比較表：料金、無料体験、自動課金、解約、得意なこと</h2>
       <p>7つを、公式サイトの記載で並べました(2026年12月3日確認)。得意なことは、各社の公式が挙げている機能で、優劣の評価ではありません。表のサービス名は、公式サイトへのリンクです。</p>
-      <div class="tbl tbl-card wide">
+      <div class="tbl tbl-card tbl-card-all">
         <table>
           <thead><tr><th>サービス</th><th>料金</th><th>無料体験</th><th>体験後に自動で有料</th><th>解約の窓口</th><th>得意なこと(公式の記載)</th></tr></thead>
           <tbody>
@@ -491,7 +504,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s7">無料体験の終わる日、自動課金、解約の窓口</h2>
       <p>無料体験は、申し込んだ日からカウントが始まります。始めたその日に、<strong>終わる日、自動で有料になるか、解約の窓口</strong>の3つを、カレンダーやメモに控えておくと安心です(2026年12月3日に公式で確認した内容。変わることがあります)。</p>
-      <div class="tbl tbl-card wide">
+      <div class="tbl tbl-card tbl-card-all">
         <table>
           <thead><tr><th>サービス</th><th>無料体験</th><th>自動で有料になるか</th><th>解約の窓口と期限</th></tr></thead>
           <tbody>
