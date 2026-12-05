@@ -207,6 +207,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tbl.tbl-card tbody td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:12px;font-weight:500;color:var(--navy);margin-bottom:2px;}
     .tbl.tbl-card caption{padding-top:2px;}
   }
+  /* 比較表はスマホでもカードにせず表のまま。セルの幅を確保して横スクロールで見せる */
+  .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:6.5em;} @media (max-width:560px){ .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:9em;} }
 </style>
 <script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AIでホームページを作るデメリット。自分で直せる範囲と計測タグを、3つのツールの公式情報で確認", "description": "ロリポップ!AIホームページ・ジンドゥー AI ビルダー・ペライチの3つを、料金、自分で直せる範囲、計測タグを入れられるか、解約したときのサイトとドメインの扱いで比べました。公式ページと利用規約を2026年11月20日に確認しています。", "image": ["https://setup-inc.com/column/0014/ogp.png"], "datePublished": "2026-11-21T09:00:00+09:00", "dateModified": "2026-11-24T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0014/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "AIでホームページを作るデメリット。自分で直せる範囲と計測タグを、3つのツールの公式情報で確認"}]}]</script>
 </head>
@@ -276,7 +278,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s2">AIのホームページ作成ツールでできること</h2>
       <p>AIのホームページ作成ツールは、業種や伝えたいことを入力すると、ページの構成・文章・画像のたたき台をまとめて作ってくれるサービスです。サーバーの契約や公開の作業もツールの中で済むので、専門の知識がなくても公開までたどり着けます。比べた3つは、次のとおりです。</p>
-      <div class="tbl w tbl-card">
+      <div class="tbl w">
         <table>
           <thead>
             <tr><th>ツール</th><th>運営</th><th>公式の説明(要約)</th><th>公式サイト</th></tr>
@@ -301,7 +303,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>AIの性能より、<strong>どこまで自分で直せるか</strong>の問題です。ページやブログを増やせるかはツールとプランで決まるので、<a href="#s5">5章</a>で比べます。</p>
 
       <h2 id="s4">料金と、途中でやめたときの扱い(2026年11月20日確認)</h2>
-      <div class="tbl w tbl-card">
+      <div class="tbl w">
         <table>
           <thead>
             <tr><th>ツール</th><th>お試し・無料枠</th><th>有料プラン(税込)</th><th>払い方</th><th>途中解約</th><th>公式サイト</th></tr>
@@ -357,7 +359,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s6">解約したら、サイトとドメインはどうなるか</h2>
       <p>ここがこの記事の本題です。AIのツールで作ったサイトでも、やめるときに何が残るかは、制作を任せるサブスクと同じくらい差があります。</p>
-      <div class="tbl w tbl-card">
+      <div class="tbl w">
         <table>
           <thead>
             <tr><th>ツール</th><th>解約後のサイト</th><th>独自ドメイン</th><th>サイトのデータの持ち出し</th><th>公式サイト</th></tr>

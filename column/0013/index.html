@@ -205,6 +205,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tbl.tbl-card tbody td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:12px;font-weight:500;color:var(--navy);margin-bottom:2px;}
     .tbl.tbl-card caption{padding-top:2px;}
   }
+  /* 比較表はスマホでもカードにせず表のまま。セルの幅を確保して横スクロールで見せる */
+  .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:6.5em;} @media (max-width:560px){ .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:9em;} }
 </style>
 <script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "ホームページのサブスク比較。解約したら「サイトとドメイン」は残るのか、6サービスの規約で確認", "description": "月額制(サブスク)のホームページ制作6サービスを、料金・最低契約期間・3年間の総額と、解約したときにサイト・ドメイン・データが残るかで比べました。各社の公式ページと利用規約を2026年11月20日に確認しています。", "image": ["https://setup-inc.com/column/0013/ogp.png"], "datePublished": "2026-11-20T09:00:00+09:00", "dateModified": "2026-11-24T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0013/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "ホームページのサブスク比較。解約したら「サイトとドメイン」は残るのか、6サービスの規約で確認"}]}]</script>
 </head>
@@ -292,7 +294,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s3">6サービスの料金と最低契約期間(2026年11月20日確認)</h2>
       <p>比べたのは、上位の比較記事でよく取り上げられているサービスと、A8.netで紹介できるサービスの計6つです。料金はいちばん安いプランの税込みの金額です。</p>
-      <div class="tbl w tbl-card">
+      <div class="tbl w">
         <table>
           <thead>
             <tr><th>サービス</th><th>月額(税込)</th><th>初期費用</th><th>最低契約期間</th><th>解約の申告</th><th>公式サイト</th></tr>
@@ -497,7 +499,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s5">解約したらどうなるか。サイト・ドメイン・データの扱い</h2>
       <p>ここがこの記事の本題です。各社の公式FAQと利用規約から、解約したときの扱いを抜き出しました。「公式に記載なし」は、公式サイトで探したが見つからなかったという意味で、できないという意味ではありません。</p>
-      <div class="tbl w tbl-card">
+      <div class="tbl w">
         <table>
           <thead>
             <tr><th>サービス</th><th>解約後のサイト</th><th>サイトのデータ</th><th>ドメイン</th><th>素材(写真・文章)</th><th>公式サイト</th></tr>

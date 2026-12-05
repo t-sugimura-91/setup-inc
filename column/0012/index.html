@@ -161,6 +161,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tbl.tbl-card tbody td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:12px;font-weight:500;color:var(--navy);margin-bottom:2px;}
     .tbl.tbl-card caption{padding-top:2px;}
   }
+  /* 比較表はスマホでもカードにせず表のまま。セルの幅を確保して横スクロールで見せる */
+  .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:6.5em;} @media (max-width:560px){ .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:9em;} }
 </style>
 <script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "PLAUD NOTEの機種比較。Note Pro・Note・NotePinの違いと、録音量で決まる1年目の総額", "description": "PLAUDのNote Pro・Note Pro Flow Edition・Note・NotePin S・NotePinの違いを公式の仕様で比べ、無料のStarterと有料プランを足した1年目の総額を計算しました。", "image": ["https://setup-inc.com/column/0012/ogp.png"], "datePublished": "2026-11-20T09:00:00+09:00", "dateModified": "2026-11-20T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0012/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "PLAUD NOTEの機種比較。Note Pro・Note・NotePinの違いと、録音量で決まる1年目の総額"}]}]</script>
 </head>
@@ -243,7 +245,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s2">PLAUDの機種は5種類</h2>
       <p>公式ストアで販売されている機種は、カード型が3つ、ピン型が2つです。</p>
-      <div class="tbl tbl-card">
+      <div class="tbl">
         <table>
           <thead>
             <tr><th>機種</th><th>形</th><th>価格(税込)</th><th>公式の説明(要旨)</th></tr>

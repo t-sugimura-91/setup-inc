@@ -214,6 +214,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .cta-line{margin:.8em 0 .2em; font-weight:700;}
   .fig{margin:8px 0 28px; line-height:0;}
   .fig img{display:block; width:100%; max-width:480px; height:auto; margin:0 auto; border-radius:4px;}
+  /* 比較表はスマホでもカードにせず表のまま。セルの幅を確保して横スクロールで見せる */
+  .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:6.5em;} @media (max-width:560px){ .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:9em;} }
 </style>
 <script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "freeeとマネーフォワードを比較｜個人事業主はどちら？弥生との違いと料金【2026年】", "description": "freee、マネーフォワード、弥生の個人事業主向けプランを比較。年払い・月払いの料金(税抜)、2026年12月1日のマネーフォワード料金改定、弥生の初年度0円の条件、青色申告特別控除と2027年分の改正、freeeを使い始めた著者の体験を公式情報で整理しました(2026年11月27日確認)。", "image": ["https://setup-inc.com/column/0023/ogp.png"], "datePublished": "2026-11-27T09:00:00+09:00", "dateModified": "2026-11-27T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0023/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "freeeとマネーフォワードを比較｜個人事業主はどちら？弥生との違いと料金【2026年】"}]}]</script>
 </head>
@@ -343,7 +345,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>同じ帯の中の3社の差は、大きいところでも年に1,640円です。料金だけで決めにくいことが、数字からも分かります。なお、弥生は年払いの表示だけで、月払いの表示はありません。</p>
 
       <h3>月払いの料金</h3>
-      <div class="tbl tbl-card w3">
+      <div class="tbl w3">
         <table>
           <thead><tr><th>プラン</th><th class="num">月払い(税抜)</th><th class="num">税込(計算値)</th><th class="num">12か月分の合計(税抜、計算値)</th></tr></thead>
           <tbody>

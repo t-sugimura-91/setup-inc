@@ -159,6 +159,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tbl.tbl-card tbody td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:12px;font-weight:500;color:var(--navy);margin-bottom:2px;}
     .tbl.tbl-card caption{padding-top:2px;}
   }
+  /* 比較表はスマホでもカードにせず表のまま。セルの幅を確保して横スクロールで見せる */
+  .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:6.5em;} @media (max-width:560px){ .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:9em;} }
 </style>
 <script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AIボイスレコーダーの比較。本体代と文字起こし料金の「1年目の総額」で選ぶ", "description": "PLAUD・Notta Memo・Comuと、アプリだけで使うNottaについて、本体価格と文字起こしの料金を公式サイトの情報で整理し、月の録音量ごとの1年目の総額を計算しました。仕様の比較と、専用機を買わずに足りる場合も紹介します。", "image": ["https://setup-inc.com/column/0007/ogp.png"], "datePublished": "2026-11-19T09:00:00+09:00", "dateModified": "2026-11-19T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0007/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "AIボイスレコーダーの比較。本体代と文字起こし料金の「1年目の総額」で選ぶ"}]}]</script>
 </head>
@@ -246,7 +248,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s3">料金は「本体」と「文字起こしプラン」の2つ</h2>
       <p>本体は買い切りです。文字起こしは、各社の無料枠の範囲なら追加の料金はかからず、超える場合は有料プランを契約します。無料枠と有料プランは、次のとおりです。</p>
-      <div class="tbl tbl-card">
+      <div class="tbl">
         <table>
           <thead>
             <tr><th></th><th>無料の文字起こし</th><th>主な有料プラン</th><th>公式サイト</th></tr>

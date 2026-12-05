@@ -211,6 +211,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .nw{white-space:nowrap;}
   .fig{margin:8px 0 28px; line-height:0;}
   .fig img{display:block; width:100%; max-width:480px; height:auto; margin:0 auto; border-radius:4px;}
+  /* 比較表はスマホでもカードにせず表のまま。セルの幅を確保して横スクロールで見せる */
+  .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:6.5em;} @media (max-width:560px){ .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:9em;} }
 </style>
 <script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "請求書カード払い8社を比較｜手数料の実額と個人事業主の条件【2026年】", "description": "請求書カード払いのFinto、INVOY、マネーフォワード、ラボル、三井住友カード、freee、byGMO、弥生を同じ基準で比較。10万円・100万円の手数料の実額、個人事業主が使える条件、広告費の支払いで使う場面を公式情報で整理しました(2026年11月25日確認)。", "image": ["https://setup-inc.com/column/0022/ogp.png"], "datePublished": "2026-11-26T09:00:00+09:00", "dateModified": "2026-11-26T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0022/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "請求書カード払い8社を比較｜手数料の実額と個人事業主の条件【2026年】"}]}]</script>
 </head>
@@ -295,7 +297,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>請求書カード払いは、取引先から届いた請求書を、自分のクレジットカードで払える形に変えるサービスです。取引先には、サービス側が、請求書の金額を銀行振込で支払います。利用者は、サービスに対して、請求書の金額と手数料を、カードで払います。取引先は銀行振込を受け取るだけで、カードの手続きは要りません。</p>
       <figure class="fig"><img src="img/shikumi.png" width="480" height="958" alt="請求書カード払いの仕組み。取引先から請求書が届き、利用者はサービスへ請求書の金額と手数料をカードで払い、サービスが取引先へ銀行振込で払い、あとで利用者のカードから引き落とされる" loading="lazy" decoding="async"></figure>
       <p>カードの引き落としは、カードの締め日と支払日にしたがって、あとから来ます。そのため、各社は「最大60日」といった言い方で、支払いを先に延ばせると案内しています。ただし、これは「カードで払ったあと、カード会社への引き落としが来るまでの期間」が長くなるという意味で、<strong>請求書の金額を払わなくてよくなるわけではありません</strong>。各社の書き方を並べると、次のとおりです。</p>
-      <div class="tbl tbl-card w">
+      <div class="tbl w">
         <table>
           <thead><tr><th>サービス</th><th>延長についての公式の書き方</th><th>注意として書かれていること</th></tr></thead>
           <tbody>
@@ -332,7 +334,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>この記事では、運営会社ではなくサービスの単位で8つを数えています。freeeの請求書カード払いと、byGMOは、同じ基盤(GMOペイメントゲートウェイの「請求書カード払い byGMO」)を使っています。freeeのページと、GMOのページで、書かれている項目が違うところは、表の中に書きました。</p>
 
       <h3>表1 手数料と費用</h3>
-      <div class="tbl tbl-card w wide">
+      <div class="tbl w wide">
         <table>
           <thead><tr><th>サービス</th><th>手数料率</th><th>最低手数料・少額のとき</th><th>初期費用・月額</th></tr></thead>
           <tbody>
@@ -350,7 +352,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 
       <h3>表2 振込のスピードと審査</h3>
-      <div class="tbl tbl-card w3 wide">
+      <div class="tbl w3 wide">
         <table>
           <thead><tr><th>サービス</th><th>振込のスピード</th><th>審査についての公式の書き方</th></tr></thead>
           <tbody>
@@ -368,7 +370,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 
       <h3>表3 使える人と、払える相手</h3>
-      <div class="tbl tbl-card w3 wide">
+      <div class="tbl w3 wide">
         <table>
           <thead><tr><th>サービス</th><th>使える人</th><th>払える相手・対象外の支払い</th></tr></thead>
           <tbody>
@@ -386,7 +388,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </div>
 
       <h3>表4 使えるカードと、上限</h3>
-      <div class="tbl tbl-card w3 wide">
+      <div class="tbl w3 wide">
         <table>
           <thead><tr><th>サービス</th><th>使えるカード</th><th>上限</th></tr></thead>
           <tbody>
@@ -636,7 +638,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s4">10万円・100万円を払うときの手数料の実額</h2>
       <p>手数料の実額を、公式の料率から計算しました。計算式は、<strong>支払額 × 手数料率</strong>です。税の扱いは、各社の書き方のままにしてあります(税込にそろえて足しているのは、マネーフォワードの下の例だけです)。年会費とポイントは含めていません。</p>
-      <div class="tbl tbl-card w3">
+      <div class="tbl w3">
         <table>
           <thead><tr><th>サービス・料率</th><th class="num">10万円を払うとき</th><th class="num">100万円を払うとき</th><th>税の扱い</th></tr></thead>
           <tbody>
@@ -707,7 +709,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h3>支払先が個人事業主の場合</h3>
       <p>外注先のフリーランスに、請求書カード払いで払えるか、という点は、会社ごとの差が大きい項目です。</p>
-      <div class="tbl tbl-card w3">
+      <div class="tbl w3">
         <table>
           <thead><tr><th>サービス</th><th>個人事業主宛ての支払い</th></tr></thead>
           <tbody>

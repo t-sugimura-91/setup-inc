@@ -193,6 +193,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tbl.tbl-card tbody td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:12px;font-weight:500;color:var(--navy);margin-bottom:2px;}
     .tbl.tbl-card caption{padding-top:2px;}
   }
+  /* 比較表はスマホでもカードにせず表のまま。セルの幅を確保して横スクロールで見せる */
+  .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:6.5em;} @media (max-width:560px){ .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:9em;} }
 </style>
 <script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "個人事業主の特定商取引法の表記に、バーチャルオフィスの住所は使える?消費者庁が示す3つの条件", "description": "個人事業主がネットで販売するとき、特定商取引法の表記に自宅住所を出さずに済むか。消費者庁のQ&amp;Aが示す、バーチャルオフィスの住所を使うための3つの条件、屋号だけ・私書箱が認められない理由、返品の受け取りなど契約前に確認することをまとめました。", "image": ["https://setup-inc.com/column/0011/ogp.png"], "datePublished": "2026-11-20T09:00:00+09:00", "dateModified": "2026-11-24T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0011/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "個人事業主の特定商取引法の表記に、バーチャルオフィスの住所は使える?消費者庁が示す3つの条件"}]}]</script>
 </head>
@@ -343,7 +345,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><strong>返品や郵便を受け取れるか</strong>：住所だけのプランは、返品が届いても受け取れないことがあります</li>
       </ul>
       <p>この3点について、公式サイトに記載があるバーチャルオフィスを5つ挙げます。料金はいずれも税込で、2026年11月20日に各社の公式サイトで確認したものです。料金を含めた1年目の総額の比較は、「<a href="../0010/">バーチャルオフィスの比較</a>」で行っています。</p>
-      <div class="tbl tbl-card">
+      <div class="tbl">
         <table>
           <thead>
             <tr><th>サービス</th><th>特商法の表記</th><th>住所利用の主なプラン</th><th>返品の受け取り</th><th>公式サイト</th></tr>
