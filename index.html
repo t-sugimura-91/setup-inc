@@ -379,6 +379,46 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .head,.hero h1,.hero .lede,.hero .hero-cta,.hero .hero-sub,.hero .hero-art{animation:none;}
     .js .reveal{opacity:1; transform:none; transition:none;}
   }
+  /* ===== ファーストビューの3D演出(.hero3d) ===== */
+  .hero3d{position:relative; overflow:hidden; isolation:isolate; color:#DDE2EC;
+    background:radial-gradient(110% 85% at 74% 42%, #16345F 0%, #0E2850 42%, #091E41 78%);
+    min-height:clamp(440px, calc(100svh - 330px), 560px); display:flex; align-items:center; padding-block:clamp(44px,5vw,64px);
+    border-bottom:1px solid rgba(193,151,70,.28);}
+  .hero3d .wrap{position:relative; z-index:2; width:100%;}
+  .hero3d .hero-art{display:none;}
+  /* 右のイラストがなくなったので1列にし、説明文をPCで3行に収める */
+  .hero3d .wrap{display:block;}
+  .hero3d .hero-copy{max-width:580px;}
+  .hero3d .lede{max-width:none; margin-top:22px;}
+  .hero3d .hero-cta{margin-top:30px;}
+  .hero3d h1{color:#fff; text-shadow:0 2px 24px rgba(9,30,65,.7);}
+  .hero3d .setup{color:var(--gold);}
+  .hero3d .lede{color:#C8D0DE; text-shadow:0 1px 14px rgba(9,30,65,.9);}
+  .hero3d .hero-sub{color:#A3AEC2; text-shadow:0 1px 10px rgba(9,30,65,.9);}
+  .hero3d .btn-solid{background:var(--gold); color:var(--navy);}
+  .hero3d .btn-solid:hover{background:#D3AC5E;}
+  .hero3d .btn-line{border-color:rgba(221,226,236,.55); color:#E7EBF2; background:rgba(9,30,65,.35);}
+  .hero3d .btn-line:hover{background:rgba(255,255,255,.08); color:#fff;}
+  .hero3d .btn:focus-visible{outline:2px solid #E3B862; outline-offset:3px;}
+  /* 3Dは読み込み後にふわっと出す(見出しの表示を待たせない) */
+  .hero3d-canvas{position:absolute; inset:0; width:100%; height:100%; z-index:0; display:block; opacity:0; transition:opacity 1s ease;}
+  .hero3d.is-live .hero3d-canvas{opacity:1;}
+  /* 文字の後ろを暗くして読みやすくする */
+  .hero3d-scrim{position:absolute; inset:0; z-index:1; pointer-events:none;
+    background:linear-gradient(90deg, rgba(9,30,65,.82) 0%, rgba(9,30,65,.6) 34%, rgba(9,30,65,0) 58%);}
+  @media (max-width:939px){
+    .hero3d{align-items:flex-start; min-height:0; padding-bottom:clamp(230px,58vw,300px);}  /* 高さは文字＋グラフの場所の分だけ */
+    .hero3d-scrim{background:linear-gradient(180deg, rgba(9,30,65,.85) 0%, rgba(9,30,65,.7) 62%, rgba(9,30,65,0) 80%);}
+  }
+  /* WebGLが使えないとき: 同じ形の静止画 */
+  .hero3d.is-static .hero3d-canvas{display:none;}
+  .hero3d.is-static::before{content:""; position:absolute; z-index:0; pointer-events:none;
+    background:url(img/hero3d-still.svg) center bottom/contain no-repeat;
+    right:max(2vw, calc((100vw - 1180px) / 2)); top:16%; bottom:10%; width:min(46vw, 600px);}
+  @media (max-width:939px){
+    .hero3d.is-static::before{left:6vw; right:6vw; width:auto; top:auto; bottom:12px; height:clamp(200px,54vw,280px);}
+  }
+  @media (prefers-reduced-motion: reduce){ .hero3d-canvas{transition:none;} }
 </style>
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -415,7 +455,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <main id="top">
 
   <!-- HERO -->
-  <section class="hero">
+  <section class="hero hero3d">
+    <canvas class="hero3d-canvas" aria-hidden="true"></canvas>
+    <div class="hero3d-scrim" aria-hidden="true"></div>
     <div class="wrap">
       <div class="hero-copy">
       <h1>集客を<span class="setup">「SET UP」</span>し、<br>成長を支えつづける。</h1>
@@ -425,69 +467,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <a class="btn btn-line" href="#compare">他社との違いを見る</a>
       </div>
       <p class="hero-sub">すでに広告を配信中の方には、無料のアカウント診断をご用意しています。</p>
-      </div>
-
-      <div class="hero-art">
-        <svg viewBox="0 0 520 400" aria-hidden="true">
-          <defs>
-            <linearGradient id="haFill" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#C19746" stop-opacity=".26"/>
-              <stop offset="1" stop-color="#C19746" stop-opacity="0"/>
-            </linearGradient>
-            <filter id="haShadow" x="-25%" y="-25%" width="160%" height="160%">
-              <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#091E41" flood-opacity=".12"/>
-            </filter>
-          </defs>
-
-          <!-- 運用画面 -->
-          <rect x="68" y="0" width="452" height="282" fill="#091E41"/>
-          <rect x="100" y="26" width="38" height="2" fill="#C19746"/>
-          <rect x="148" y="26" width="22" height="2" fill="#DDE2EC" opacity=".28"/>
-          <rect x="178" y="26" width="14" height="2" fill="#DDE2EC" opacity=".18"/>
-
-          <g stroke="#DDE2EC" stroke-opacity=".13" stroke-width="1">
-            <line x1="100" y1="76" x2="490" y2="76"/>
-            <line x1="100" y1="126" x2="490" y2="126"/>
-            <line x1="100" y1="176" x2="490" y2="176"/>
-            <line x1="100" y1="226" x2="490" y2="226"/>
-          </g>
-
-          <g fill="#DDE2EC" fill-opacity=".10">
-            <rect x="112" y="216" width="20" height="26"/>
-            <rect x="168" y="204" width="20" height="38"/>
-            <rect x="224" y="210" width="20" height="32"/>
-            <rect x="280" y="186" width="20" height="56"/>
-            <rect x="336" y="176" width="20" height="66"/>
-            <rect x="392" y="166" width="20" height="76"/>
-          </g>
-          <rect x="448" y="140" width="20" height="102" fill="#C19746" fill-opacity=".30"/>
-
-          <path d="M100,214 L164,190 L228,200 L292,154 L356,138 L420,148 L484,66 L484,242 L100,242 Z" fill="url(#haFill)"/>
-          <polyline points="100,214 164,190 228,200 292,154 356,138 420,148 484,66"
-                    fill="none" stroke="#C19746" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-          <g fill="#091E41" stroke="#C19746" stroke-width="1.6">
-            <circle cx="164" cy="190" r="3.2"/>
-            <circle cx="292" cy="154" r="3.2"/>
-            <circle cx="420" cy="148" r="3.2"/>
-            <circle cx="484" cy="66" r="4.4"/>
-          </g>
-          <line x1="100" y1="242" x2="490" y2="242" stroke="#DDE2EC" stroke-opacity=".22" stroke-width="1"/>
-
-          <!-- 手前のレポート -->
-          <g filter="url(#haShadow)">
-            <rect x="0" y="206" width="250" height="182" fill="#FFFFFF" stroke="#D8DCE4" stroke-width="1"/>
-          </g>
-          <rect x="28" y="238" width="34" height="2" fill="#C19746"/>
-          <rect x="28" y="256" width="140" height="9" fill="#D8DCE4"/>
-          <circle cx="70" cy="326" r="27" fill="none" stroke="#EDEFF3" stroke-width="8"/>
-          <circle cx="70" cy="326" r="27" fill="none" stroke="#C19746" stroke-width="8"
-                  stroke-dasharray="122 48" transform="rotate(-90 70 326)"/>
-          <g fill="#E4E7EC">
-            <rect x="120" y="300" width="100" height="8"/>
-            <rect x="120" y="320" width="74" height="8"/>
-            <rect x="120" y="340" width="88" height="8"/>
-          </g>
-        </svg>
       </div>
     </div>
   </section>
@@ -1125,5 +1104,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 })();
 </script>
 
+<script defer src="js/hero3d.js"></script>
 </body>
 </html>
