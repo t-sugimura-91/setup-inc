@@ -221,8 +221,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tbl.tbl-card-all tbody td{display:block;}
     .tbl.tbl-card-all tbody td[data-label]::before{display:block;margin-bottom:2px;}
   }
-  .tbl.cmp th, .tbl.cmp td{white-space:nowrap; padding:12px 10px;}
+  .tbl.cmp th, .tbl.cmp td{padding:12px 10px; vertical-align:top;}
   .tbl.cmp tbody td{color:var(--ink);}
+  .tbl.cmp td:nth-child(2), .tbl.cmp td:nth-child(3){white-space:nowrap;}
+  .tbl.cmp tbody th{white-space:normal; width:8em;}
+  .tbl.cmp td:nth-child(4){min-width:10em;}
+  .tbl-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:-1em 0 1.8em;}
   .tlink{display:inline-block; margin-top:4px;}
   .tlink a{font-size:12.5px;}
   .nw{white-space:nowrap;}
@@ -274,7 +278,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><a href="#s1">結論：ハイクラス転職とは。型を2つ組み合わせる</a></li>
         <li><a href="#s2">「ハイクラス」の目安：各社が公式にどう書いているか</a></li>
         <li><a href="#s3">エージェント型・スカウト型・ポータルの違いと併用のしかた</a></li>
-        <li><a href="#s4">6社の比較表：型、運営会社、許可番号、料金</a></li>
+        <li><a href="#s4">6社の比較表：型、許可番号、対象、料金</a></li>
         <li><a href="#s5">各社の紹介(公式の記載から)</a></li>
         <li><a href="#s6">選び方の基準</a></li>
         <li><a href="#s7">年代別の考え方と、外資系の見方</a></li>
@@ -303,7 +307,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s2">「ハイクラス」の目安：各社が公式にどう書いているか</h2>
       <p>「ハイクラス」に、法律や業界の統一した定義はありません。確認できたのは、各社が自分のサービスの対象として、公式サイトにどう書いているかです。年収の数字は、求人の内訳や対象の説明に出てくるもので、利用の条件ではありません(2026年12月5日確認)。</p>
-      <div class="tbl tbl-card-all">
+      <div class="tbl w">
         <table>
           <thead><tr><th>サービス</th><th>公式の書き方</th><th>年収の数字(時点)</th></tr></thead>
           <tbody>
@@ -336,22 +340,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>著者の考えでは、基本は<strong>エージェント型とスカウト型を1つずつ</strong>です。エージェント型は、希望を伝えて、合う求人を紹介してもらえる可能性があります。スカウト型は、職務経歴書を登録しておくと、自分では探さなかった企業やヘッドハンターから声がかかる可能性があります。違う入口を2つ持つと、見える求人の幅が変わります。これは確認した事実から出した著者の見方で、転職がうまくいくことを保証するものではありません。</p>
       <p>同じ型を何社も重ねると、同じ求人が複数の窓口から来ることもあり、やり取りが増えます。まず1つずつ登録して、様子を見てから増やすかを決めるのが、無理のない進め方です。</p>
 
-      <h2 id="s4">6社の比較表：型、運営会社、許可番号、料金</h2>
+      <h2 id="s4">6社の比較表：型、許可番号、対象、料金</h2>
       <p>6社を、公式サイトと厚生労働省の人材サービス総合サイトの記載で並べました(2026年12月5日確認)。<strong>点数や順位は付けていません</strong>。求人数は、時点と数え方がそろわないので、この表には入れていません(5章で、時点つきで書いています)。表のサービス名は、公式サイトへのリンクです。</p>
-      <div class="tbl tbl-card-all">
+      <div class="tbl cmp">
         <table>
-          <thead><tr><th>サービス</th><th>型</th><th>運営会社</th><th>運営会社の許可番号</th><th>対象の目安</th><th>求職者の料金</th><th>確認日</th></tr></thead>
+          <thead><tr><th>サービス</th><th>型</th><th>許可番号(運営会社)</th><th>対象の目安(公式)</th><th>求職者の料金</th></tr></thead>
           <tbody>
-            <tr><th><a href="https://www.jac-recruitment.jp/" target="_blank" rel="noopener">JACリクルートメント</a></th><td data-label="型">エージェント型</td><td data-label="運営会社">株式会社ジェイ エイ シー リクルートメント</td><td data-label="許可番号">13-ユ-010227</td><td data-label="対象の目安">管理職・エグゼクティブ・専門職</td><td data-label="求職者の料金">無料</td><td data-label="確認日">2026年12月5日</td></tr>
-            <tr><th><a href="https://www.bizreach.jp/" target="_blank" rel="noopener">ビズリーチ</a></th><td data-label="型">スカウト型</td><td data-label="運営会社">株式会社ビズリーチ</td><td data-label="許可番号">13-ユ-302647</td><td data-label="対象の目安">管理職、スペシャリスト、グローバル人材向けの求人が多い</td><td data-label="求職者の料金">無料プランあり。有料プランは5,478円(税込、Web決済)/30日</td><td data-label="確認日">2026年12月5日</td></tr>
-            <tr><th><a href="https://doda-x.jp/" target="_blank" rel="noopener">doda X</a></th><td data-label="型">スカウト型</td><td data-label="運営会社">パーソルキャリア株式会社</td><td data-label="許可番号">13-ユ-304785</td><td data-label="対象の目安">リーダー・管理職・専門職として経験を積み重ねてきた方</td><td data-label="求職者の料金">求人の閲覧から転職決定まで無料</td><td data-label="確認日">2026年12月5日</td></tr>
-            <tr><th><!-- A8:s00000019113004 --><a href="https://www.randstad.co.jp/tenshoku/" target="_blank" rel="noopener">ランスタッド</a></th><td data-label="型">エージェント型</td><td data-label="運営会社">ランスタッド株式会社</td><td data-label="許可番号">13-ユ-010554</td><td data-label="対象の目安">若手の転職から年収800万円以上のエグゼクティブ・管理職人材まで</td><td data-label="求職者の料金">登録・相談・紹介はすべて無料</td><td data-label="確認日">2026年12月5日</td></tr>
-            <tr><th><!-- A8:s00000018087001 --><a href="https://directscout.recruit.co.jp/" target="_blank" rel="noopener">リクルートダイレクトスカウト</a></th><td data-label="型">スカウト型(会員制)</td><td data-label="運営会社">株式会社インディードリクルートパートナーズ</td><td data-label="許可番号">13-ユ-317880</td><td data-label="対象の目安">年収の目安は公式で確認できなかった</td><td data-label="求職者の料金">「無料登録でスカウトを受け取る」の表示</td><td data-label="確認日">2026年12月5日</td></tr>
-            <tr><th><a href="https://mid-tenshoku.com/" target="_blank" rel="noopener">ミドルの転職</a></th><td data-label="型">ポータル(転職サイト)</td><td data-label="運営会社">エン株式会社</td><td data-label="許可番号">13-ユ-080296</td><td data-label="対象の目安">年収の目安の記載は確認できなかった</td><td data-label="求職者の料金">「会員登録(無料)」の表示</td><td data-label="確認日">2026年12月5日</td></tr>
+            <tr><th><a href="https://www.jac-recruitment.jp/" target="_blank" rel="noopener">JACリクルートメント</a></th><td data-label="型">エージェント</td><td data-label="許可番号(運営会社)">13-ユ-010227</td><td data-label="対象の目安(公式)">管理職・エグゼクティブ・専門職</td><td data-label="求職者の料金">無料</td></tr>
+            <tr><th><a href="https://www.bizreach.jp/" target="_blank" rel="noopener">ビズリーチ</a></th><td data-label="型">スカウト</td><td data-label="許可番号(運営会社)">13-ユ-302647</td><td data-label="対象の目安(公式)">管理職・スペシャリスト・グローバル人材の求人が多い</td><td data-label="求職者の料金">無料プランと有料プラン※1</td></tr>
+            <tr><th><a href="https://doda-x.jp/" target="_blank" rel="noopener">doda X</a></th><td data-label="型">スカウト※2</td><td data-label="許可番号(運営会社)">13-ユ-304785</td><td data-label="対象の目安(公式)">リーダー・管理職・専門職の経験者</td><td data-label="求職者の料金">無料</td></tr>
+            <tr><th><!-- A8:s00000019113004 --><a href="https://www.randstad.co.jp/tenshoku/" target="_blank" rel="noopener">ランスタッド</a></th><td data-label="型">エージェント</td><td data-label="許可番号(運営会社)">13-ユ-010554</td><td data-label="対象の目安(公式)">若手から年収800万円以上の層まで</td><td data-label="求職者の料金">無料</td></tr>
+            <tr><th><!-- A8:s00000018087001 --><a href="https://directscout.recruit.co.jp/" target="_blank" rel="noopener">リクルートダイレクトスカウト</a></th><td data-label="型">スカウト</td><td data-label="許可番号(運営会社)">13-ユ-317880</td><td data-label="対象の目安(公式)">公式で確認できず</td><td data-label="求職者の料金">登録は無料</td></tr>
+            <tr><th><a href="https://mid-tenshoku.com/" target="_blank" rel="noopener">ミドルの転職</a></th><td data-label="型">ポータル</td><td data-label="許可番号(運営会社)">13-ユ-080296</td><td data-label="対象の目安(公式)">公式で確認できず</td><td data-label="求職者の料金">登録は無料</td></tr>
           </tbody>
-          <caption>出典：各社の公式サイト、厚生労働省 人材サービス総合サイト(2026年12月5日確認)。ビズリーチの許可番号は、サービスのサイトには表示がなく、人材サービス総合サイトで確認した。番号は運営会社の許可で、スカウト型やポータルのサービスそのものは、募集情報等提供事業として扱われている場合がある。無料かどうかの表示は、公式サイトの記載をそのまま写している。</caption>
         </table>
       </div>
+      <p class="tbl-note">※1 ビズリーチの有料プラン(プレミアムステージ)は、Web決済5,478円(税込)/30日で自動更新。無料プランでも求人の閲覧・応募とスカウトの閲覧・返信ができる。<br>※2 doda Xは、スカウトにdodaエージェントのカウンセリング(別途登録)を組み合わせた形で、この記事ではスカウト型に分けている。運営会社の名前は5章の各社の紹介に書いた。<br>出典：各社の公式サイト、厚生労働省 人材サービス総合サイト(2026年12月5日確認)。ビズリーチの許可番号は、サービスのサイトには表示がなく、人材サービス総合サイトで確認した。番号は運営会社の許可で、スカウト型やポータルのサービスそのものは、募集情報等提供事業として扱われている場合がある。無料かどうかの表示は、公式サイトの記載をそのまま写している。</p>
       <h3>許可番号の確かめ方</h3>
       <p>手数料を取って人材を紹介する事業(有料職業紹介事業)には、厚生労働大臣の許可が要ります。確かめるには、厚生労働省の<a href="https://jinzai.hellowork.mhlw.go.jp/" target="_blank" rel="noopener">人材サービス総合サイト</a>で、事業者名か許可番号を検索します。表の番号と、検索で出た事業者名が合っているかを見ます。登録する前に、一度やっておくと安心です。</p>
       <p>表の番号は、サービスではなく運営会社の許可番号です。スカウト型やポータルのサービスは、求人や求職者の情報を載せる仕組みで、職業紹介とは別の事業(募集情報等提供事業)として扱われている場合があります。たとえばビズリーチは、法令に基づく表記のページで、このサービスを募集情報等提供事業として扱っています。</p>
