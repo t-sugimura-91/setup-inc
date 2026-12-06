@@ -147,6 +147,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .tbl.tbl-card tbody td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:12px;font-weight:500;color:var(--navy);margin-bottom:2px;}
     .tbl.tbl-card caption{padding-top:2px;}
   }
+  .fig.diagram{margin:8px 0 28px; line-height:1.6;}
+  .fig.diagram img{display:block; width:100%; max-width:640px; height:auto; margin:0 auto; border:0; border-radius:4px;}
+  .fig.diagram figcaption{max-width:640px; margin:6px auto 0; font-size:12.5px; color:var(--muted);}
 </style>
 <script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "広告運用はインハウスか外注か。判断の分かれ目と費用の総額、移行で手元に残すもの", "description": "広告運用をインハウスにするか外注にするか、広告費の規模・任せられる人と時間・商材から比較して決める方法をまとめました。1か月の総額の比べ方、一部だけ任せる分担表、切り替えで手元に残す権限や設定も、公式の名前で整理します。", "image": ["https://setup-inc.com/column/0017/ogp.png"], "datePublished": "2026-11-23T09:00:00+09:00", "dateModified": "2026-11-23T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0017/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "広告運用はインハウスか外注か。判断の分かれ目と費用の総額、移行で手元に残すもの"}]}]</script>
 </head>
@@ -231,6 +234,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <h2 id="s3">判断の分かれ目</h2>
       <p>インハウスにするか外注にするかは、次の6つの点で考えます。最初の3つが大きな分かれ目で、あとの3つは、決めてから困らないための確認です。</p>
 
+      <figure class="fig diagram">
+        <img src="fig-wakareme.png" width="1520" height="1912" alt="インハウスか外注かの分かれ目。大きな分かれ目は、広告費の規模、任せられる人と時間、商材の知識と変化の速さ。確認として、成約データへの近さ、過去データと学習の時間、コンバージョンの定義を誰が持つか" loading="lazy" decoding="async">
+        <figcaption>図：判断の分かれ目6つ。詳しくはこの章の本文</figcaption>
+      </figure>
       <h3>1. 広告費の規模</h3>
       <p>広告費が小さいうちは、外注の手数料が、広告費に対して大きな割合になります。料率型の代理店には最低手数料を設けているところがあり、たとえば広告費が月10万円で最低手数料が10万円なら、割合は100%です。この計算は「<a href="../0009/">広告運用代行の手数料。「20%」より先に確認したい、最低手数料と1か月の総額</a>」で表にしています。</p>
       <p>一方で、広告費が小さいと、自社で運用しても得られる成果の金額が小さく、担当者の時間に見合わないこともあります。<strong>広告費の規模だけで決めず、次に書く「人と時間」と合わせて見る</strong>のが、著者の考えです。</p>
@@ -321,11 +328,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><strong>インハウスの支援を受ける</strong>：運用は自社の担当者が行い、定期的に外部の運用者に、設定や数字を見てもらう</li>
         <li><strong>監査だけ任せる</strong>：運用は自社または別の代理店で行い、アカウントを外部の運用者に見てもらって、改善点を聞く</li>
       </ul>
+      <figure class="fig diagram">
+        <img src="fig-bunsan.png" width="1520" height="1495" alt="一部だけ任せる4つの形。初期設計だけ任せる。運用は外注で制作は社内。インハウスの支援を受ける。監査だけ任せる。どこまでをどちらが担うかを書面で決めておく" loading="lazy" decoding="async">
+        <figcaption>図：分担の形の例</figcaption>
+      </figure>
       <p>どの形でも、どこまでをどちらが担うかを、書面で決めておきます。曖昧なまま始めると、「それはそちらで」の押し付け合いが起きやすくなります。</p>
 
       <h2 id="s6">移行のときに手元に残すもの</h2>
       <p>インハウスから外注へ、外注からインハウスへ、あるいは代理店を変えるとき、いちばんの問題は、<strong>何が誰の手元にあるのか</strong>です。ここでは、媒体ごとの権限の名前を、公式ヘルプの表記のまま整理します。2026年11月22日に、各媒体の日本語の公式ヘルプで確認した内容です。</p>
 
+      <figure class="fig diagram">
+        <img src="fig-nokosu.png" width="1520" height="1404" alt="どちらを選んでも自社の手元に残す4つ。アカウントの管理者権限(管理者は2人以上をヘルプが勧めている)、計測の設定、コンバージョンの定義と許容CPA、過去データ" loading="lazy" decoding="async">
+        <figcaption>図：手元に残すもの。媒体ごとの権限の名前は本文</figcaption>
+      </figure>
       <h3>Google 広告</h3>
       <p>Google 広告のアクセス権(ユーザー権限)は、「メール専用」「お支払いとご請求」「読み取り専用」「標準」「管理者」の5つです。広告の編集ができるのは「標準」以上です。次の操作は、<strong>「管理者」だけ</strong>ができます。</p>
       <ul>
@@ -386,6 +401,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li>リンクの解除と、外注先の権限の削除は、引き継ぎが終わってから行う</li>
       </ol>
 
+      <figure class="fig diagram">
+        <img src="fig-kirikae.png" width="1520" height="1740" alt="外注からインハウスへ切り替える順番。1 自社の担当者に最上位の権限があるか確かめる。2 引き継ぎの期間を設ける。3 資料を受け取る。4 支払いの方法を確かめる。5 リンクの解除と権限の削除は引き継ぎの後" loading="lazy" decoding="async">
+        <figcaption>図：外注からインハウスへの順番。ほかの場面は本文</figcaption>
+      </figure>
       <h3>インハウスから外注へ</h3>
       <ol>
         <li>これまでの数字と、成果の定義、許容CPAを、自社の言葉で書き出して渡す</li>

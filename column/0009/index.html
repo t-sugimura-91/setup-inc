@@ -136,6 +136,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .to-top:hover{background:var(--navy-lift);}
   .to-top svg{width:20px; height:20px;}
   @media (prefers-reduced-motion:reduce){.to-top{transition:none;}}
+  .fig.diagram{margin:8px 0 28px; line-height:1.6;}
+  .fig.diagram img{display:block; width:100%; max-width:640px; height:auto; margin:0 auto; border:0; border-radius:4px;}
+  .fig.diagram figcaption{max-width:640px; margin:6px auto 0; font-size:12.5px; color:var(--muted);}
 </style>
 <script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "広告運用代行の手数料。「20%」より先に確認したい、最低手数料と1か月の総額", "description": "広告運用代行の手数料は、料率だけでは比べられません。最低手数料で実際の料率がどこまで上がるかの早見表、消費税やクリエイティブ制作費を含めた1か月の総額、手数料込みの獲得単価の計算方法、含まれる作業の確認点をまとめました。", "image": ["https://setup-inc.com/column/0009/ogp.png"], "datePublished": "2026-11-20T09:00:00+09:00", "dateModified": "2026-11-23T09:00:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0009/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "広告運用代行の手数料。「20%」より先に確認したい、最低手数料と1か月の総額"}]}]</script>
 </head>
@@ -198,6 +201,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li>続けるかどうかは、管理画面の獲得単価ではなく、<strong>手数料込みの獲得単価</strong>で判断する</li>
       </ul>
 
+      <figure class="fig diagram">
+        <img src="fig-sogaku.png" width="1520" height="1100" alt="見積もりは1か月の総額で比べる。広告費、手数料、別料金(初期費用、クリエイティブの制作費、レポート作成費)に消費税を足した1か月の総額" loading="lazy" decoding="async">
+        <figcaption>図：比べるのは1か月の総額</figcaption>
+      </figure>
       <h2 id="s2">広告運用代行の料金の決まり方</h2>
       <p>広告運用代行の料金は、主に次の4つの形で決まります。1つの代理店が組み合わせていることもあります。</p>
       <div class="tbl">
@@ -320,12 +327,20 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li><strong>外掛け</strong>：広告費に料率をかける。広告費30万円×20%=手数料6万円、支払いは36万円</li>
         <li><strong>内掛け</strong>：広告費と手数料を合わせた「予算」に料率をかける。予算36万円×20%=手数料7.2万円、実際の広告費は28.8万円</li>
       </ul>
+      <figure class="fig diagram">
+        <img src="fig-kake.png" width="1520" height="1161" alt="内掛けと外掛け。外掛けは広告費に料率をかける(30万円×20%=手数料6万円、支払い36万円)。内掛けは予算全体に料率をかける(36万円×20%=手数料7.2万円、広告費28.8万円)。内掛けの20%は広告費に対して25%" loading="lazy" decoding="async">
+        <figcaption>図：内掛けと外掛けの違い。数字は計算の例</figcaption>
+      </figure>
       <p>内掛けの20%は、広告費に対しては25%になります(20%÷80%)。15%なら約17.6%です。見積もりの「◯%」がどちらの意味かを確認し、<strong>実際に広告に使われる金額</strong>で比べてください。</p>
 
       <h2 id="s5">手数料込みの獲得単価で判断する</h2>
       <p>広告の管理画面に出る獲得単価(CPA)は、広告費だけで計算されています。代理店に任せている場合、事業として払っている1件あたりの費用は、手数料を足した金額です。</p>
       <p style="text-align:center;font-weight:700;color:var(--navy)">手数料込みの獲得単価 =(広告費+手数料+別料金)÷ 獲得件数</p>
       <p>たとえば、広告費50万円で25件の申し込みがあれば、管理画面の獲得単価は2万円です。手数料10万円を足すと、1件あたり2.4万円になります。1件にかけてよい上限(許容CPA)が2.2万円なら、管理画面の上では目標を達成していても、事業としては上限を超えています。</p>
+      <figure class="fig diagram">
+        <img src="fig-cpa.png" width="1520" height="1102" alt="手数料込みの獲得単価で判断する。管理画面の獲得単価は50万円÷25件=2万円。手数料10万円を足すと(50万円+10万円)÷25件=2.4万円。許容CPAと比べるのは手数料込みの金額" loading="lazy" decoding="async">
+        <figcaption>図：手数料込みの獲得単価。数字は仮のもの</figcaption>
+      </figure>
       <p>許容CPAは、粗利や成約率など広告の外の数字から決まります。決め方は「<a href="../0001/">広告レポートの見方。最初に見るべき3つの数字と、見なくてよい数字の扱い</a>」で詳しく書いています。</p>
 
       <h2 id="s6">手数料に含まれるかを確認したい作業</h2>
