@@ -169,6 +169,9 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .check li span{display:block; font-size:13.5px; color:var(--muted); line-height:1.8;}
   .faq dt{font-weight:700; color:var(--navy); margin:0 0 6px;}
   .faq dd{margin:0 0 1.6em; color:var(--ink);}
+  .fig{margin:8px 0 28px; line-height:1.6;}
+  .fig img{display:block; width:100%; max-width:480px; height:auto; margin:0 auto; border-radius:4px;}
+  .fig figcaption{max-width:480px; margin:6px auto 0;}
   .fig-narrow{display:none;}
   @media (max-width:560px){ .fig-wide{display:none !important;} .fig-narrow{display:block;} }
   .refs{font-size:13px; color:var(--muted); line-height:1.9;}
@@ -291,6 +294,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s3">登録の前に決めておくこと</h2>
       <p>登録の前に決めておくと迷わないことが3つあります。<strong>名前の表示、配信する国、手数料の枠</strong>です。</p>
+      <figure class="fig">
+        <img src="fig-before.png" width="960" height="1627" alt="登録の前に決めておく3つ。1 名前の表示：販売元には正式な個人名が出る。個人事業主も同じで、屋号は出せない。2 配信する国：EUのトレーダーの申告は、EUで配信しなくても必要。EU域外だけなら、トレーダーとはみなされない。3 手数料の枠：Small Business Program は15%。日本ではApp Store手数料10%と決済処理手数料5%" loading="lazy" decoding="async">
+        <figcaption>図：登録の前に決めておく3つ</figcaption>
+      </figure>
       <h3>名前の表示：個人名が出る</h3>
       <p>個人と個人事業主の登録では、<strong>正式な個人名</strong>が App Store の販売元に表示されます。屋号は出せません。登録のときの名前は、別名、ニックネーム、企業名だと承認が遅れることがあると案内されています。名前が日本語のときは、半角ローマ字を入れます。</p>
       <h3>配信する国：著者は日本だけ</h3>
@@ -326,6 +333,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <caption>著者の記録(2026年11月)。1つのアプリの例で、ほかの人にも同じ日数になるとは限りません。</caption>
         </table>
       </div>
+      <figure class="fig">
+        <img src="fig-flow.png" width="960" height="2239" alt="登録から公開までの流れ(著者の例、2026年11月)。1 個人で登録する。2 11月18日、手数料の枠(Small Business Program)に申請。3 11月19日、TestFlightで購入と復元を確認して審査へ提出。4 11月24日、審査を通って公開(提出から5日)。5 11月27日に更新版を提出し、28日に公開" loading="lazy" decoding="async">
+        <figcaption>図：登録から公開までの流れ(著者の例)</figcaption>
+      </figure>
       <p>TestFlight は、有料の Developer Program に入っている人が使える、配信前の試験の仕組みです。著者は、審査へ出す前に、本番と同じビルドで購入と復元の動作を確かめました。</p>
       <p>登録の方法は、アプリ(Apple Developer アプリ)かWebのどちらでもできます。アプリで登録するときは、Face ID などを設定した端末で、最初から最後まで同じ端末を使い、iCloud にサインインしておく必要があります。支払い方法は、アプリでは Apple Account の支払い方法(ギフトカード残高は使えません)、Webでは購入時の選択肢から選びます。個人のカードは本人名義です。他人名義だと保留になり、写真付きの本人確認書類を求められます。</p>
       <p>本人確認では、正式な名前、電話、住所を入れます。場合によっては、政府発行IDの番号や写真付きの書類を求められます。アプリでは写真付きの書類を撮影します(多くの国でパスポートが使えます)。日本で使える書類の種類は、登録画面で確認してください。</p>
@@ -345,6 +356,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <caption>著者の記録(2026年11月)。日付は、提出した日と、公開された日。</caption>
         </table>
       </div>
+      <figure class="fig">
+        <img src="fig-days.png" width="960" height="1426" alt="審査にかかった日数。公式の目安は、50%以上が24時間以内、90%が48時間以内。著者の初回は提出から公開まで5日、更新版は提出の翌日に公開" loading="lazy" decoding="async">
+        <figcaption>図：審査にかかった日数(公式の目安と著者の例)</figcaption>
+      </figure>
       <p>著者の初回は、公式の目安より<strong>長い5日</strong>かかりました。理由は分かりません。更新版は、翌日に通りました。1つのアプリの例なので、今後の目安にはなりません。</p>
       <p>初めてのアプリを出す日が決まっているなら、目安の48時間で予定を組まず、数日の余裕を見ておくと安心です(著者の提案です)。</p>
 
