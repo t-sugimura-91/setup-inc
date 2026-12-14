@@ -69,6 +69,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .art h1{font-family:var(--serif); font-size:clamp(25px,3.6vw,36px); line-height:1.55; color:var(--navy); margin:0 0 22px; letter-spacing:.01em;}
   .art-lead{font-size:15.5px; color:var(--muted); margin:0;}
 
+  .top-pick{border:2px solid var(--navy); border-radius:6px; padding:22px 24px 24px; margin:0 0 28px; background:#fff;}
+  .top-pick .tp-h{font-size:19px; font-weight:700; color:var(--navy); margin:0 0 14px; line-height:1.6; text-align:center;}
+  .top-pick .tp-body{display:grid; grid-template-columns:1fr; justify-items:center; gap:18px;}
+  .top-pick .tp-text{width:100%;}
+  .top-pick .bnr{margin:0;}
+  .top-pick .tp-pt{font-size:14px; font-weight:700; color:var(--gold-deep); margin:0 0 8px; letter-spacing:.04em;}
+  .top-pick .tp-list{list-style:none; margin:0 0 10px; padding:0;}
+  .top-pick .tp-list li{position:relative; padding:4px 0 4px 28px; font-size:15px; line-height:1.7; border-bottom:1px dashed var(--rule);}
+  .top-pick .tp-list li::before{content:"✓"; position:absolute; left:2px; top:5px; width:20px; height:20px; border-radius:50%; background:var(--gold); color:#fff; font-size:12px; font-weight:700; line-height:20px; text-align:center;}
+  .top-pick .tp-list strong{color:var(--navy);}
+  .top-pick .tp-d{font-size:12px; color:var(--muted); line-height:1.7; margin:0;}
+  .top-pick .tp-cta{margin:16px 0 0; text-align:center; line-height:1.6;}
+  .top-pick .tp-lead{display:block; font-size:15px; font-weight:700; color:#c2570c; margin-bottom:8px;}
+  .top-pick .tp-lead .pr{margin-left:8px; vertical-align:2px;}
+  .top-pick .tp-cta a{position:relative; display:block; background:linear-gradient(180deg,#ff9a3d 0%,#ef6c00 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:999px; border:1px solid #b84f00; box-shadow:0 5px 0 #b84f00, 0 8px 16px rgba(239,108,0,.3), inset 0 1px 0 rgba(255,255,255,.35); transition:transform .08s ease, box-shadow .08s ease;}
+  .top-pick .tp-cta a::after{content:"›"; position:absolute; right:18px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .top-pick .tp-cta a:hover{transform:translateY(2px); box-shadow:0 3px 0 #b84f00, 0 5px 10px rgba(239,108,0,.28), inset 0 1px 0 rgba(255,255,255,.35);}
+  .top-pick .tp-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #b84f00;}
+  @media (max-width:640px){ .top-pick{padding:18px 16px 20px;} .top-pick .tp-body{grid-template-columns:1fr;} .top-pick .bnr{text-align:center;} }
   .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
   .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
   .toc ol{margin:0; padding-left:1.3em;}
@@ -196,6 +215,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </figure>
       <p class="art-lead">ペライチは、4つの有料プランがあるホームページ作成サービスです。プランごとの料金と機能の違いを、公式サイトの情報で整理しました。広告の着地ページ(LP)として使う場合に、確認しておきたい条件も加えています。</p>
     </div>
+
+    <aside class="top-pick" aria-label="広告のLPで計測まで考えるなら、ペライチ(レギュラープラン以上)">
+      <p class="tp-h">広告のLPで計測まで考えるなら、<span style="white-space:nowrap">ペライチ(レギュラープラン以上)</span></p>
+      <div class="tp-body">
+        <div class="bnr"><span class="bnr-pr" style="width:336px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+61RI9" rel="sponsored nofollow noopener" target="_blank">
+<img border="0" width="336" height="280" alt="" src="https://www24.a8.net/svt/bgt?aid=261119262444&wid=001&eno=01&mid=s00000019081001016000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+61RI9" alt=""></div>
+        <div class="tp-text">
+          <p class="tp-pt">ペライチ(レギュラープラン以上)のおすすめポイント</p>
+          <ul class="tp-list">
+            <li><strong>独自ドメインとフォーム</strong>が全プランで使える</li>
+            <li>計測タグを入れるなら、タグ埋め込みの対象とされている<strong>レギュラープラン(月額3,278円・税込)以上</strong>が目安</li>
+            <li>公式サイトでは、最上位プランの機能を<strong>1ヶ月間、0円</strong>で試せると案内されている</li>
+            <li>全プランに、容量無制限のサーバー、サブドメイン、<strong>チャット・メール・オンライン個別相談</strong>によるサポートが含まれる</li>
+          </ul>
+          <p class="tp-d">お試し期間中は「タグ埋め込み機能」が使えない。ライト(月額1,628円)はHTML/CSS/JS埋め込みとアクセス解析が使えない。フォーム標準の送信完了画面にはタグを埋め込めない。タグの内容そのものはサポート対象外。料金は変わることがある。2026年11月19日に公式サイトで確認。</p>
+          <p class="tp-cta"><span class="tp-lead">＼ 広告LPの計測まで考える人に ／<span class="pr">PR</span></span><!-- A8:ペライチ top --><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YRHE" target="_blank" rel="sponsored nofollow noopener">簡単ホームページ作成ペライチ</a><img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YRHE" alt=""></p>
+        </div>
+      </div>
+    </aside>
 
     <nav class="toc">
       <b>目次</b>

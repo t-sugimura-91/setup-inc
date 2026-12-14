@@ -65,6 +65,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .art h1{font-family:var(--serif); font-size:clamp(25px,3.6vw,36px); line-height:1.55; color:var(--navy); margin:0 0 22px; letter-spacing:.01em;}
   .art-lead{font-size:15.5px; color:var(--muted); margin:0;}
 
+  .top-pick{border:2px solid var(--navy); border-radius:6px; padding:22px 24px 24px; margin:0 0 28px; background:#fff;}
+  .top-pick .tp-h{font-size:19px; font-weight:700; color:var(--navy); margin:0 0 14px; line-height:1.6; text-align:center;}
+  .top-pick .tp-body{display:grid; grid-template-columns:1fr; justify-items:center; gap:18px;}
+  .top-pick .tp-text{width:100%;}
+  .top-pick .bnr{margin:0;}
+  .top-pick .tp-pt{font-size:14px; font-weight:700; color:var(--gold-deep); margin:0 0 8px; letter-spacing:.04em;}
+  .top-pick .tp-list{list-style:none; margin:0 0 10px; padding:0;}
+  .top-pick .tp-list li{position:relative; padding:4px 0 4px 28px; font-size:15px; line-height:1.7; border-bottom:1px dashed var(--rule);}
+  .top-pick .tp-list li::before{content:"✓"; position:absolute; left:2px; top:5px; width:20px; height:20px; border-radius:50%; background:var(--gold); color:#fff; font-size:12px; font-weight:700; line-height:20px; text-align:center;}
+  .top-pick .tp-list strong{color:var(--navy);}
+  .top-pick .tp-d{font-size:12px; color:var(--muted); line-height:1.7; margin:0;}
+  .top-pick .tp-cta{margin:16px 0 0; text-align:center; line-height:1.6;}
+  .top-pick .tp-lead{display:block; font-size:15px; font-weight:700; color:#c2570c; margin-bottom:8px;}
+  .top-pick .tp-lead .pr{margin-left:8px; vertical-align:2px;}
+  .top-pick .tp-cta a{position:relative; display:block; background:linear-gradient(180deg,#ff9a3d 0%,#ef6c00 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:999px; border:1px solid #b84f00; box-shadow:0 5px 0 #b84f00, 0 8px 16px rgba(239,108,0,.3), inset 0 1px 0 rgba(255,255,255,.35); transition:transform .08s ease, box-shadow .08s ease;}
+  .top-pick .tp-cta a::after{content:"›"; position:absolute; right:18px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .top-pick .tp-cta a:hover{transform:translateY(2px); box-shadow:0 3px 0 #b84f00, 0 5px 10px rgba(239,108,0,.28), inset 0 1px 0 rgba(255,255,255,.35);}
+  .top-pick .tp-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #b84f00;}
+  @media (max-width:640px){ .top-pick{padding:18px 16px 20px;} .top-pick .tp-body{grid-template-columns:1fr;} .top-pick .bnr{text-align:center;} }
   .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
   .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
   .toc ol{margin:0; padding-left:1.3em;}
@@ -136,9 +155,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .body .svc-facts strong{background:none;}
   .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
   .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
-  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
-  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
-  .svc-cta a:hover{background:var(--navy-lift);}
+  .svc-cta .cta-lead{display:block; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:10px; letter-spacing:.04em;}
+  .svc-cta .cta-lead .pr{margin-left:8px; vertical-align:2px;}
+  .svc-cta a{position:relative; display:block; background:linear-gradient(180deg,#2a4f86 0%,var(--navy) 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:10px; border:1px solid #06142d; box-shadow:0 5px 0 #06142d, 0 8px 16px rgba(9,30,65,.28), inset 0 1px 0 rgba(255,255,255,.25); transition:transform .08s ease, box-shadow .08s ease;}
+  .svc-cta a::after{content:"›"; position:absolute; right:16px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .svc-cta a:hover{background:linear-gradient(180deg,#35609c 0%,var(--navy-lift) 100%); transform:translateY(2px); box-shadow:0 3px 0 #06142d, 0 5px 10px rgba(9,30,65,.25), inset 0 1px 0 rgba(255,255,255,.25);}
+  .svc-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #06142d, 0 2px 4px rgba(9,30,65,.2);}
   .body .svc-spec{margin:20px 0 0; font-size:14px;}
   .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
   .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
@@ -248,6 +270,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </figure>
       <p class="art-lead">請求書カード払いは、振込で払う請求書を、クレジットカードで支払えるようにするサービスです。この記事では、Finto、INVOY、マネーフォワード、ラボル、三井住友カード、freee、byGMO、弥生の8社を同じ基準で並べ、手数料は10万円と100万円を払う場合の実額で、個人事業主が使えるか・個人事業主へ払えるかは公式の記載で整理します(2026年11月25日に各社公式サイトで確認)。広告運用の現場で、どの支払いに使う価値があるかの判断基準も書きました。</p>
     </div>
+
+    <aside class="top-pick" aria-label="振込のスピードを重視するなら">
+      <p class="tp-h">振込のスピードを重視するなら、<span style="white-space:nowrap">ラボル カード払い</span></p>
+      <div class="tp-body">
+        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLI+987WC2+40JM+1NJZN5" rel="sponsored nofollow noopener" target="_blank">
+<img border="0" width="300" height="250" alt="" src="https://www25.a8.net/svt/bgt?aid=261125334558&wid=001&eno=01&mid=s00000018733010003000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGTLI+987WC2+40JM+1NJZN5" alt="">
+<p class="bnr-note">バナーの『最短60分で振込完了』は同社の広告での表示で、本記事では、営業時間内に審査が最短60分で完了したあとの即時振込(審査そのものは24時間365日ではない)と、公式の記載どおりに書いています。手数料は、Visa・Mastercardが3%、JCBが3.5%で、11,000円未満は一律360円です(税込)。</p></div>
+        <div class="tp-text">
+          <p class="tp-pt">ラボル カード払いのおすすめポイント</p>
+          <ul class="tp-list">
+            <li>営業時間内なら<strong>最短60分</strong>で審査が完了し、その後は24時間365日の即時振込(審査が営業時間内であることが前提)</li>
+            <li><strong>土日祝</strong>も審査・入金できる</li>
+            <li>手数料はVisa・Mastercardが3%、JCBが3.5%(税込)。11,000円未満は一律360円で、<strong>振込手数料はかからない</strong></li>
+            <li><strong>初期費用・月額は無料</strong>(法人向けLPの記載)</li>
+          </ul>
+          <p class="tp-d">「最短60分」は審査が営業時間内であることが前提で、審査そのものは24時間365日ではありません。実際の日時と手数料は申込画面で確認。個人は確認書類を求められる場合があり、法人は最初の会員登録を現任取締役のみが行えます。デビット・プリペイドカードは支払い延長の対象外。著者はラボルとA8.netで提携しています。2026年11月25日に公式サイトで確認。</p>
+          <p class="tp-cta"><span class="tp-lead">＼ 請求書の支払いを、カードで急いで済ませたい人に ／<span class="pr">PR</span></span><!-- A8:ラボル カード払い top --><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLI+987WC2+40JM+1NJK7M" rel="sponsored nofollow noopener" target="_blank">銀行振込など現金が必要な支払いをお持ちのカードで決済 【ラボル カード払い】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGTLI+987WC2+40JM+1NJK7M" alt=""></p>
+        </div>
+      </div>
+    </aside>
 
     <nav class="toc">
       <b>目次</b>
@@ -423,7 +466,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月25日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://finto.jp/bpsp" target="_blank" rel="noopener">Fintoカード後払い 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://finto.jp/bpsp" target="_blank" rel="noopener">Fintoカード後払い 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -451,7 +494,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月25日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://go.invoy.jp/lp/settlement/pay/" target="_blank" rel="noopener">INVOYカード払い 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://go.invoy.jp/lp/settlement/pay/" target="_blank" rel="noopener">INVOYカード払い 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -479,7 +522,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月25日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://mfkessai.co.jp/invoice-card-pay/top" target="_blank" rel="noopener">マネーフォワード 請求書カード払い 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://mfkessai.co.jp/invoice-card-pay/top" target="_blank" rel="noopener">マネーフォワード 請求書カード払い 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -513,7 +556,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <p class="svc-d">2026年11月25日に公式サイトで確認</p>
             </div>
             <!-- A8.net: a8mat の値は変更しないこと -->
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLI+987WC2+40JM+1NJK7M" rel="sponsored nofollow noopener" target="_blank">銀行振込など現金が必要な支払いをお持ちのカードで決済 【ラボル カード払い】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGTLI+987WC2+40JM+1NJK7M" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGTLI+987WC2+40JM+1NJK7M" rel="sponsored nofollow noopener" target="_blank">銀行振込など現金が必要な支払いをお持ちのカードで決済 【ラボル カード払い】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGTLI+987WC2+40JM+1NJK7M" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -541,7 +584,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月25日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.smbc-card.com/hojin/service/shiharaidaiko.jsp" target="_blank" rel="noopener">三井住友カード 請求書カード払い 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://www.smbc-card.com/hojin/service/shiharaidaiko.jsp" target="_blank" rel="noopener">三井住友カード 請求書カード払い 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -568,7 +611,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月25日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.freee.co.jp/card/invoice-payment/" target="_blank" rel="noopener">freee 請求書カード払い 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://www.freee.co.jp/card/invoice-payment/" target="_blank" rel="noopener">freee 請求書カード払い 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -595,7 +638,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月25日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.gmo-pg.com/service/invoicecardpay/" target="_blank" rel="noopener">請求書カード払い byGMO 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://www.gmo-pg.com/service/invoicecardpay/" target="_blank" rel="noopener">請求書カード払い byGMO 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -623,7 +666,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月25日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.yayoi-kk.co.jp/lp/invoicecard/" target="_blank" rel="noopener">請求書カード払い by 弥生 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://www.yayoi-kk.co.jp/lp/invoicecard/" target="_blank" rel="noopener">請求書カード払い by 弥生 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">

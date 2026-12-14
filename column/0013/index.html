@@ -65,6 +65,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .art h1{font-family:var(--serif); font-size:clamp(25px,3.6vw,36px); line-height:1.55; color:var(--navy); margin:0 0 22px; letter-spacing:.01em;}
   .art-lead{font-size:15.5px; color:var(--muted); margin:0;}
 
+  .top-pick{border:2px solid var(--navy); border-radius:6px; padding:22px 24px 24px; margin:0 0 28px; background:#fff;}
+  .top-pick .tp-h{font-size:19px; font-weight:700; color:var(--navy); margin:0 0 14px; line-height:1.6; text-align:center;}
+  .top-pick .tp-body{display:grid; grid-template-columns:1fr; justify-items:center; gap:18px;}
+  .top-pick .tp-text{width:100%;}
+  .top-pick .bnr{margin:0;}
+  .top-pick .tp-pt{font-size:14px; font-weight:700; color:var(--gold-deep); margin:0 0 8px; letter-spacing:.04em;}
+  .top-pick .tp-list{list-style:none; margin:0 0 10px; padding:0;}
+  .top-pick .tp-list li{position:relative; padding:4px 0 4px 28px; font-size:15px; line-height:1.7; border-bottom:1px dashed var(--rule);}
+  .top-pick .tp-list li::before{content:"✓"; position:absolute; left:2px; top:5px; width:20px; height:20px; border-radius:50%; background:var(--gold); color:#fff; font-size:12px; font-weight:700; line-height:20px; text-align:center;}
+  .top-pick .tp-list strong{color:var(--navy);}
+  .top-pick .tp-d{font-size:12px; color:var(--muted); line-height:1.7; margin:0;}
+  .top-pick .tp-cta{margin:16px 0 0; text-align:center; line-height:1.6;}
+  .top-pick .tp-lead{display:block; font-size:15px; font-weight:700; color:#c2570c; margin-bottom:8px;}
+  .top-pick .tp-lead .pr{margin-left:8px; vertical-align:2px;}
+  .top-pick .tp-cta a{position:relative; display:block; background:linear-gradient(180deg,#ff9a3d 0%,#ef6c00 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:999px; border:1px solid #b84f00; box-shadow:0 5px 0 #b84f00, 0 8px 16px rgba(239,108,0,.3), inset 0 1px 0 rgba(255,255,255,.35); transition:transform .08s ease, box-shadow .08s ease;}
+  .top-pick .tp-cta a::after{content:"›"; position:absolute; right:18px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .top-pick .tp-cta a:hover{transform:translateY(2px); box-shadow:0 3px 0 #b84f00, 0 5px 10px rgba(239,108,0,.28), inset 0 1px 0 rgba(255,255,255,.35);}
+  .top-pick .tp-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #b84f00;}
+  @media (max-width:640px){ .top-pick{padding:18px 16px 20px;} .top-pick .tp-body{grid-template-columns:1fr;} .top-pick .bnr{text-align:center;} }
   .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
   .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
   .toc ol{margin:0; padding-left:1.3em;}
@@ -136,9 +155,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .body .svc-facts strong{background:none;}
   .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
   .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
-  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
-  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
-  .svc-cta a:hover{background:var(--navy-lift);}
+  .svc-cta .cta-lead{display:block; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:10px; letter-spacing:.04em;}
+  .svc-cta .cta-lead .pr{margin-left:8px; vertical-align:2px;}
+  .svc-cta a{position:relative; display:block; background:linear-gradient(180deg,#2a4f86 0%,var(--navy) 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:10px; border:1px solid #06142d; box-shadow:0 5px 0 #06142d, 0 8px 16px rgba(9,30,65,.28), inset 0 1px 0 rgba(255,255,255,.25); transition:transform .08s ease, box-shadow .08s ease;}
+  .svc-cta a::after{content:"›"; position:absolute; right:16px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .svc-cta a:hover{background:linear-gradient(180deg,#35609c 0%,var(--navy-lift) 100%); transform:translateY(2px); box-shadow:0 3px 0 #06142d, 0 5px 10px rgba(9,30,65,.25), inset 0 1px 0 rgba(255,255,255,.25);}
+  .svc-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #06142d, 0 2px 4px rgba(9,30,65,.2);}
   .body .svc-spec{margin:20px 0 0; font-size:14px;}
   .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
   .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
@@ -244,6 +266,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="art-lead">月額制(サブスク)のホームページ制作は、最初にまとまった制作費を払わずに始められます。その代わり、解約したときにサイト・ドメイン・データのどれが手元に残るかは、サービスによってまったく違います。6つのサービスの公式ページと利用規約を2026年11月20日に確認し、料金・3年間の総額・解約後の扱いを並べました。</p>
     </div>
 
+    <aside class="top-pick" aria-label="自分で作ってドメインを手元に残したいなら、ロリポップ!AIホームページ">
+      <p class="tp-h">自分で作ってドメインを手元に残したいなら、<span style="white-space:nowrap">ロリポップ!AIホームページ</span></p>
+      <div class="tp-body">
+        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" rel="sponsored nofollow noopener" target="_blank">
+<img border="0" width="300" height="250" alt="" src="https://www28.a8.net/svt/bgt?aid=261120269274&wid=001&eno=01&mid=s00000000404029004000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SOKAP" alt="">
+          <p class="bnr-note">公開までの時間は、文章や写真の用意によって変わります。料金はこのブロックの表をご覧ください。</p></div>
+        <div class="tp-text">
+          <p class="tp-pt">ロリポップ!AIホームページのおすすめポイント</p>
+          <ul class="tp-list">
+            <li>36か月プランなら<strong>月660円</strong>(3年間の総額23,760円)。1か月プランは月1,540円</li>
+            <li><strong>10日間の無料お試し</strong>がある</li>
+            <li>12か月以上のプランは、<strong>独自ドメイン1年分の取得費用</strong>が含まれる。ドメインはムームードメインの契約として手元に残る</li>
+            <li>AIが作ったコンテンツの<strong>著作権は利用者に帰属</strong>すると利用規約にある(使えるのは、このサービスで運営するサイトに載せる範囲に限る)</li>
+          </ul>
+          <p class="tp-d">契約期間の途中での解約・返金はできない(期間満了日までは使える)。制作を任せるのではなく自分で作るサービス。残るのはドメインの契約で、サイトのデータの持ち出し方法の記載は見当たらない。2年目以降のドメイン更新料は利用者負担。月660円は36か月プランの月額換算。2026年11月20日に公式サイトで確認。</p>
+          <p class="tp-cta"><span class="tp-lead">＼ 自分で作って、ドメインを手元に残したい人に ／<span class="pr">PR</span></span><!-- A8:ロリポップ!AIホームページ top --><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">ロリポップ!AIホームページ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""></p>
+        </div>
+      </div>
+    </aside>
+
     <nav class="toc">
       <b>目次</b>
       <ol>
@@ -329,7 +372,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
             <!-- A8.net:ホームページドットコム(提携済み)。a8mat の値は変更しないこと -->
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" target="_blank" rel="sponsored nofollow noopener">ホームページ.com</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+CDC99U+1MWA+4ASX02" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -360,7 +403,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
             <!-- A8.net:サクペジ(提携済み)。a8mat の値と文言は変更しないこと -->
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" target="_blank" rel="sponsored nofollow noopener">【サクペジ】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" target="_blank" rel="sponsored nofollow noopener">【サクペジ】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGPOQ+CBJYGI+2BZM+4GR91U" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -386,7 +429,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://lolipop.jp/lp/subscription-homepage/" target="_blank" rel="noopener">ロリポップ!定額ホームページ制作プラン 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://lolipop.jp/lp/subscription-homepage/" target="_blank" rel="noopener">ロリポップ!定額ホームページ制作プラン 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -416,7 +459,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
             <!-- A8.net: a8mat の値は変更しないこと -->
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">ロリポップ!AIホームページ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" target="_blank" rel="sponsored nofollow noopener">ロリポップ!AIホームページ</a><img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGPOT+4J4SJ6+348+4SO4V6" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -440,7 +483,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.webdeki.com/" target="_blank" rel="noopener">ビズサイ 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://www.webdeki.com/" target="_blank" rel="noopener">ビズサイ 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -464,7 +507,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://zius.speever.jp/" target="_blank" rel="noopener">ZIUS 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://zius.speever.jp/" target="_blank" rel="noopener">ZIUS 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">

@@ -68,6 +68,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .art h1{font-family:var(--serif); font-size:clamp(25px,3.6vw,36px); line-height:1.55; color:var(--navy); margin:0 0 22px; letter-spacing:.01em;}
   .art-lead{font-size:15.5px; color:var(--muted); margin:0;}
 
+  .top-pick{border:2px solid var(--navy); border-radius:6px; padding:22px 24px 24px; margin:0 0 28px; background:#fff;}
+  .top-pick .tp-h{font-size:19px; font-weight:700; color:var(--navy); margin:0 0 14px; line-height:1.6; text-align:center;}
+  .top-pick .tp-body{display:grid; grid-template-columns:1fr; justify-items:center; gap:18px;}
+  .top-pick .tp-text{width:100%;}
+  .top-pick .bnr{margin:0;}
+  .top-pick .tp-pt{font-size:14px; font-weight:700; color:var(--gold-deep); margin:0 0 8px; letter-spacing:.04em;}
+  .top-pick .tp-list{list-style:none; margin:0 0 10px; padding:0;}
+  .top-pick .tp-list li{position:relative; padding:4px 0 4px 28px; font-size:15px; line-height:1.7; border-bottom:1px dashed var(--rule);}
+  .top-pick .tp-list li::before{content:"✓"; position:absolute; left:2px; top:5px; width:20px; height:20px; border-radius:50%; background:var(--gold); color:#fff; font-size:12px; font-weight:700; line-height:20px; text-align:center;}
+  .top-pick .tp-list strong{color:var(--navy);}
+  .top-pick .tp-d{font-size:12px; color:var(--muted); line-height:1.7; margin:0;}
+  .top-pick .tp-cta{margin:16px 0 0; text-align:center; line-height:1.6;}
+  .top-pick .tp-lead{display:block; font-size:15px; font-weight:700; color:#c2570c; margin-bottom:8px;}
+  .top-pick .tp-lead .pr{margin-left:8px; vertical-align:2px;}
+  .top-pick .tp-cta a{position:relative; display:block; background:linear-gradient(180deg,#ff9a3d 0%,#ef6c00 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:999px; border:1px solid #b84f00; box-shadow:0 5px 0 #b84f00, 0 8px 16px rgba(239,108,0,.3), inset 0 1px 0 rgba(255,255,255,.35); transition:transform .08s ease, box-shadow .08s ease;}
+  .top-pick .tp-cta a::after{content:"›"; position:absolute; right:18px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .top-pick .tp-cta a:hover{transform:translateY(2px); box-shadow:0 3px 0 #b84f00, 0 5px 10px rgba(239,108,0,.28), inset 0 1px 0 rgba(255,255,255,.35);}
+  .top-pick .tp-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #b84f00;}
+  @media (max-width:640px){ .top-pick{padding:18px 16px 20px;} .top-pick .tp-body{grid-template-columns:1fr;} .top-pick .bnr{text-align:center;} }
   .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
   .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
   .toc ol{margin:0; padding-left:1.3em;}
@@ -196,6 +215,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </figure>
       <p class="art-lead">AIボイスレコーダーは、本体を買ったあとも、文字起こしの量によって料金がかかります。PLAUD・Notta Memo・Comuと、アプリだけで使うNottaについて、公式サイトの料金をもとに、月の録音量ごとの「1年目の総額」を計算しました。</p>
     </div>
+
+    <aside class="top-pick" aria-label="月600分を超えて録るなら、Comu(Comulytic Note Pro)">
+      <p class="tp-h">月600分を超えて録るなら、<span style="white-space:nowrap">Comu(Comulytic Note Pro)</span></p>
+      <div class="tp-body">
+        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWV+10WWAA+5YZG+60WN5" rel="sponsored nofollow noopener" target="_blank">
+<img border="0" width="300" height="250" alt="" src="https://www20.a8.net/svt/bgt?aid=261119263062&wid=001&eno=01&mid=s00000027862001012000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BGOWV+10WWAA+5YZG+60WN5" alt=""></div>
+        <div class="tp-text">
+          <p class="tp-pt">Comu(Comulytic Note Pro)のおすすめポイント</p>
+          <ul class="tp-list">
+            <li>無料のスタータープランで、<strong>文字起こしと基本の要約</strong>を回数・時間の制限なく使えると案内されている</li>
+            <li>月600分を超える録音量では、1年目の総額は<strong>30,000円</strong>(Comulytic Note Pro、AIボイスレコーダーの機種どうしを、本体の通常価格と年払いのプランで計算)</li>
+            <li>2年目以降も、<strong>基本の文字起こしの費用は0円</strong>(無料のスタータープランの範囲)</li>
+            <li><strong>113言語</strong>への対応、AES-256による暗号化などが公式に案内されている</li>
+          </ul>
+          <p class="tp-d">高度な分析は月3回、AIへの質問は月10回まで(増やすにはプレミアム:月1,733円(年払い)/月2,980円(月払い))。総額はセール価格でなく公式サイトの通常価格(定価)の本体と年払いプランで計算。Comuの料金は公式サイトの表示どおりに記載。2026年11月19日に公式サイトで確認。</p>
+          <p class="tp-cta"><span class="tp-lead">＼ 月600分を超えて録音する人に ／<span class="pr">PR</span></span><!-- A8:Comu top --><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWV+10WWAA+5YZG+5YRHE" target="_blank" rel="sponsored nofollow noopener">【Comu】</a><img border="0" width="1" height="1" src="https://www16.a8.net/0.gif?a8mat=4BGOWV+10WWAA+5YZG+5YRHE" alt=""></p>
+        </div>
+      </div>
+    </aside>
 
     <nav class="toc">
       <b>目次</b>

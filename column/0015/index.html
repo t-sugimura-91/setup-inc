@@ -65,6 +65,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .art h1{font-family:var(--serif); font-size:clamp(25px,3.6vw,36px); line-height:1.55; color:var(--navy); margin:0 0 22px; letter-spacing:.01em;}
   .art-lead{font-size:15.5px; color:var(--muted); margin:0;}
 
+  .top-pick{border:2px solid var(--navy); border-radius:6px; padding:22px 24px 24px; margin:0 0 28px; background:#fff;}
+  .top-pick .tp-h{font-size:19px; font-weight:700; color:var(--navy); margin:0 0 14px; line-height:1.6; text-align:center;}
+  .top-pick .tp-body{display:grid; grid-template-columns:1fr; justify-items:center; gap:18px;}
+  .top-pick .tp-text{width:100%;}
+  .top-pick .bnr{margin:0;}
+  .top-pick .tp-pt{font-size:14px; font-weight:700; color:var(--gold-deep); margin:0 0 8px; letter-spacing:.04em;}
+  .top-pick .tp-list{list-style:none; margin:0 0 10px; padding:0;}
+  .top-pick .tp-list li{position:relative; padding:4px 0 4px 28px; font-size:15px; line-height:1.7; border-bottom:1px dashed var(--rule);}
+  .top-pick .tp-list li::before{content:"✓"; position:absolute; left:2px; top:5px; width:20px; height:20px; border-radius:50%; background:var(--gold); color:#fff; font-size:12px; font-weight:700; line-height:20px; text-align:center;}
+  .top-pick .tp-list strong{color:var(--navy);}
+  .top-pick .tp-d{font-size:12px; color:var(--muted); line-height:1.7; margin:0;}
+  .top-pick .tp-cta{margin:16px 0 0; text-align:center; line-height:1.6;}
+  .top-pick .tp-lead{display:block; font-size:15px; font-weight:700; color:#c2570c; margin-bottom:8px;}
+  .top-pick .tp-lead .pr{margin-left:8px; vertical-align:2px;}
+  .top-pick .tp-cta a{position:relative; display:block; background:linear-gradient(180deg,#ff9a3d 0%,#ef6c00 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:999px; border:1px solid #b84f00; box-shadow:0 5px 0 #b84f00, 0 8px 16px rgba(239,108,0,.3), inset 0 1px 0 rgba(255,255,255,.35); transition:transform .08s ease, box-shadow .08s ease;}
+  .top-pick .tp-cta a::after{content:"›"; position:absolute; right:18px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .top-pick .tp-cta a:hover{transform:translateY(2px); box-shadow:0 3px 0 #b84f00, 0 5px 10px rgba(239,108,0,.28), inset 0 1px 0 rgba(255,255,255,.35);}
+  .top-pick .tp-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #b84f00;}
+  @media (max-width:640px){ .top-pick{padding:18px 16px 20px;} .top-pick .tp-body{grid-template-columns:1fr;} .top-pick .bnr{text-align:center;} }
   .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
   .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
   .toc ol{margin:0; padding-left:1.3em;}
@@ -136,9 +155,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .body .svc-facts strong{background:none;}
   .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
   .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
-  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
-  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
-  .svc-cta a:hover{background:var(--navy-lift);}
+  .svc-cta .cta-lead{display:block; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:10px; letter-spacing:.04em;}
+  .svc-cta .cta-lead .pr{margin-left:8px; vertical-align:2px;}
+  .svc-cta a{position:relative; display:block; background:linear-gradient(180deg,#2a4f86 0%,var(--navy) 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:10px; border:1px solid #06142d; box-shadow:0 5px 0 #06142d, 0 8px 16px rgba(9,30,65,.28), inset 0 1px 0 rgba(255,255,255,.25); transition:transform .08s ease, box-shadow .08s ease;}
+  .svc-cta a::after{content:"›"; position:absolute; right:16px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .svc-cta a:hover{background:linear-gradient(180deg,#35609c 0%,var(--navy-lift) 100%); transform:translateY(2px); box-shadow:0 3px 0 #06142d, 0 5px 10px rgba(9,30,65,.25), inset 0 1px 0 rgba(255,255,255,.25);}
+  .svc-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #06142d, 0 2px 4px rgba(9,30,65,.2);}
   .body .svc-spec{margin:20px 0 0; font-size:14px;}
   .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
   .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
@@ -241,6 +263,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </figure>
       <p class="art-lead">中古トラックの買取相場を調べると、上位に並ぶのは買取業者の自社ページで、相場はそれぞれの会社の実績です。この記事では、2つの買取専門店が公開している買取実績を数えて目安を出し、あわせて事業者がトラックを売る前に確認したい「見積もりの中身」と「消費税」を、国税庁などの公式情報で整理しました。確認日は2026年11月20日です。</p>
     </div>
+
+    <aside class="top-pick" aria-label="成約前のキャンセル料0円を重視するなら">
+      <p class="tp-h">成約前のキャンセル料0円を重視するなら、<span style="white-space:nowrap">Bee Truck</span></p>
+      <div class="tp-body">
+        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+92UZW2+5SKW+5YZ75" rel="sponsored nofollow noopener" target="_blank">
+<img border="0" width="300" height="250" alt="" src="https://www25.a8.net/svt/bgt?aid=261120269549&wid=001&eno=01&mid=s00000027032001003000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGPOT+92UZW2+5SKW+5YZ75" alt="">
+          <p class="bnr-note">代金は口座振込で、「即日」は書類と引き渡しが済んだ場合の最短。出張査定(無料)は29都府県で、ほかはLINE査定。「高額査定」などは同社の表現で、根拠は未確認(2026年12月1日確認)。</p></div>
+        <div class="tp-text">
+          <p class="tp-pt">Bee Truckのおすすめポイント</p>
+          <ul class="tp-list">
+            <li>成約前ならキャンセルでき、<strong>キャンセル料はかからない</strong></li>
+            <li><strong>査定料・出張料は0円</strong>。故障車・不動車・事故車も買取の対象として案内している</li>
+            <li>代金は必要書類と車両の引き渡しのあとに口座へ振り込み(書類がそろえば<strong>最短即日</strong>)</li>
+            <li>買取実績<strong>1,202件</strong>を公開している</li>
+          </ul>
+          <p class="tp-d">出張査定は29都府県のみで、ほかの地域は写真を送るLINE査定。「即日」は書類と引き渡しが済んだ場合の最短で、代金は口座振込。見積もりは複数社で同じ条件にそろえて比べてください。2026年12月1日に公式サイトで確認。</p>
+          <p class="tp-cta"><span class="tp-lead">＼ キャンセル条件を確認して売りたい人に ／<span class="pr">PR</span></span><!-- A8:Bee Truck top --><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" target="_blank" rel="sponsored nofollow noopener">【Bee Truck】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" alt=""></p>
+        </div>
+      </div>
+    </aside>
 
     <nav class="toc">
       <b>目次</b>
@@ -389,7 +432,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで査定を申し込む</span><a href="https://www.truck-five.com/" target="_blank" rel="noopener">トラックファイブ</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで査定を申し込む▼</span><a href="https://www.truck-five.com/" target="_blank" rel="noopener">トラックファイブ</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -421,7 +464,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <p class="svc-d">2026年12月1日に公式サイトで確認</p>
             </div>
             <!-- A8.net:【Bee Truck】(提携済み)。a8mat の値と文言は変更しないこと -->
-            <p class="svc-cta"><span>公式サイトで査定を申し込む(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" target="_blank" rel="sponsored nofollow noopener">【Bee Truck】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで査定を申し込む▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" target="_blank" rel="sponsored nofollow noopener">【Bee Truck】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOT+92UZW2+5SKW+5YRHE" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -453,7 +496,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <p class="svc-d">2026年12月1日に公式サイトで確認</p>
             </div>
             <!-- A8.net:【トラック買取カーネクスト】(提携済み)。a8mat の値と文言は変更しないこと -->
-            <p class="svc-cta"><span>公式サイトで査定を申し込む(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BIGB2+9VFSXE+32YG+NTRMQ" target="_blank" rel="sponsored nofollow noopener">【トラック買取カーネクスト】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIGB2+9VFSXE+32YG+NTRMQ" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで査定を申し込む▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BIGB2+9VFSXE+32YG+NTRMQ" target="_blank" rel="sponsored nofollow noopener">【トラック買取カーネクスト】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIGB2+9VFSXE+32YG+NTRMQ" alt=""></p>
             <!-- バナーなし:カーネクストのバナーは14種すべて「高価買取なら負けません！」で根拠が確認できないため、審査部の判定(2026-12-01)で載せない。根拠が出たら再審査 -->
           </div>
         </div>

@@ -68,6 +68,25 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .art h1{font-family:var(--serif); font-size:clamp(25px,3.6vw,36px); line-height:1.55; color:var(--navy); margin:0 0 22px; letter-spacing:.01em;}
   .art-lead{font-size:15.5px; color:var(--muted); margin:0;}
 
+  .top-pick{border:2px solid var(--navy); border-radius:6px; padding:22px 24px 24px; margin:0 0 28px; background:#fff;}
+  .top-pick .tp-h{font-size:19px; font-weight:700; color:var(--navy); margin:0 0 14px; line-height:1.6; text-align:center;}
+  .top-pick .tp-body{display:grid; grid-template-columns:1fr; justify-items:center; gap:18px;}
+  .top-pick .tp-text{width:100%;}
+  .top-pick .bnr{margin:0;}
+  .top-pick .tp-pt{font-size:14px; font-weight:700; color:var(--gold-deep); margin:0 0 8px; letter-spacing:.04em;}
+  .top-pick .tp-list{list-style:none; margin:0 0 10px; padding:0;}
+  .top-pick .tp-list li{position:relative; padding:4px 0 4px 28px; font-size:15px; line-height:1.7; border-bottom:1px dashed var(--rule);}
+  .top-pick .tp-list li::before{content:"✓"; position:absolute; left:2px; top:5px; width:20px; height:20px; border-radius:50%; background:var(--gold); color:#fff; font-size:12px; font-weight:700; line-height:20px; text-align:center;}
+  .top-pick .tp-list strong{color:var(--navy);}
+  .top-pick .tp-d{font-size:12px; color:var(--muted); line-height:1.7; margin:0;}
+  .top-pick .tp-cta{margin:16px 0 0; text-align:center; line-height:1.6;}
+  .top-pick .tp-lead{display:block; font-size:15px; font-weight:700; color:#c2570c; margin-bottom:8px;}
+  .top-pick .tp-lead .pr{margin-left:8px; vertical-align:2px;}
+  .top-pick .tp-cta a{position:relative; display:block; background:linear-gradient(180deg,#ff9a3d 0%,#ef6c00 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:999px; border:1px solid #b84f00; box-shadow:0 5px 0 #b84f00, 0 8px 16px rgba(239,108,0,.3), inset 0 1px 0 rgba(255,255,255,.35); transition:transform .08s ease, box-shadow .08s ease;}
+  .top-pick .tp-cta a::after{content:"›"; position:absolute; right:18px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .top-pick .tp-cta a:hover{transform:translateY(2px); box-shadow:0 3px 0 #b84f00, 0 5px 10px rgba(239,108,0,.28), inset 0 1px 0 rgba(255,255,255,.35);}
+  .top-pick .tp-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #b84f00;}
+  @media (max-width:640px){ .top-pick{padding:18px 16px 20px;} .top-pick .tp-body{grid-template-columns:1fr;} .top-pick .bnr{text-align:center;} }
   .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
   .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
   .toc ol{margin:0; padding-left:1.3em;}
@@ -135,9 +154,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .body .svc-facts strong{background:none;}
   .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
   .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
-  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
-  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
-  .svc-cta a:hover{background:var(--navy-lift);}
+  .svc-cta .cta-lead{display:block; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:10px; letter-spacing:.04em;}
+  .svc-cta .cta-lead .pr{margin-left:8px; vertical-align:2px;}
+  .svc-cta a{position:relative; display:block; background:linear-gradient(180deg,#2a4f86 0%,var(--navy) 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:10px; border:1px solid #06142d; box-shadow:0 5px 0 #06142d, 0 8px 16px rgba(9,30,65,.28), inset 0 1px 0 rgba(255,255,255,.25); transition:transform .08s ease, box-shadow .08s ease;}
+  .svc-cta a::after{content:"›"; position:absolute; right:16px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .svc-cta a:hover{background:linear-gradient(180deg,#35609c 0%,var(--navy-lift) 100%); transform:translateY(2px); box-shadow:0 3px 0 #06142d, 0 5px 10px rgba(9,30,65,.25), inset 0 1px 0 rgba(255,255,255,.25);}
+  .svc-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #06142d, 0 2px 4px rgba(9,30,65,.2);}
   .body .svc-spec{margin:20px 0 0; font-size:14px;}
   .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
   .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
@@ -234,6 +256,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </figure>
       <p class="art-lead">自宅の住所を名刺やホームページ、ネットショップに出したくない個人事業主にとって、バーチャルオフィスは手軽な選択肢です。ただ、月額の安さだけで選ぶと、入会金、年払い、郵送料、料金改定で差が出ます。バーチャルオフィスの運営会社ではない立場から、5社を「1年目の総額」と郵便の受け取り方で比べました。</p>
     </div>
+
+    <aside class="top-pick" aria-label="郵便も受け取る前提で、1年目の総額を抑えたいなら、バーチャルオフィス1">
+      <p class="tp-h">郵便も受け取る前提で、1年目の総額を抑えたいなら、<span style="white-space:nowrap">バーチャルオフィス1</span></p>
+      <div class="tp-body">
+        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5ZEMP" rel="sponsored nofollow noopener" target="_blank">
+<img border="0" width="300" height="250" alt="" src="https://www27.a8.net/svt/bgt?aid=261120266546&wid=001&eno=01&mid=s00000024633001005000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5ZEMP" alt="">
+          <p class="bnr-note">『週1回』は同社の広告での表現で、本記事が公式サイトで確認した転送は月4回です。月880円は年払いの場合の月額で、入会金5,500円(初年度のみ)と郵送料は別にかかります。いずれも税込、2026年11月20日に公式サイトで確認。</p></div>
+        <div class="tp-text">
+          <p class="tp-pt">バーチャルオフィス1のおすすめポイント</p>
+          <ul class="tp-list">
+            <li>年払いの<strong>月880円</strong>に、法人登記・住所利用・<strong>月4回の郵便転送</strong>が含まれる</li>
+            <li>郵便も受け取る場合の1年目の総額は<strong>16,060円</strong>(入会金5,500円+月額880円×12。郵送料・オプション別)</li>
+            <li><strong>簡易書留は無料で代理受領</strong>。来店での受け取りは平日11時〜16時</li>
+            <li><strong>東京(渋谷・神保町)と広島</strong>に拠点がある</li>
+          </ul>
+          <p class="tp-d">月880円は年払いの場合の月額。入会金5,500円(初年度のみ)と郵送料は別。途中解約には応じないと公式に明記されている。許認可の都合で使えない業種(古物商、宅地建物取引業、人材派遣業など)がある。いずれも税込。2026年11月20日に公式サイトで確認。</p>
+          <p class="tp-cta"><span class="tp-lead">＼ 郵便も受け取りたい人に ／<span class="pr">PR</span></span><!-- A8:バーチャルオフィス1 top --><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" rel="sponsored nofollow noopener" target="_blank">【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" alt=""></p>
+        </div>
+      </div>
+    </aside>
 
     <nav class="toc">
       <b>目次</b>
@@ -368,7 +411,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" rel="sponsored nofollow noopener" target="_blank">【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" rel="sponsored nofollow noopener" target="_blank">【バーチャルオフィス1】</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+912P2Q+5A2I+5YRHE" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -394,7 +437,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" rel="sponsored nofollow noopener" target="_blank">【レゾナンス】</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" rel="sponsored nofollow noopener" target="_blank">【レゾナンス】</a><img border="0" width="1" height="1" src="https://www10.a8.net/0.gif?a8mat=4BGPOQ+8XI3G2+4PUG+60OXE" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -419,7 +462,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る</span><a href="https://www.gmo-office.com/" target="_blank" rel="noopener">GMOバーチャルオフィス 公式サイト</a></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://www.gmo-office.com/" target="_blank" rel="noopener">GMOバーチャルオフィス 公式サイト</a></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -444,7 +487,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月20日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" rel="sponsored nofollow noopener" target="_blank">DMM バーチャルオフィス</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BGPOQ+8TC27M+4T34+5YJRM" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -474,7 +517,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年11月24日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" target="_blank" rel="sponsored nofollow noopener">バーチャルオフィス【NAWABARI】</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGPOQ+8IM9BM+4YOI+5YJRM" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
