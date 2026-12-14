@@ -88,6 +88,17 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .top-pick .tp-cta a:hover{transform:translateY(2px); box-shadow:0 3px 0 #b84f00, 0 5px 10px rgba(239,108,0,.28), inset 0 1px 0 rgba(255,255,255,.35);}
   .top-pick .tp-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #b84f00;}
   @media (max-width:640px){ .top-pick{padding:18px 16px 20px;} .top-pick .tp-body{grid-template-columns:1fr;} .top-pick .bnr{text-align:center;} }
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta .cta-lead{display:block; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:10px; letter-spacing:.04em;}
+  .svc-cta .cta-lead .pr{margin-left:8px; vertical-align:2px;}
+  .svc-cta a{position:relative; display:block; background:linear-gradient(180deg,#2a4f86 0%,var(--navy) 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:10px; border:1px solid #06142d; box-shadow:0 5px 0 #06142d, 0 8px 16px rgba(9,30,65,.28), inset 0 1px 0 rgba(255,255,255,.25); transition:transform .08s ease, box-shadow .08s ease;}
+  .svc-cta a::after{content:"›"; position:absolute; right:16px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .svc-cta a:hover{background:linear-gradient(180deg,#35609c 0%,var(--navy-lift) 100%); transform:translateY(2px); box-shadow:0 3px 0 #06142d, 0 5px 10px rgba(9,30,65,.25), inset 0 1px 0 rgba(255,255,255,.25);}
+  .svc-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #06142d, 0 2px 4px rgba(9,30,65,.2);}
+  .cta-box{margin:32px 0; padding:20px 22px 24px; border:1px solid var(--rule); border-radius:8px; background:var(--paper);}
+  .cta-box .cta-h{margin:0 0 4px; font-weight:700; color:var(--navy); font-size:16px; text-align:center;}
+  .cta-box .cta-t{margin:0; font-size:13.5px; color:var(--muted); line-height:1.75; text-align:center;}
+  .cta-box .svc-cta{margin:14px 0 0;}
   .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
   .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
   .toc ol{margin:0; padding-left:1.3em;}
@@ -311,10 +322,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p>注目したいのは、<strong>独自ドメインとフォームが全プランで使える</strong>点と、<strong>HTML/CSS/JS埋め込みとアクセス解析がライトでは使えない</strong>点です。「安いから」とライトを選ぶと、あとから計測の設定ができないことに気づく場合があります。</p>
 
 
-      <div style="margin:32px 0;padding:26px 22px;background:#14213D;border-radius:10px;text-align:center">
-        <p style="margin:0 0 6px;color:#FFE08A;font-weight:700;font-size:18px">プランと料金は、公式サイトで最新の内容を確認</p>
-        <p style="margin:0 0 16px;color:#fff;font-size:14px;line-height:1.7">料金・機能は変わることがあります。申し込み前に、公式サイトで確認してください。</p>
-        <a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener" style="display:inline-block;padding:14px 28px;background:#FFE08A;color:#14213D;font-weight:700;border-radius:6px;text-decoration:none">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""> <span class="pr">PR</span>
+      <div class="cta-box">
+        <p class="cta-h">プランと料金は、公式サイトで最新の内容を確認</p>
+        <p class="cta-t">料金・機能は変わることがあります。申し込み前に、公式サイトで確認してください。</p>
+        <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BGOWU+7CCHDE+438A+5YJRM" target="_blank" rel="sponsored nofollow noopener">ペライチ</a><img border="0" width="1" height="1" src="https://www17.a8.net/0.gif?a8mat=4BGOWU+7CCHDE+438A+5YJRM" alt=""></p>
       </div>
 
       <h2 id="s4">1ヶ月0円のお試し</h2>
@@ -449,10 +460,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <li>広告のLPとして使うなら、計測タグとコンバージョン計測の手順を、申し込み前に確認する</li>
       </ul>
 
-<div style="margin:32px 0;padding:26px 22px;background:#14213D;border-radius:10px;text-align:center">
-        <p style="margin:0 0 6px;color:#FFE08A;font-weight:700;font-size:18px">プランと料金は、公式サイトで最新の内容を確認</p>
-        <p style="margin:0 0 16px;color:#fff;font-size:14px;line-height:1.7">料金・機能は変わることがあります。申し込み前に、公式サイトで確認してください。</p>
-        <a href="https://peraichi.com/pages/pricing" target="_blank" rel="noopener" style="display:inline-block;padding:14px 28px;background:#FFE08A;color:#14213D;font-weight:700;border-radius:6px;text-decoration:none">ペライチの料金ページを見る</a>
+<div class="cta-box">
+        <p class="cta-h">プランと料金は、公式サイトで最新の内容を確認</p>
+        <p class="cta-t">料金・機能は変わることがあります。申し込み前に、公式サイトで確認してください。</p>
+        <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼</span><a href="https://peraichi.com/pages/pricing" target="_blank" rel="noopener">ペライチの料金ページを見る</a></p>
       </div>
 
       <h3>参考</h3>
