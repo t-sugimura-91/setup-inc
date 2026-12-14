@@ -106,9 +106,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .tbl table{margin:0; min-width:560px;}
   .tbl caption{caption-side:bottom; text-align:left; font-size:12.5px; color:var(--muted); padding-top:10px; line-height:1.8;}
   .body thead th{border-bottom:2px solid var(--navy);}
-  .tbl.w tbody th{white-space:normal; width:8.5em;}
+  .tbl.w tbody th{white-space:normal; width:11em;}
   .tbl.w3 tbody th{white-space:normal; width:15em;}
   @media (min-width:561px){ .tbl.wide table{min-width:860px;} }
+  .tbl.cmp3 table{min-width:1080px;}
+  .tbl.cmp3 tbody th{white-space:nowrap; width:9em;}
+  .tbl.cmp3 td{line-height:1.8; width:320px;}
   .body td.num, .body th.num{text-align:right; white-space:nowrap;}
   .pick{border:1px solid var(--rule); border-top:2px solid var(--navy); padding:24px 26px 26px; margin:0 0 1.8em;}
   .pick h3{margin:0 0 8px;}
@@ -136,7 +139,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .body .svc-facts strong{background:none;}
   .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
   .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
-  .svc-cta span{display:block; font-size:12px; color:var(--gold-deep); margin-bottom:6px; letter-spacing:.06em;}
+  .svc-cta .cta-lead{display:block; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:10px; letter-spacing:.04em;}
+  .svc-cta .cta-lead .pr{margin-left:8px; vertical-align:2px;}
   .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
   .svc-cta a:hover{background:var(--navy-lift);}
   .body .svc-spec{margin:20px 0 0; font-size:14px;}
@@ -330,7 +334,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <thead><tr><th>作業</th><th>目安</th></tr></thead>
           <tbody>
             <tr><th>メール、資料作成</th><td data-label="目安">Windows 11に対応していて、SSDなら動きやすい。メモリは、16GBだと余裕を持ちやすい</td></tr>
-            <tr><th>ブラウザのタブを多く開く、広告の管理画面やGA4、スプレッドシートを並べる</th><td data-label="目安">タブとアプリを同時に開くほど、メモリを使う。16GBを目安にする。画面が小さいと並べにくいので、外付けモニターにつなげるかも確認する</td></tr>
+            <tr><th>タブやツールを多く並べる</th><td data-label="目安">広告の管理画面、GA4、スプレッドシートなど、タブとアプリを同時に開くほど、メモリを使う。16GBを目安にする。画面が小さいと並べにくいので、外付けモニターにつなげるかも確認する</td></tr>
             <tr><th>Web会議、画面共有</th><td data-label="目安">会議のアプリを開いたまま、資料も開くので、メモリは16GBが目安。カメラとマイクが付いているか、外付けにするかを、商品ページで確認する</td></tr>
             <tr><th>動画編集、画像の書き出し</th><td data-label="目安">中古のノートパソコンで無理をしない。新品やデスクトップも含めて検討する</td></tr>
           </tbody>
@@ -349,20 +353,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <h2 id="s5">保証と返品を3店で比べる</h2>
       <p><strong>保証が長いのはPC WRAP(多くの商品に3年、一部対象外)、返品の期間が長いのはPC next(到着から15日以内)です</strong>。Qualitは、お客様都合の返品ができません。Qualitの送料は全品無料です。保証は長さの比較で、対応の中身(修理か、交換や返金か)は店ごとに違います。並びは順位ではなく、3店とも著者が提携しているショップで、すべての店を比べたものではありません(2026年12月14日に各社の公式サイトで確認)。</p>
-      <div class="tbl wide">
+      <div class="tbl cmp3">
         <table>
-          <thead><tr><th>ショップ</th><th>保証期間</th><th>保証の対象外</th><th>返品の条件</th><th>Office</th><th>送料</th><th>Windows 11の表記</th></tr></thead>
+          <thead><tr><th>項目</th><th>Qualit</th><th>PC WRAP</th><th>PC next</th></tr></thead>
           <tbody>
-            <tr><th><!-- A8:Qualit --><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5VCWJ6+50H8+5YJRM" target="_blank" rel="sponsored nofollow noopener">【Qualit】</a><img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BIQI8+5VCWJ6+50H8+5YJRM" alt=""><span class="pr">PR</span></th><td>12カ月(S〜Cとバリュー品)。訳あり品は出荷日から10日で初期不良のみ</td><td>バッテリー、ACアダプタなど、外観、ドット抜け</td><td>お客様都合の返品・キャンセルは不可。不具合は交換か返金</td><td>Microsoft Officeは付かない。WPS Office 2が付く(バリュー品は付かない)</td><td>全品無料</td><td>「Windows11搭載モデル」で検索できる</td></tr>
-            <tr><th>PC WRAP</th><td>多くの商品に3年(一部対象外)</td><td>バッテリー、ACアダプタ、液晶の劣化</td><td>到着予定日から7日以内なら、お客様都合でも着払いで返送可(保証書が必要。交換は不可)</td><td>WPSは無料。Microsoft Officeは有料オプション</td><td>1万円以上は無料、未満は税込660〜1,980円</td><td>ノートの在庫にWindows 10は0件(当日)</td></tr>
-            <tr><th>PC next</th><td>購入後1年</td><td>バッテリーなどの消耗品</td><td>到着から15日以内なら理由を問わず返金(訳あり品などは対象外、1回1台まで)。お客様都合は費用が差し引かれる(金額は公式で確認)</td><td>WPS Office 2は無料でインストール済み。Microsoft Officeのカードは商品ページで選べる</td><td>原則無料(周辺機器だけは1,100円)</td><td>FAQに「Windows 11」。商品ページに、Windows 10のライセンス表記もある</td></tr>
+            <tr><th>保証期間</th><td>12カ月(S〜Cとバリュー品)。訳あり品は出荷日から10日で初期不良のみ</td><td>多くの商品に3年(一部対象外)</td><td>購入後1年</td></tr>
+            <tr><th>保証の対象外</th><td>バッテリー、ACアダプタなど、外観、ドット抜け</td><td>バッテリー、ACアダプタ、液晶の劣化</td><td>バッテリーなどの消耗品</td></tr>
+            <tr><th>返品の条件</th><td>お客様都合の返品・キャンセルは不可。不具合は交換か返金</td><td>到着予定日から7日以内なら、お客様都合でも着払いで返送可(保証書が必要。交換は不可)</td><td>到着から15日以内なら理由を問わず返金(訳あり品などは対象外、1回1台まで)。お客様都合は費用が差し引かれる(金額は公式で確認)</td></tr>
+            <tr><th>Office</th><td>Microsoft Officeは付かない。WPS Office 2が付く(バリュー品は付かない)</td><td>WPSは無料。Microsoft Officeは有料オプション</td><td>WPS Office 2は無料でインストール済み。Microsoft Officeのカードは商品ページで選べる</td></tr>
+            <tr><th>送料</th><td>全品無料</td><td>1万円以上は無料、未満は税込660〜1,980円</td><td>原則無料(周辺機器だけは1,100円)</td></tr>
+            <tr><th>Windows 11の表記</th><td>「Windows11搭載モデル」で検索できる</td><td>ノートの在庫にWindows 10は0件(当日)</td><td>FAQに「Windows 11」。商品ページに、Windows 10のライセンス表記もある</td></tr>
+            <tr><th>公式サイト</th><td><!-- A8:Qualit --><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5VCWJ6+50H8+5YJRM" target="_blank" rel="sponsored nofollow noopener">【Qualit】</a><img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BIQI8+5VCWJ6+50H8+5YJRM" alt=""><span class="pr">PR</span></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5YXI5U+4U56+60WN6" target="_blank" rel="sponsored nofollow noopener">ゲーミングパソコン、液晶モニタまで【PC WRAP】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIQI8+5YXI5U+4U56+60WN6" alt=""><span class="pr">PR</span></td><td><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+53DJ3M+4X3U+60WN6" target="_blank" rel="sponsored nofollow noopener">コスパ抜群のパソコンを取り扱っています【PC next】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BIQI8+53DJ3M+4X3U+60WN6" alt=""><span class="pr">PR</span></td></tr>
           </tbody>
-          
         </table>
       </div>
       <p class="tbl-note">2026年12月14日に各社の公式サイトで確認。条件は変わることがあるので、申し込む前に公式で確かめてください。Windows 10の0件、Windows 11の検索結果は、確認した日の在庫です。</p>
-      <p class="tbl-note">各店の公式サイト：<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5YXI5U+4U56+60WN6" target="_blank" rel="sponsored nofollow noopener">ゲーミングパソコン、液晶モニタまで【PC WRAP】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIQI8+5YXI5U+4U56+60WN6" alt=""><span class="pr">PR</span>／<a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+53DJ3M+4X3U+60WN6" target="_blank" rel="sponsored nofollow noopener">コスパ抜群のパソコンを取り扱っています【PC next】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BIQI8+53DJ3M+4X3U+60WN6" alt=""><span class="pr">PR</span>(Qualitは表の店名から)</p>
-      <p class="tbl-note">この表は、返金や返品の「できる・できない」の整理で、どの店が良いかの評価ではありません。Qualitの保証の起算日は、公式のページで「引渡日の翌日から」と「出荷日から」の表記が違います。</p>
+            <p class="tbl-note">この表は、返金や返品の「できる・できない」の整理で、どの店が良いかの評価ではありません。Qualitの保証の起算日は、公式のページで「引渡日の翌日から」と「出荷日から」の表記が違います。</p>
       <p><strong>「返品無料」とは言えません</strong>。PC WRAPの7日以内だけが、送料と手数料を店が負担します。PC nextは、お客様都合だと費用が差し引かれます。Qualitはお客様都合の返品ができません。</p>
 
       <h2 id="s6">3店の紹介</h2>
@@ -386,7 +392,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年12月14日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><!-- A8:Qualit --><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5VCWJ6+50H8+5YJRM" target="_blank" rel="sponsored nofollow noopener">【Qualit】</a><img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BIQI8+5VCWJ6+50H8+5YJRM" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><!-- A8:Qualit --><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5VCWJ6+50H8+5YJRM" target="_blank" rel="sponsored nofollow noopener">【Qualit】</a><img border="0" width="1" height="1" src="https://www13.a8.net/0.gif?a8mat=4BIQI8+5VCWJ6+50H8+5YJRM" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -420,7 +426,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年12月14日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><!-- A8:PC WRAP --><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5YXI5U+4U56+60WN6" target="_blank" rel="sponsored nofollow noopener">ゲーミングパソコン、液晶モニタまで【PC WRAP】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIQI8+5YXI5U+4U56+60WN6" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><!-- A8:PC WRAP --><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5YXI5U+4U56+60WN6" target="_blank" rel="sponsored nofollow noopener">ゲーミングパソコン、液晶モニタまで【PC WRAP】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIQI8+5YXI5U+4U56+60WN6" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
@@ -454,7 +460,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               </ul>
               <p class="svc-d">2026年12月14日に公式サイトで確認</p>
             </div>
-            <p class="svc-cta"><span>公式サイトで詳しく見る(PR)</span><!-- A8:PCnext --><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+53DJ3M+4X3U+60WN6" target="_blank" rel="sponsored nofollow noopener">コスパ抜群のパソコンを取り扱っています【PC next】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BIQI8+53DJ3M+4X3U+60WN6" alt=""></p>
+            <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><!-- A8:PCnext --><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+53DJ3M+4X3U+60WN6" target="_blank" rel="sponsored nofollow noopener">コスパ抜群のパソコンを取り扱っています【PC next】</a><img border="0" width="1" height="1" src="https://www18.a8.net/0.gif?a8mat=4BIQI8+53DJ3M+4X3U+60WN6" alt=""></p>
           </div>
         </div>
         <table class="svc-spec">
