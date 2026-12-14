@@ -141,8 +141,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
   .svc-cta .cta-lead{display:block; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:10px; letter-spacing:.04em;}
   .svc-cta .cta-lead .pr{margin-left:8px; vertical-align:2px;}
-  .svc-cta a{display:block; background:var(--navy); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:14px 12px; border-radius:3px; box-shadow:0 3px 0 #000;}
-  .svc-cta a:hover{background:var(--navy-lift);}
+  .svc-cta a{position:relative; display:block; background:linear-gradient(180deg,#2a4f86 0%,var(--navy) 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:10px; border:1px solid #06142d; box-shadow:0 5px 0 #06142d, 0 8px 16px rgba(9,30,65,.28), inset 0 1px 0 rgba(255,255,255,.25); transition:transform .08s ease, box-shadow .08s ease;}
+  .svc-cta a::after{content:"›"; position:absolute; right:16px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .svc-cta a:hover{background:linear-gradient(180deg,#35609c 0%,var(--navy-lift) 100%); transform:translateY(2px); box-shadow:0 3px 0 #06142d, 0 5px 10px rgba(9,30,65,.25), inset 0 1px 0 rgba(255,255,255,.25);}
+  .svc-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #06142d, 0 2px 4px rgba(9,30,65,.2);}
   .body .svc-spec{margin:20px 0 0; font-size:14px;}
   .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
   .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
