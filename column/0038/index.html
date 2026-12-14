@@ -65,6 +65,24 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   .art h1{font-family:var(--serif); font-size:clamp(25px,3.6vw,36px); line-height:1.55; color:var(--navy); margin:0 0 22px; letter-spacing:.01em;}
   .art-lead{font-size:15.5px; color:var(--muted); margin:0;}
 
+  .top-pick{border:2px solid var(--navy); border-radius:6px; padding:22px 24px 24px; margin:0 0 28px; background:#fff;}
+  .top-pick .tp-h{font-size:19px; font-weight:700; color:var(--navy); margin:0 0 14px; line-height:1.6; text-align:center;}
+  .top-pick .tp-body{display:grid; grid-template-columns:300px 1fr; gap:22px; align-items:start;}
+  .top-pick .bnr{margin:0;}
+  .top-pick .tp-pt{font-size:14px; font-weight:700; color:var(--gold-deep); margin:0 0 8px; letter-spacing:.04em;}
+  .top-pick .tp-list{list-style:none; margin:0 0 10px; padding:0;}
+  .top-pick .tp-list li{position:relative; padding:4px 0 4px 28px; font-size:15px; line-height:1.7; border-bottom:1px dashed var(--rule);}
+  .top-pick .tp-list li::before{content:"✓"; position:absolute; left:2px; top:5px; width:20px; height:20px; border-radius:50%; background:var(--gold); color:#fff; font-size:12px; font-weight:700; line-height:20px; text-align:center;}
+  .top-pick .tp-list strong{color:var(--navy);}
+  .top-pick .tp-d{font-size:12px; color:var(--muted); line-height:1.7; margin:0;}
+  .top-pick .tp-cta{margin:16px 0 0; text-align:center; line-height:1.6;}
+  .top-pick .tp-lead{display:block; font-size:15px; font-weight:700; color:#c2570c; margin-bottom:8px;}
+  .top-pick .tp-lead .pr{margin-left:8px; vertical-align:2px;}
+  .top-pick .tp-cta a{position:relative; display:block; background:linear-gradient(180deg,#ff9a3d 0%,#ef6c00 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:999px; border:1px solid #b84f00; box-shadow:0 5px 0 #b84f00, 0 8px 16px rgba(239,108,0,.3), inset 0 1px 0 rgba(255,255,255,.35); transition:transform .08s ease, box-shadow .08s ease;}
+  .top-pick .tp-cta a::after{content:"›"; position:absolute; right:18px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .top-pick .tp-cta a:hover{transform:translateY(2px); box-shadow:0 3px 0 #b84f00, 0 5px 10px rgba(239,108,0,.28), inset 0 1px 0 rgba(255,255,255,.35);}
+  .top-pick .tp-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #b84f00;}
+  @media (max-width:640px){ .top-pick{padding:18px 16px 20px;} .top-pick .tp-body{grid-template-columns:1fr;} .top-pick .bnr{text-align:center;} }
   .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
   .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
   .toc ol{margin:0; padding-left:1.3em;}
@@ -283,6 +301,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </figure>
       <p class="art-lead">仕事で使う中古ノートパソコンは、<strong>Windows 11に対応し、メモリ16GB、SSDのモデルを目安にして、店は保証と返品の条件で選びます</strong>。メモリ16GBは公式の要件ではなく著者の目安で、メール、資料作成が中心なら、もう少し小さくても足りる場合があります。保証の長さを重視するか、返品できる期間を重視するか、Microsoft Officeが要るかで、選ぶ店は変わります。この記事では、Qualit、PC WRAP、PC nextの3店を、保証、返品、Office、送料の公式の記載で並べます。著者は中古パソコンを仕事用に買ったことがないので、体験談は書かず、公式情報と選び方の基準でまとめています(2026年12月14日確認)。</p>
     </div>
+
+    <aside class="top-pick" aria-label="保証と返品の安心で選ぶなら">
+      <p class="tp-h">保証と返品の安心で選ぶなら、<span style="white-space:nowrap">PC WRAP</span></p>
+      <div class="tp-body">
+        <div class="bnr"><span class="bnr-pr" style="width:300px"><span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5YXI5U+4U56+5ZMCH" target="_blank" rel="sponsored nofollow noopener">
+<img border="0" width="300" height="250" alt="" src="https://www22.a8.net/svt/bgt?aid=261214640361&wid=001&eno=01&mid=s00000022569001006000&mc=1"></a>
+<img border="0" width="1" height="1" src="https://www11.a8.net/0.gif?a8mat=4BIQI8+5YXI5U+4U56+5ZMCH" alt="">
+          <p class="bnr-note">「老舗20年」は広告主の表現で、著者は確かめていません。</p></div>
+        <div class="tp-text">
+          <p class="tp-pt">PC WRAPのおすすめポイント</p>
+          <ul class="tp-list">
+            <li>多くの商品に<strong>3年保証</strong>(一部対象外)</li>
+            <li>到着予定日から<strong>7日以内</strong>なら、お客様都合でも返品できる(条件あり)</li>
+            <li>1万円以上は<strong>送料無料</strong></li>
+            <li>WPS Officeが<strong>無料</strong>で付く</li>
+          </ul>
+          <p class="tp-d">バッテリーとACアダプタは保証の対象外。返品は着払いで返送し、保証書が必要で、交換はできません。2026年12月14日に公式サイトで確認。</p>
+          <p class="tp-cta"><span class="tp-lead">＼ 保証と返品を重視する人に ／<span class="pr">PR</span></span><!-- A8:PC WRAP top --><a href="https://px.a8.net/svt/ejp?a8mat=4BIQI8+5YXI5U+4U56+60WN6" target="_blank" rel="sponsored nofollow noopener">ゲーミングパソコン、液晶モニタまで【PC WRAP】</a><img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BIQI8+5YXI5U+4U56+60WN6" alt=""></p>
+        </div>
+      </div>
+    </aside>
 
     <nav class="toc">
       <b>目次</b>
