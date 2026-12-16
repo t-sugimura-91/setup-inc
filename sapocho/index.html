@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N5FQCX6S');</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>サポ帳｜サッカー観戦の遠征費・チケットを記録するアプリ｜SET UP</title>
+<meta name="description" content="サポ帳は、サッカー観戦にかかったお金を試合ごと・シーズンごとに記録・集計するiPhoneアプリ。チケット、遠征費、グッズ、視聴料をまとめて管理。記録は端末の中だけに保存し、広告もトラッキングもありません。">
+<link rel="canonical" href="https://setup-inc.com/sapocho/">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#091E41; --navy-lift:#16345F; --gold:#C19746; --gold-deep:#8F6B26;
+    --paper:#F3F4F6; --ink:#14203A; --muted:#616B80; --rule:#D8DCE4;
+    --serif:"Shippori Mincho B1", serif;
+    --sans:"Zen Kaku Gothic New", system-ui, sans-serif;
+    --mono:"IBM Plex Mono", ui-monospace, monospace;
+    --logo-mark:url("../img/logo-mark.png");
+    --logo-word:url("../img/logo-word.png");
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{margin:0; background:#fff; color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.95; -webkit-font-smoothing:antialiased;}
+  a{color:inherit;}
+  :focus-visible{outline:2px solid var(--gold-deep); outline-offset:3px;}
+  .wrap{max-width:1060px; margin:0 auto; padding:0 clamp(22px,5vw,44px);}
+
+  .head{border-bottom:1px solid var(--rule); background:rgba(255,255,255,.94); backdrop-filter:blur(6px); position:sticky; top:0; z-index:20;}
+  .head .wrap{display:flex; align-items:center; justify-content:space-between; gap:20px; height:70px;}
+  .brand{display:flex; align-items:center; gap:12px; text-decoration:none;}
+  .logo-mark{background:var(--logo-mark) center/contain no-repeat; height:30px; aspect-ratio:200/134; flex:none;}
+  .logo-word{background:var(--logo-word) center/contain no-repeat; height:15px; aspect-ratio:340/52; flex:none;}
+  .vh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;}
+  .head .sub{font-family:var(--serif); font-size:15px; color:var(--navy); letter-spacing:.06em;}
+
+  .doc{max-width:760px; margin:0 auto; padding:0 clamp(22px,5vw,44px) clamp(70px,9vw,110px);}
+  .crumb{font-size:12.5px; color:var(--muted); padding-top:28px;}
+  .crumb a{text-decoration:none;} .crumb a:hover{color:var(--navy);}
+  .label{display:flex; align-items:center; gap:11px; font-size:12.5px; font-weight:500; letter-spacing:.16em; color:var(--gold-deep); margin:34px 0 18px;}
+  .label::before{content:""; width:26px; height:2px; background:var(--gold); flex:none;}
+  h1{font-family:var(--serif); font-size:clamp(26px,3.8vw,36px); line-height:1.5; color:var(--navy); margin:0 0 22px;}
+  .intro{font-size:14.5px; color:var(--muted); margin:0 0 clamp(36px,4vw,48px); padding-bottom:clamp(30px,4vw,40px); border-bottom:1px solid var(--rule);}
+
+  .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
+  .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
+  .toc ol{margin:0; padding-left:1.4em;}
+  .toc li{font-size:14px; color:var(--muted); padding:3px 0;}
+  .toc a{text-decoration:none;} .toc a:hover{color:var(--navy);}
+
+  h2{font-family:var(--serif); font-size:clamp(18px,2.3vw,22px); font-weight:700; line-height:1.6; color:var(--navy);
+     margin:clamp(48px,5.5vw,68px) 0 20px; padding-top:20px; border-top:2px solid var(--gold); scroll-margin-top:90px;}
+  h2 .n{font-family:var(--mono); font-size:12px; font-weight:400; color:var(--gold-deep); letter-spacing:.1em; display:block; margin-bottom:8px;}
+  p{margin:0 0 1.5em; font-size:15px;}
+  .doc ul{margin:0 0 1.6em; padding-left:1.3em;}
+  .doc li{margin-bottom:.6em; font-size:15px;}
+  .doc a[href^="http"]{color:var(--gold-deep); word-break:break-all;}
+
+  table{width:100%; border-collapse:collapse; font-size:14.5px; margin:0 0 1.6em;}
+  th,td{border-bottom:1px solid var(--rule); padding:14px 12px; text-align:left; vertical-align:top; line-height:1.85;}
+  th{color:var(--navy); font-weight:500; white-space:nowrap; width:30%;}
+  td{color:var(--muted);}
+  .tbl-scroll{overflow-x:auto;}
+  .tbl-scroll table{min-width:560px;}
+  .tbl-scroll th{width:auto;}
+
+  .note{background:var(--paper); padding:22px 26px; font-size:14px; color:var(--muted); line-height:1.95; margin:0 0 1.6em;}
+  .note b{display:block; color:var(--navy); font-weight:500; margin-bottom:6px;}
+
+  .formlink{display:inline-block; font-size:14px; text-decoration:none; border:1px solid var(--navy); color:var(--navy);
+            padding:13px 26px; border-radius:2px; transition:.18s ease;}
+  .formlink:hover{background:var(--navy); color:#fff;}
+
+  .revised{font-family:var(--mono); font-size:12px; color:var(--muted); letter-spacing:.06em; margin-top:clamp(48px,6vw,68px); padding-top:26px; border-top:1px solid var(--rule);}
+  .back{display:inline-block; margin-top:34px; font-size:13.5px; color:var(--muted); text-decoration:none;}
+  .back:hover{color:var(--navy);}
+
+  footer{background:var(--paper); border-top:1px solid var(--rule); padding:44px 0 52px;}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:20px 40px; justify-content:space-between; align-items:center;}
+  footer .brand{gap:14px;}
+  footer .logo-mark{height:36px;} footer .logo-word{height:18px;}
+  .foot-end{display:flex; flex-wrap:wrap; align-items:center; gap:10px 26px;}
+  .foot-link{font-size:12.5px; color:var(--muted); text-decoration:none;}
+  .foot-link:hover{color:var(--navy);}
+  footer p{font-family:var(--mono); font-size:11px; color:var(--muted); letter-spacing:.06em; margin:0;}
+
+  .hero{padding:clamp(40px,6vw,72px) 0 clamp(24px,4vw,40px);}
+  .store{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:15px; padding:15px 30px; border-radius:2px; transition:.18s ease;}
+  .doc a.store{color:#fff; word-break:normal;}
+  .doc a.formlink{color:var(--navy); word-break:normal;}
+  .doc a.formlink:hover{color:#fff;}
+  .store:hover{background:var(--navy-lift);}
+  .shots{display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:22px; margin:0 0 2em;}
+  .shots figure{margin:0;} .shots img{width:100%; height:auto; border:1px solid var(--rule); border-radius:6px; display:block;}
+  .shots figcaption{font-size:13px; color:var(--muted); margin-top:8px; line-height:1.7;}
+  details{border-bottom:1px solid var(--rule); padding:14px 0;} summary{cursor:pointer; font-size:15px; color:var(--navy); font-weight:500;}
+  details p{margin:12px 0 0; font-size:14.5px; color:var(--muted);}
+
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5FQCX6S"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <span class="logo-mark"></span><span class="logo-word"></span><span class="vh">SET UP</span>
+    </a>
+    <span class="sub">サポ帳</span>
+  </div>
+</header>
+
+<main>
+  <div class="doc">
+    <p class="crumb"><a href="../">トップ</a> ／ サポ帳</p>
+
+    <section class="hero">
+      <p class="label">サッカー観戦の帳簿アプリ（iPhone）</p>
+      <h1>サポ帳</h1>
+      <p class="intro" style="border:0;padding-bottom:0;margin-bottom:28px">サッカー観戦にかかったお金を、「試合ごと」「シーズンごと」に記録・集計するアプリです。チケットを買った日と試合の日がずれても、新幹線を4人分まとめて払っても、「この試合にいくらかかったか」がひと目で分かります。</p>
+      <a class="store" href="https://apps.apple.com/app/%E3%82%B5%E3%83%9D%E5%B8%B3/id6835409469" rel="noopener">App Store で見る</a>
+    </section>
+
+    <nav class="toc">
+      <b>目次</b>
+      <ol>
+        <li><a href="#features">できること</a></li>
+        <li><a href="#price">料金</a></li>
+        <li><a href="#support">サポート・よくある質問</a></li>
+        <li><a href="#privacy">プライバシーについて</a></li>
+      </ol>
+    </nav>
+
+    <h2 id="features"><span class="n">01</span>できること</h2>
+    <div class="shots">
+      <figure><img src="img/shot1.png" alt="サポ帳のホーム画面。支出の内訳の円グラフと観戦回数" loading="lazy" width="1290" height="2796"><figcaption>シーズンの合計とカテゴリ別の内訳が、ひと目で分かる</figcaption></figure>
+      <figure><img src="img/shot2.png" alt="サポ帳の支出入力の画面" loading="lazy" width="1290" height="2796"><figcaption>金額とカテゴリだけ、最短2タップで記録</figcaption></figure>
+      <figure><img src="img/shot4.png" alt="サポ帳の車の交通費計算機の画面" loading="lazy" width="1290" height="2796"><figcaption>ガソリン代と高速代を自動で計算</figcaption></figure>
+      <figure><img src="img/shot5.png" alt="サポ帳の定期支出の画面" loading="lazy" width="1290" height="2796"><figcaption>毎月・毎年の支払いは自動で記録</figcaption></figure>
+    </div>
+    <ul>
+      <li><b>試合ごとの集計</b>：支出を試合にひもづけると、その試合の合計と、同行人数で割った1人あたりの金額が出ます。4月に買った5月のチケットも、5月の試合の費用として数えられます。</li>
+      <li><b>車の交通費計算機</b>：片道の距離、燃費、ガソリン単価、高速料金、駐車場代を入れるだけ。</li>
+      <li><b>定期支出の自動計上</b>：視聴サービスやファンクラブ会費などを一度登録すれば、支払日に自動で記録されます。値上げやプラン変更、休止と再開にも対応します。</li>
+      <li><b>試合の記録</b>：対戦相手、会場、大会、ホーム/アウェイ、結果、スコア、同行人数、メモ、写真を残せます。</li>
+      <li>広告の表示も、分析のための行動の追跡もありません（課金の処理に使う匿名のIDを除きます。詳しくは「<a href="#privacy">プライバシーについて</a>」）。オフラインでも使えます。</li>
+    </ul>
+    <div class="note"><b>ご注意</b>本アプリは、サッカーのリーグ・クラブ・選手とは関係のない、個人が開発した非公式のアプリです。クラブのエンブレムやロゴ、試合の日程・結果は含まれていません。対戦相手や会場などは、ご自身で入力します。</div>
+
+    <h2 id="price"><span class="n">02</span>料金</h2>
+    <p>記録・集計・車の計算機・定期支出など、日々の記録に必要な機能は、無料ですべて使えます。初回の起動から14日間は、有料機能も含めてすべてお試しいただけます（アプリを初めて起動した日から数えます。登録・支払いは不要で、自動で課金されません）。</p>
+    <div class="tbl-scroll"><table>
+      <tr><th>無料</th><td>支出・試合・定期支出の記録、ホームの集計、シーズン別の集計、車の計算機、試合の写真（1試合につき1枚）</td></tr>
+      <tr><th>有料（シーズンパス）</th><td>観戦成績（勝率、1勝あたりの金額、ホーム/アウェイ別）、シーズン振り返りの画像、試合の写真（1試合につき3枚まで）</td></tr>
+    </table></div>
+    <ul>
+      <li>シーズンパスは自動更新のサブスクリプションです。月額300円、年額2,400円（税込）。</li>
+      <li>購入の確定時に、お使いの Apple ID に課金されます。期間の終了の24時間前までに解約しない限り、同じ期間で自動的に更新され、更新の24時間前までに更新分が課金されます。</li>
+      <li>管理と解約は、端末の「設定」の Apple ID の「サブスクリプション」、または App Store のアカウント設定から行えます。購入の復元は、アプリの設定から行えます。</li>
+    </ul>
+
+    <p style="margin-top:28px"><a class="store" href="https://apps.apple.com/app/%E3%82%B5%E3%83%9D%E5%B8%B3/id6835409469" rel="noopener">App Store で見る</a></p>
+
+    <h2 id="support"><span class="n">03</span>サポート・よくある質問</h2>
+    <details><summary>機種を変えたら、記録は引き継げますか？</summary><p>記録は端末の中だけに保存され、現在は端末間の同期を提供していません。機種変更時の引き継ぎについては、下のお問い合わせフォームからご相談ください。</p></details>
+    <details><summary>アプリを削除すると、記録はどうなりますか？</summary><p>端末から消えます。開発者の側には記録がないため、復元できません。</p></details>
+    <details><summary>14日が過ぎたら、記録は見られなくなりますか？</summary><p>見られます。記録したデータは消えません。使えなくなるのは、有料機能の画面と、無料の上限を超える追加（写真の枚数など）です。</p></details>
+    <details><summary>解約はどこからしますか？</summary><p>アプリの中では解約できません。設定の「課金を停止する」から開く App Store の管理画面か、端末の「設定」の Apple ID の「サブスクリプション」から行ってください。解約後も、期間の終わりまでは有料機能を使えます。</p></details>
+    <details><summary>購入したのに有料機能が使えません</summary><p>アプリの設定の「購入の復元」を試してください。それでも直らないときは、下のお問い合わせへご連絡ください。</p></details>
+    <p style="margin-top:28px">ご不明な点やご要望は、お問い合わせフォームからお送りください。お問い合わせでお預かりする情報は、<a href="../privacy.html">SET UP のプライバシーポリシー</a>に従って取り扱います。</p>
+    <a class="formlink" href="https://forms.gle/V3gqtPs75ukiAYGe9" rel="noopener">お問い合わせフォーム</a>
+
+    <h2 id="privacy"><span class="n">04</span>プライバシーについて</h2>
+    <ul>
+      <li>記録（支出、試合、定期支出、写真、設定）は、<b>お使いの端末の中だけ</b>に保存されます。開発者のサーバーには送られません。</li>
+      <li>広告、アクセス解析、トラッキングのしくみは使っていません。</li>
+      <li>有料プランの購入・復元・契約状態の確認のためだけに、課金サービス RevenueCat に、アプリが自動で作る匿名のID と購入に関する情報が送られます。氏名、メールアドレス、記録の内容は送りません。支払い情報は Apple が管理します。</li>
+      <li>カメラ、写真ライブラリ、通知は、使うときに許可をお願いします。許可しなくても、ほかの機能は使えます。</li>
+    </ul>
+    <p>詳しくは、<a href="https://t-sugimura-91.github.io/supporter-chobo-site/privacy.html" rel="noopener">プライバシーポリシー</a>と<a href="https://t-sugimura-91.github.io/supporter-chobo-site/terms.html" rel="noopener">利用規約</a>をご覧ください。</p>
+
+    <p class="revised">事業者：SET UP ／ 2026年12月16日 作成</p>
+    <a class="back" href="../">← トップへ戻る</a>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="../">
+      <span class="logo-mark"></span><span class="logo-word"></span><span class="vh">SET UP</span>
+    </a>
+    <div class="foot-end">
+      <a class="foot-link" href="../privacy.html">プライバシーポリシー（SET UP）</a>
+      <p>© SET UP（セットアップ）</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
