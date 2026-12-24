@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-N5FQCX6S');</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIアニメの作り方｜18本公開してわかった手順・時間・費用【2027年】｜SET UP コラム</title>
+<meta name="description" content="AIアニメの作り方を、自作のショートアニメを18本公開した著者が実例で説明します。AIで描いた絵と合成音声を重ねる6つの手順、1本にかかった時間、使った道具と月額、つまずいた6つの点、再生数、YouTubeとTikTokのAI表示のルールまで(2026年12月24日確認)。">
+<link rel="canonical" href="https://setup-inc.com/column/0047/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="SET UP">
+<meta property="og:title" content="AIアニメの作り方｜18本公開してわかった手順・時間・費用【2027年】">
+<meta property="og:description" content="AIアニメの作り方を、自作のショートアニメを18本公開した著者が実例で説明します。AIで描いた絵と合成音声を重ねる6つの手順、1本にかかった時間、使った道具と月額、つまずいた6つの点、再生数、YouTubeとTikTokのAI表示のルールまで(2026年12月24日確認)。">
+<meta property="og:url" content="https://setup-inc.com/column/0047/">
+<meta property="og:image" content="https://setup-inc.com/column/0047/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Shippori+Mincho+B1:wght@500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#091E41; --navy-lift:#16345F; --gold:#C19746; --gold-deep:#8F6B26;
+    --paper:#F3F4F6; --ink:#14203A; --muted:#616B80; --rule:#D8DCE4;
+    --serif:"Shippori Mincho B1", serif;
+    --sans:"Zen Kaku Gothic New", system-ui, sans-serif;
+    --mono:"IBM Plex Mono", ui-monospace, monospace;
+    --logo-mark:url("../../img/logo-mark.png");
+    --logo-word:url("../../img/logo-word.png");
+  }
+  *{box-sizing:border-box;}
+  body{margin:0; background:#fff; color:var(--ink); font-family:var(--sans); font-size:16px; line-height:1.95; -webkit-font-smoothing:antialiased;}
+  a{color:inherit;}
+  :focus-visible{outline:2px solid var(--gold-deep); outline-offset:3px;}
+  img{max-width:100%;}
+  .wrap{max-width:1060px; margin:0 auto; padding:0 clamp(22px,5vw,44px);}
+
+  .head{border-bottom:1px solid var(--rule); background:rgba(255,255,255,.94); backdrop-filter:blur(6px); position:sticky; top:0; z-index:20;}
+  .head .wrap{display:flex; align-items:center; justify-content:space-between; gap:20px; height:70px;}
+  .brand{display:flex; align-items:center; gap:12px; text-decoration:none;}
+  .logo-mark{background:var(--logo-mark) center/contain no-repeat; height:30px; aspect-ratio:200/134; flex:none;}
+  .logo-word{background:var(--logo-word) center/contain no-repeat; height:15px; aspect-ratio:340/52; flex:none;}
+  .vh{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;}
+  .head .sub{font-family:var(--serif); font-size:15px; color:var(--navy); letter-spacing:.06em;}
+
+  .cat{display:inline-block; font-size:11.5px; letter-spacing:.08em; color:var(--gold-deep); border:1px solid var(--gold); border-radius:2px; padding:2px 10px; line-height:1.7;}
+  .date{font-family:var(--mono); font-size:11.5px; letter-spacing:.06em; color:var(--muted);}
+
+  .crumb{font-size:12.5px; color:var(--muted); padding-top:28px;}
+  .crumb a{text-decoration:none;} .crumb a:hover{color:var(--navy);}
+
+  .art{max-width:720px; margin:0 auto; padding:0 clamp(22px,5vw,44px) clamp(70px,9vw,110px);}
+  .art-head{padding:26px 0 clamp(34px,4vw,48px); border-bottom:1px solid var(--rule); margin-bottom:clamp(34px,4vw,48px);}
+  .art-meta{display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin-bottom:20px;}
+  .art h1{font-family:var(--serif); font-size:clamp(25px,3.6vw,36px); line-height:1.55; color:var(--navy); margin:0 0 22px; letter-spacing:.01em;}
+  .art-lead{font-size:15.5px; color:var(--muted); margin:0;}
+
+  .top-pick{border:2px solid var(--navy); border-radius:6px; padding:22px 24px 24px; margin:0 0 28px; background:#fff;}
+  .top-pick .tp-h{font-size:19px; font-weight:700; color:var(--navy); margin:0 0 14px; line-height:1.6; text-align:center;}
+  .top-pick .tp-body{display:grid; grid-template-columns:1fr; justify-items:center; gap:18px;}
+  .top-pick .tp-text{width:100%;}
+  .top-pick .bnr{margin:0;}
+  .top-pick .tp-pt{font-size:14px; font-weight:700; color:var(--gold-deep); margin:0 0 8px; letter-spacing:.04em;}
+  .top-pick .tp-list{list-style:none; margin:0 0 10px; padding:0;}
+  .top-pick .tp-list li{position:relative; padding:4px 0 4px 28px; font-size:15px; line-height:1.7; border-bottom:1px dashed var(--rule);}
+  .top-pick .tp-list li::before{content:"✓"; position:absolute; left:2px; top:5px; width:20px; height:20px; border-radius:50%; background:var(--gold); color:#fff; font-size:12px; font-weight:700; line-height:20px; text-align:center;}
+  .top-pick .tp-list strong{color:var(--navy);}
+  .top-pick .tp-d{font-size:12px; color:var(--muted); line-height:1.7; margin:0;}
+  .top-pick .tp-cta{margin:16px 0 0; text-align:center; line-height:1.6;}
+  .top-pick .tp-lead{display:block; font-size:15px; font-weight:700; color:#c2570c; margin-bottom:8px;}
+  .top-pick .tp-lead .pr{margin-left:8px; vertical-align:2px;}
+  .top-pick .tp-cta a{position:relative; display:block; background:linear-gradient(180deg,#ff9a3d 0%,#ef6c00 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:999px; border:1px solid #b84f00; box-shadow:0 5px 0 #b84f00, 0 8px 16px rgba(239,108,0,.3), inset 0 1px 0 rgba(255,255,255,.35); transition:transform .08s ease, box-shadow .08s ease;}
+  .top-pick .tp-cta a::after{content:"›"; position:absolute; right:18px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .top-pick .tp-cta a:hover{transform:translateY(2px); box-shadow:0 3px 0 #b84f00, 0 5px 10px rgba(239,108,0,.28), inset 0 1px 0 rgba(255,255,255,.35);}
+  .top-pick .tp-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #b84f00;}
+  @media (max-width:640px){ .top-pick{padding:18px 16px 20px;} .top-pick .tp-body{grid-template-columns:1fr;} .top-pick .bnr{text-align:center;} }
+  .toc{background:var(--paper); border-left:2px solid var(--gold); padding:24px 26px; margin:0 0 clamp(40px,5vw,56px);}
+  .toc b{display:block; font-size:13px; letter-spacing:.1em; color:var(--navy); margin-bottom:12px;}
+  .toc ol{margin:0; padding-left:1.3em;}
+  .toc li{font-size:14px; color:var(--muted); padding:3px 0;}
+  .toc a{text-decoration:none;} .toc a:hover{color:var(--navy);}
+
+  .body{font-size:16px; line-height:2.15;}
+  .body h2{font-family:var(--serif); font-size:clamp(20px,2.5vw,25px); line-height:1.6; color:var(--navy); margin:clamp(52px,6vw,72px) 0 22px; padding-top:20px; border-top:2px solid var(--gold);}
+  .body h3{font-family:var(--serif); font-size:18px; font-weight:500; color:var(--navy); margin:40px 0 14px;}
+  .body p{margin:0 0 1.6em;}
+  .body ul, .body ol{margin:0 0 1.8em; padding-left:1.4em;}
+  .body li{margin-bottom:.7em;}
+  .body strong{font-weight:700; background:linear-gradient(transparent 62%, rgba(193,151,70,.28) 62%);}
+  .body blockquote{margin:0 0 1.8em; padding:4px 0 4px 24px; border-left:2px solid var(--rule); color:var(--muted); font-size:15px;}
+  .body figure{margin:0 0 1.8em;}
+  .body figcaption{font-size:12.5px; color:var(--muted); margin-top:10px;}
+  .note{background:var(--paper); padding:22px 26px; font-size:14.5px; color:var(--muted); line-height:1.95; margin:0 0 1.8em;}
+  .note b{display:block; color:var(--navy); font-weight:500; margin-bottom:6px;}
+  .body table{width:100%; border-collapse:collapse; font-size:14.5px; margin:0 0 1.8em;}
+  .body th, .body td{border-bottom:1px solid var(--rule); padding:13px 12px; text-align:left; vertical-align:top;}
+  .body th{color:var(--navy); font-weight:500; white-space:nowrap;}
+  .body td{color:var(--muted);}
+
+  .author{display:flex; gap:20px; align-items:flex-start; margin-top:clamp(56px,7vw,80px); padding-top:32px; border-top:1px solid var(--rule);}
+  .author .who{font-family:var(--serif); font-size:16px; color:var(--navy); margin:0 0 6px;}
+  .author p{font-size:13.5px; color:var(--muted); margin:0; line-height:1.9;}
+
+  .back{display:inline-block; margin-top:40px; font-size:13.5px; color:var(--muted); text-decoration:none;}
+  .back:hover{color:var(--navy);}
+
+  footer{background:var(--paper); border-top:1px solid var(--rule); padding:44px 0 52px;}
+  footer .wrap{display:flex; flex-wrap:wrap; gap:20px 40px; justify-content:space-between; align-items:center;}
+  footer p{font-family:var(--mono); font-size:11px; color:var(--muted); letter-spacing:.06em; margin:0;}
+
+  /* アフィリエイト記事用 */
+  .pr{display:inline-block; font-family:var(--mono); font-size:11px; font-weight:500; letter-spacing:.1em; color:#fff; background:var(--muted); border-radius:2px; padding:2px 9px; line-height:1.7;}
+  .pr-note{font-size:13px; color:var(--muted); background:var(--paper); padding:12px 16px; margin:0 0 22px; line-height:1.8;}
+  .tbl{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 0 1.8em;}
+  .tbl table{margin:0; min-width:560px;}
+  .tbl caption{caption-side:bottom; text-align:left; font-size:12.5px; color:var(--muted); padding-top:10px; line-height:1.8;}
+  .body thead th{border-bottom:2px solid var(--navy);}
+  .tbl.w tbody th{white-space:normal; width:11em;}
+  .tbl.w3 tbody th{white-space:normal; width:15em;}
+  @media (min-width:561px){ .tbl.wide table{min-width:860px;} }
+  .tbl.cmp3 table{min-width:1080px;}
+  .tbl.cmp3 tbody th{white-space:nowrap; width:9em;}
+  .tbl.cmp3 td{line-height:1.8; width:320px;}
+  .body td.num, .body th.num{text-align:right; white-space:nowrap;}
+  .pick{border:1px solid var(--rule); border-top:2px solid var(--navy); padding:24px 26px 26px; margin:0 0 1.8em;}
+  .pick h3{margin:0 0 8px;}
+  .pick p{font-size:15px; margin:0 0 1em;}
+  .pick ul{font-size:15px; margin:0 0 1.2em;}
+  .pick .src{font-size:12.5px; color:var(--muted); margin:0;}
+  .eyecatch{margin:0 0 24px; line-height:0;}
+  .eyecatch svg, .eyecatch img{display:block; width:100%; height:auto;}
+  .bnr{margin:0 0 18px; line-height:0;}
+  .bnr img{max-width:100%; height:auto;}
+  .bnr .bnr-pr{display:block; max-width:100%; margin:0 auto 6px; text-align:left; line-height:1;}
+  /* 紹介ブロック(2026-12-01) */
+  .svc{border:1px solid var(--rule); border-top:3px solid var(--navy); padding:22px 24px 24px; margin:0 0 1.8em;}
+  .svc-tags span{display:inline-block; font-size:11.5px; line-height:1.6; padding:2px 8px; margin:0 4px 4px 0; border:1px solid var(--gold); color:var(--gold-deep); border-radius:2px;}
+  .body .svc-co{font-size:12.5px; color:var(--muted); margin:12px 0 0; line-height:1.6;}
+  .body .svc h3{font-size:22px; font-weight:700; margin:8px 0 16px;}
+  .body .svc-co + h3{margin-top:0;}
+  .svc-top{display:grid; grid-template-columns:300px 1fr; gap:20px; align-items:start;}
+  .svc-top.svc-top1{grid-template-columns:1fr;}
+  .svc-top .bnr{margin:0;}
+  .svc-facts{border:1px solid var(--gold); background:#FBF7EE;}
+  .svc-facts b{display:block; background:var(--gold); color:#fff; font-size:13.5px; padding:6px 12px; letter-spacing:.06em; line-height:1.7;}
+  .body .svc-facts ul{margin:0; padding:10px 14px 4px 30px; font-size:14px; line-height:1.85;}
+  .body .svc-facts li{margin:0 0 6px;}
+  .body .svc-facts strong{background:none;}
+  .body .svc-d{font-size:11.5px; color:var(--muted); padding:0 14px 10px; margin:0;}
+  .body .svc-cta{margin:14px 0 0; text-align:center; line-height:1.6;}
+  .svc-cta .cta-lead{display:block; font-size:17px; font-weight:700; color:var(--navy); margin-bottom:10px; letter-spacing:.04em;}
+  .svc-cta .cta-lead .pr{margin-left:8px; vertical-align:2px;}
+  .svc-cta a{position:relative; display:block; background:linear-gradient(180deg,#2a4f86 0%,var(--navy) 100%); color:#fff; text-decoration:none; font-weight:700; font-size:16px; padding:16px 38px 16px 16px; border-radius:10px; border:1px solid #06142d; box-shadow:0 5px 0 #06142d, 0 8px 16px rgba(9,30,65,.28), inset 0 1px 0 rgba(255,255,255,.25); transition:transform .08s ease, box-shadow .08s ease;}
+  .svc-cta a::after{content:"›"; position:absolute; right:16px; top:50%; transform:translateY(-55%); font-size:24px; line-height:1;}
+  .svc-cta a:hover{background:linear-gradient(180deg,#35609c 0%,var(--navy-lift) 100%); transform:translateY(2px); box-shadow:0 3px 0 #06142d, 0 5px 10px rgba(9,30,65,.25), inset 0 1px 0 rgba(255,255,255,.25);}
+  .svc-cta a:active{transform:translateY(5px); box-shadow:0 0 0 #06142d, 0 2px 4px rgba(9,30,65,.2);}
+  .body .refs li[id]{scroll-margin-top:90px;}
+  .body .svc-spec{margin:20px 0 0; font-size:14px;}
+  .body .svc-spec th, .body .svc-spec td{border:1px solid var(--rule); padding:10px 12px; line-height:1.8;}
+  .body .svc-spec th{background:#FBF7EE; width:7.5em; white-space:normal;}
+  .body .svc-spec td{color:var(--ink);}
+  .body .svc-h{font-size:15px; font-weight:700; color:var(--navy); margin:22px 0 2px;}
+  .body .svc-sub{font-size:11.5px; color:var(--muted); margin:0 0 8px; line-height:1.7;}
+  .svc-price{display:grid; grid-template-columns:repeat(3,1fr); border:1px solid var(--rule); line-height:1.6;}
+  .svc-price div{padding:10px 12px; border-right:1px solid var(--rule);}
+  .svc-price div:last-child{border-right:0;}
+  .svc-price span{display:block; font-size:12.5px; color:var(--muted);}
+  .body .svc-price strong{font-family:var(--mono); font-size:19px; color:var(--ink); font-weight:500; background:none;}
+  .svc-price small{font-size:11.5px; color:var(--muted);}
+  .body .svc-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:14px 0 0;}
+  @media (max-width:640px){
+    .svc{padding:18px 16px 20px;}
+    .svc-top{grid-template-columns:1fr;}
+    .svc-top .bnr{text-align:center;}
+    .body .svc-price strong{font-size:16px;}
+  }
+  .bnr .bnr-note{margin:8px auto 0; text-align:left; line-height:1.7; font-size:13.5px; color:var(--muted); max-width:300px;}
+  .bnr-row{display:flex; flex-wrap:wrap; gap:8px 20px; margin:0 0 1.8em;}
+  .bnr-row .bnr{margin:0;}
+  .btn{display:inline-block; background:var(--navy); color:#fff; text-decoration:none; font-size:14.5px; font-weight:500; letter-spacing:.04em; padding:12px 26px; border-radius:2px;}
+  .btn:hover{background:var(--navy-lift);}
+  .btn::after{content:" →";}
+  .concl{border:2px solid var(--navy); padding:22px 24px 6px; margin:0 0 1.8em;}
+  .concl b{display:block; font-family:var(--serif); color:var(--navy); font-size:17px; margin-bottom:10px;}
+  .check{list-style:none; padding-left:0 !important; counter-reset:q;}
+  .check li{counter-increment:q; position:relative; padding:12px 14px 12px 52px; border:1px solid var(--rule); margin-bottom:10px !important; background:#fff;}
+  .check li::before{content:"Q" counter(q); position:absolute; left:12px; top:12px; font-family:var(--mono); font-size:13px; font-weight:500; color:#fff; background:var(--navy); border-radius:2px; padding:0 6px; line-height:1.8;}
+  .check li span{display:block; font-size:13.5px; color:var(--muted); line-height:1.8;}
+  .faq dt{font-weight:700; color:var(--navy); margin:0 0 6px;}
+  .faq dd{margin:0 0 1.6em; color:var(--ink);}
+  .fig-narrow{display:none;}
+  @media (max-width:560px){ .fig-wide{display:none !important;} .fig-narrow{display:block;} }
+  .refs{font-size:13px; color:var(--muted); line-height:1.9;}
+  .refs li{margin-bottom:.3em;}
+
+  /* tbl-scroll-hint: 表が横にはみ出すとき、端に影を付けて「スクロールできます」を表示する */
+  .tbl{background:
+    linear-gradient(to right,#fff 30%,rgba(255,255,255,0)) left center/40px 100% no-repeat local,
+    linear-gradient(to left,#fff 30%,rgba(255,255,255,0)) right center/40px 100% no-repeat local,
+    radial-gradient(farthest-side at 0 50%,rgba(20,32,58,.22),rgba(20,32,58,0)) left center/14px 100% no-repeat scroll,
+    radial-gradient(farthest-side at 100% 50%,rgba(20,32,58,.22),rgba(20,32,58,0)) right center/14px 100% no-repeat scroll;}
+  .tbl-hint{display:none; align-items:center; gap:6px; font-size:12.5px; font-weight:500; color:var(--gold-deep); margin:0 0 8px; letter-spacing:.04em;}
+  .tbl-hint::after{content:"→"; display:inline-block; animation:tblHint 1.4s ease-in-out infinite;}
+  .tbl-hint.on{display:flex;}
+  .tbl-hint.done{opacity:.55;}
+  .tbl-hint.done::after{animation:none;}
+  @keyframes tblHint{0%,100%{transform:translateX(0)}50%{transform:translateX(5px)}}
+  @media (prefers-reduced-motion:reduce){.tbl-hint::after{animation:none;}}
+
+  /* back-to-top: 下にスクロールしたら右下に「上に戻る」ボタンを出す */
+  .to-top{position:fixed; right:max(16px,env(safe-area-inset-right)); bottom:max(18px,env(safe-area-inset-bottom)); z-index:30; width:48px; height:48px; border:none; border-radius:50%; background:var(--navy); color:#fff; box-shadow:0 4px 14px rgba(9,30,65,.25); cursor:pointer; display:flex; align-items:center; justify-content:center; opacity:0; visibility:hidden; transform:translateY(8px); transition:opacity .2s ease, transform .2s ease, visibility .2s, background .15s ease;}
+  .to-top.show{opacity:1; visibility:visible; transform:none;}
+  .to-top:hover{background:var(--navy-lift);}
+  .to-top svg{width:20px; height:20px;}
+  @media (prefers-reduced-motion:reduce){.to-top{transition:none;}}
+  /* tbl-card: スマホでは文章の多い表を1行ずつのカードにする */
+  @media (max-width:560px){
+    .tbl.tbl-card{background:none;overflow:visible;}
+    .tbl.tbl-card table{min-width:0 !important;width:100%;}
+    .tbl.tbl-card thead{display:none;}
+    .tbl.tbl-card tbody tr{display:block;border:1px solid var(--rule);border-top:2px solid var(--navy);margin:0 0 12px;}
+    .tbl.tbl-card tbody th{display:block;width:auto !important;white-space:normal;border:none;border-bottom:1px solid var(--rule);background:var(--paper);padding:10px 14px;}
+    .tbl.tbl-card tbody td{display:block;border:none;padding:8px 14px 10px;text-align:left !important;white-space:normal !important;}
+    .tbl.tbl-card tbody td[data-label]:not([data-label=""])::before{content:attr(data-label);display:block;font-size:12px;font-weight:500;color:var(--navy);margin-bottom:2px;}
+    .tbl.tbl-card caption{padding-top:2px;}
+  }
+  /* tbl-card-all: 文章の多い表は、PCでも1サービス1枚のカードにする(項目名を左、内容を右) */
+  .tbl.tbl-card-all{background:none;overflow:visible;}
+  .tbl.tbl-card-all table{min-width:0 !important;width:100%;}
+  .tbl.tbl-card-all thead{display:none;}
+  .tbl.tbl-card-all tbody tr{display:block;border:1px solid var(--rule);border-top:2px solid var(--navy);margin:0 0 14px;}
+  .tbl.tbl-card-all tbody th{display:block;width:auto !important;white-space:normal;border:none;border-bottom:1px solid var(--rule);background:var(--paper);padding:10px 16px;font-size:15.5px;}
+  .tbl.tbl-card-all tbody td{display:grid;grid-template-columns:9.5em 1fr;gap:12px;border:none;border-bottom:1px dashed var(--rule);padding:9px 16px;line-height:1.8;color:var(--ink);}
+  .tbl.tbl-card-all tbody td:last-child{border-bottom:none;}
+  .tbl.tbl-card-all tbody td[data-label]::before{content:attr(data-label);font-size:12.5px;font-weight:500;color:var(--navy);line-height:2;}
+  @media (max-width:560px){
+    .tbl.tbl-card-all tbody td{display:block;}
+    .tbl.tbl-card-all tbody td[data-label]::before{display:block;margin-bottom:2px;}
+  }
+  .tbl.cmp th, .tbl.cmp td{padding:12px 10px; vertical-align:top;}
+  .tbl.cmp tbody td{color:var(--ink);}
+  .tbl.cmp td:nth-child(2), .tbl.cmp td:nth-child(3){white-space:nowrap;}
+  .tbl.cmp tbody th{white-space:normal; width:8em;}
+  .tbl.cmp td:nth-child(4){min-width:10em;}
+  .tbl-note{font-size:12.5px; color:var(--muted); line-height:1.8; margin:-1em 0 1.8em;}
+  .tlink{display:inline-block; margin-top:4px;}
+  .tlink a{font-size:12.5px;}
+  .nw{white-space:nowrap;}
+  .cta-line{margin:.8em 0 .2em; font-weight:700;}
+  .fig{margin:8px 0 28px; line-height:0;}
+  .fig img{display:block; width:100%; max-width:480px; height:auto; margin:0 auto; border-radius:4px;}
+  .fig.shot{line-height:1.6;}
+  .fig.shot img{max-width:100%; border:1px solid #dfe2e8;}
+  .fig.shot.narrow img{max-width:476px;}
+  .fig.diagram{line-height:1.6;}
+  .fig.diagram img{max-width:640px;}
+  .fig.diagram figcaption{max-width:640px; margin:6px auto 0; font-size:12.5px; color:var(--muted);}
+  /* 比較表のセルの最小幅 */
+  .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:6.5em;}
+  @media (max-width:560px){ .tbl:not(.tbl-card):not(.tbl-card-all) td{min-width:9em;} }
+
+  .body .svc .src{font-size:12.5px; color:var(--muted); line-height:1.9; margin:12px 0 0;}
+
+  /* 比較表の幅 */
+  .tbl.ways table, .tbl.shops table{min-width:1000px;}
+  .tbl.ways tbody th{white-space:nowrap;}
+  .tbl.shops tbody th{width:150px; min-width:150px; white-space:normal;}
+  .tbl.shops .tlink a{white-space:normal;}
+  .tbl.shops .tlink .pr{margin-left:6px;}
+  .svc-cta.cta-img a{display:inline-block; background:none; border:0; padding:0; box-shadow:none; line-height:0;}
+  .svc-cta.cta-img a::after{content:none;}
+  .svc-cta.cta-img a:hover, .svc-cta.cta-img a:active{background:none; transform:none; box-shadow:none;}
+  .tbl.ways td, .tbl.shops td{line-height:1.8; color:var(--ink);}
+  .body figure:not(.eyecatch) img{display:block; max-width:100%; height:auto; margin:0 auto;}
+
+  /* 比較表(5社)の幅 */
+  .tbl.cmp5 table{min-width:1240px;}
+  .tbl.cmp5 tbody th{white-space:nowrap; width:10em;}
+  .tbl.cmp5 td{line-height:1.8; min-width:8em; color:var(--ink);}
+  .top-pick .tp-item{border-top:1px dashed var(--rule); margin-top:16px; padding-top:16px;}
+  .top-pick .tp-name{font-size:17px; font-weight:700; color:var(--navy); margin:0 0 6px;}
+  .top-pick .tp-item .tp-list{margin:0 0 8px;}
+  @media (min-width:561px){ .tbl.ways table{min-width:0;} .tbl.ways tbody th{white-space:normal; width:9em;} }
+</style>
+<script type="application/ld+json" id="ld-article">[{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "AIアニメの作り方｜18本公開してわかった手順・時間・費用【2027年】", "description": "AIアニメの作り方を、自作のショートアニメを18本公開した著者が実例で説明します。AIで描いた絵と合成音声を重ねる6つの手順、1本にかかった時間、使った道具と月額、つまずいた6つの点、再生数、YouTubeとTikTokのAI表示のルールまで(2026年12月24日確認)。", "image": ["https://setup-inc.com/column/0047/ogp.png"], "datePublished": "2026-12-24T16:07:00+09:00", "dateModified": "2026-12-24T16:07:00+09:00", "author": {"@type": "Person", "name": "SET UP 代表", "url": "https://setup-inc.com/column/about/"}, "publisher": {"@type": "Organization", "name": "SET UP", "url": "https://setup-inc.com/", "logo": {"@type": "ImageObject", "url": "https://setup-inc.com/apple-touch-icon.png"}}, "mainEntityOfPage": "https://setup-inc.com/column/0047/", "inLanguage": "ja"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://setup-inc.com/"}, {"@type": "ListItem", "position": 2, "name": "コラム", "item": "https://setup-inc.com/column/"}, {"@type": "ListItem", "position": 3, "name": "AIアニメの作り方｜18本公開してわかった手順・時間・費用【2027年】"}]}]</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N5FQCX6S"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<header class="head">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <span class="logo-mark"></span><span class="logo-word"></span><span class="vh">SET UP</span>
+    </a>
+    <span class="sub">コラム</span>
+  </div>
+</header>
+
+<main>
+  <article class="art">
+    <p class="crumb"><a href="../">コラム</a> ／ 業務ツール</p>
+
+    <div class="art-head">
+      <div class="art-meta">
+        <span class="pr">PR</span>
+        <span class="date"><time datetime="2026-12-24">2026.12.24</time></span>
+        <span class="cat">業務ツール</span>
+      </div>
+      <p class="pr-note">本記事にはアフィリエイト広告(A8.net)を利用したリンクが含まれます。リンク経由でお申し込みがあった場合、著者が報酬を受け取ることがあります。紹介するサービスの選定と評価は、著者の基準で行っています。</p>
+      <h1>AIアニメの作り方｜18本公開してわかった手順・時間・費用【2027年】</h1>
+      <figure class="eyecatch">
+        <img src="ogp.png" width="1200" height="630" alt="AIアニメの作り方｜18本公開してわかった手順・時間・費用【2027年】" decoding="async">
+      </figure>
+      <p class="art-lead"><strong>AIアニメの作り方は、動画生成AIに動く映像を作らせる方法と、AIで描いた絵に声と文字を重ねて動かす方法の2つに分かれます。会話が中心の短いアニメなら、後者で作れます</strong>。著者は後者の方法で、自作のショートアニメを2026年11月から12月24日までに18本公開しました。この記事では、6つの手順、かかった時間、使った道具と費用、つまずいた点、再生数を、記録をもとに紹介します。</p>
+    </div>
+
+    <nav class="toc">
+      <b>目次</b>
+      <ol>
+        <li><a href="#s1">結論：会話が中心の短いアニメなら、AIの絵と合成音声で作れる</a></li>
+        <li><a href="#s2">AIアニメの作り方は2つ：動画生成AIか、絵を重ねるか</a></li>
+        <li><a href="#s3">使った道具と費用</a></li>
+        <li><a href="#s4">AIアニメの作り方：6つの手順</a></li>
+        <li><a href="#s5">かかった時間：初日と、慣れたあとの1本</a></li>
+        <li><a href="#s6">つまずいた6つの点と、直し方</a></li>
+        <li><a href="#s7">18本を公開した結果</a></li>
+        <li><a href="#s8">声・絵・投稿のルール</a></li>
+        <li><a href="#s9">無料でできる範囲と、スマホだけの場合</a></li>
+        <li><a href="#s10">編集ソフトを学びたい人向けの講座</a></li>
+        <li><a href="#s11">よくある質問</a></li>
+        <li><a href="#s12">まとめと、参考にした公式ページ</a></li>
+      </ol>
+    </nav>
+
+    <div class="body">
+
+      <h2 id="s1">結論：会話が中心の短いアニメなら、AIの絵と合成音声で作れる</h2>
+      <div class="concl">
+        <b>この記事の結論</b>
+        <ul>
+          <li><strong>作り方は2つ</strong>：動画生成AIに動く映像を作らせる方法と、AIで描いた絵に声と文字を重ねて動かす方法がある</li>
+          <li><strong>同じキャラが何度も出る会話もの</strong>：後者が作りやすい。著者はこの方法で18本を公開した(2026年12月24日時点)</li>
+          <li><strong>走る、戦うなど大きな動きを見せたい</strong>：動画生成AIが向く。著者のアニメでは使っていない</li>
+          <li><strong>時間</strong>：初日は1本目の公開まで約3時間半。道具と素材がそろったあとの約14秒の1本は、台本が決まった状態から予約まで16分だった</li>
+          <li><strong>再生数</strong>：YouTubeの18本で合計7,357回。最多は1,290回、最少は2回で、ばらつきが大きい(2026年12月24日)</li>
+        </ul>
+      </div>
+
+      <h2 id="s2">AIアニメの作り方は2つ：動画生成AIか、絵を重ねるか</h2>
+      <p><strong>先に決めるのは、映像そのものをAIに作らせるか、AIの絵を自分で重ねて動かすかです</strong>。必要な道具も、直しやすい場所も変わります。</p>
+      <div class="tbl ways">
+        <table>
+          <thead><tr><th>作り方</th><th>AIに任せる部分</th><th>向くもの</th><th>気をつける点</th></tr></thead>
+          <tbody>
+            <tr><th>動画生成AIで動かす</th><td>動く映像そのもの。文章や1枚の絵から、数秒ずつ作る</td><td>歩く、走る、カメラが動くなど、動きを見せたい場面</td><td>作り直すたびに利用枠を使うサービスがある。カットごとにキャラの見た目をそろえる工夫が要る</td></tr>
+            <tr><th>AIの絵を重ねて動かす<br>(著者の方法)</th><td>キャラ、背景、小物の絵と、声</td><td>会話が中心の短い話。同じキャラを使い続けるもの</td><td>動きは、揺れる、拡大する、絵を切り替えるなど簡単なものになる</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>動画生成AIは入れ替わりが早い分野です。OpenAIのSoraは、Webとアプリが2026年4月26日、APIが9月24日に終了しました。古い記事の手順をまねる前に、そのサービスが今も使えるかを公式ページで確かめてください。料金の例では、Runwayの有料プラン「Standard」が月払いで15ドル、毎月625クレジットです(どちらも2026年12月24日確認)。</p>
+      <p>ここから先は、著者が実際に使った「AIの絵を重ねて動かす」方法の説明です。</p>
+
+      <h2 id="s3">使った道具と費用</h2>
+      <p><strong>著者が毎月払っているAIの料金は、開業前後の時点でClaudeが3,589円、ChatGPTが3,000円でした</strong>。「<a href="../0026/">開業費とは</a>」の記事に載せた、2026年10月後半から使っている分の月額です。どちらもほかの仕事と共用で、アニメのためだけの費用ではありません。今の料金は、各社の公式ページで確かめてください。</p>
+      <div class="tbl tbl-card w">
+        <table>
+          <thead><tr><th>作業</th><th>使った道具</th><th>費用について</th></tr></thead>
+          <tbody>
+            <tr><th>台本の案、プログラム</th><td data-label="使った道具">Claude</td><td data-label="費用について">上の月額(ほかの仕事と共用)</td></tr>
+            <tr><th>キャラと背景の絵</th><td data-label="使った道具">Codex(ChatGPTの契約で使えるOpenAIのAI)、Geminiアプリ</td><td data-label="費用について">Codexは上のChatGPTの月額の中で使用</td></tr>
+            <tr><th>声</th><td data-label="使った道具">VOICEVOX(合成音声のソフト)</td><td data-label="費用について">無料。クレジットの表記が要る</td></tr>
+            <tr><th>動きと文字</th><td data-label="使った道具">Python(画像を扱う部品Pillow)</td><td data-label="費用について">無料</td></tr>
+            <tr><th>動画の書き出し</th><td data-label="使った道具">ffmpeg</td><td data-label="費用について">無料</td></tr>
+            <tr><th>音楽、効果音</th><td data-label="使った道具">YouTubeのオーディオライブラリの曲、自作の合成音</td><td data-label="費用について">無料</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Geminiアプリの費用は、この記事では扱っていません。</p>
+      <p>絵を動かすプログラムは、著者が一から書いたのではなく、Claudeに書かせました。プログラムを使わない場合は、絵、声、文字を動画編集ソフトに並べても、同じ考え方で作れます。著者はこのアニメで編集ソフトを使っていないので、手間の差は比べていません。</p>
+
+      <h2 id="s4">AIアニメの作り方：6つの手順</h2>
+      <p><strong>台本、絵、声、静止画での確認、書き出し、投稿の順に進めます</strong>。動画にする前に静止画で確かめると、直しが軽く済みます。</p>
+
+      <h3>手順1：台本を表にする</h3>
+      <p>場面ごとに、画面、文字、声を1行にまとめます。次の表は、書き方を見せるために記事用に作った例です。</p>
+      <div class="tbl tbl-card w">
+        <table>
+          <thead><tr><th>場面</th><th>画面</th><th>声と吹き出し</th></tr></thead>
+          <tbody>
+            <tr><th>1(3秒)</th><td data-label="画面">夕方のオフィス。時計は5時</td><td data-label="声と吹き出し">上司「今日中に、お願い!」</td></tr>
+            <tr><th>2(4秒)</th><td data-label="画面">部下が時計を見る。針が進む</td><td data-label="声と吹き出し">部下「今日は、あと何時間ですか?」</td></tr>
+            <tr><th>3(3秒)</th><td data-label="画面">上司も時計を見て、固まる</td><td data-label="声と吹き出し">上司「……月曜で、大丈夫です」</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>著者は、この段階で落ちが伝わらない話を外しています。完成させてから「分かりにくい」とやめた回が1本あり、それ以来、<strong>動画を書き出す前に台本を見直す</strong>ようにしました。</p>
+
+      <h3>手順2：キャラと背景の絵をAIで描く</h3>
+      <p>最初に基本の1枚を決め、別のポーズを作るときは、その絵を見本として渡します。全身の絵を作るとき、著者が指示文に入れているのは次の4つです。</p>
+      <ul>
+        <li>見本と同じキャラ、同じ線の太さ、同じ色、同じ頭の大きさにする</li>
+        <li>頭から靴まで全身を入れ、上下に少し余白を残す</li>
+        <li>背景は真っ白にする(あとで切り抜くため)</li>
+        <li>文字、数字、ロゴは描かない(あとから重ねるため)</li>
+      </ul>
+      <p>日本語の文字を絵に描かせず、あとから重ねると、せりふを直すたびに絵を作り直さなくて済みます。時計の針も、下の図のように別に重ねています。</p>
+      <figure>
+        <img src="layers.jpg" width="1200" height="745" alt="3枚の図。AIが描いた夕方のオフィスの背景、時計の針を重ねた絵、見出しの文字と吹き出しを重ねた絵が並ぶ" loading="lazy" decoding="async">
+        <figcaption>著者のアニメで使ったAIの背景に、針と文字を重ねる流れ。文字と吹き出しは記事用に作った例です</figcaption>
+      </figure>
+
+      <h3>手順3：声を作る</h3>
+      <p>VOICEVOXにせりふを入れて、音声にします。漢字の読みやアクセントが違うことがあるので、耳で確かめて、ひらがなや読点で直します。著者の例では、かぎかっこの直後で音が切れて読まれたため、画面の文字はそのままにして、読ませる文だけを変えました。</p>
+
+      <h3>手順4：静止画で確かめる</h3>
+      <p>場面ごとに1枚ずつ画像を書き出し、文字が切れていないか、吹き出しが話し手の近くにあるか、キャラ同士の大きさがおかしくないかを見ます。</p>
+
+      <h3>手順5：声に合わせて動画に書き出す</h3>
+      <p>声の長さに合わせて場面の秒数を決め、<strong>横1080×縦1920の縦長</strong>で書き出します。著者の動画は1秒30コマです。音楽は、声が鳴っている間だけ小さくしています。</p>
+
+      <h3>手順6：最後まで見てから投稿する</h3>
+      <p>投稿の前に、音を出して最後まで再生します。概要欄に声のクレジットを書き、AIの表示の設定を選びます。設定の選び方は<a href="#s8">8章</a>にまとめました。</p>
+
+      <h2 id="s5">かかった時間：初日と、慣れたあとの1本</h2>
+      <p><strong>時間がかかるのは最初の1本で、部品がそろうと短くなりました</strong>。著者の作業記録に残っている時刻を並べます。</p>
+      <h3>初日(2026年11月26日)</h3>
+      <ul>
+        <li><strong>14:06</strong>　キャラとチャンネル用の画像を作り始める</li>
+        <li><strong>15:20</strong>　名前とモチーフを3回変えて、キャラの案がそろう</li>
+        <li><strong>16:29</strong>　声のない20秒の動画ができる</li>
+        <li><strong>17:30</strong>　声と音楽を入れた24秒の動画をYouTubeに公開</li>
+      </ul>
+      <p>公開まで約3時間半です。途中に別の作業も挟んでいます。ffmpegは、その前に別の動画の試作で入れてありました。</p>
+      <h3>約1か月後の1本(12月23日)</h3>
+      <ul>
+        <li><strong>9:30</strong>　台本が決まり、作業を始める。新しい絵を2枚作る</li>
+        <li><strong>9:35</strong>　13.7秒の最初の版ができる</li>
+        <li><strong>9:40</strong>　キャラの大きさと吹き出しの線を直した版ができる</li>
+        <li><strong>9:46</strong>　YouTubeとTikTokの公開予約が終わる</li>
+      </ul>
+      <p>16分のうち、絵の生成、プログラム、書き出しはAIが進めた時間です。<strong>台本を考えた時間は含みません</strong>。記録が残っていないので、ここには書いていません。直しの多い回もあり、6回書き出した動画もあります。</p>
+
+      <h2 id="s6">つまずいた6つの点と、直し方</h2>
+      <p><strong>絵や声の作り方よりも、名前、利用の上限、画面の見え方でつまずきました</strong>。どれも、先に確かめておけば作り直しを減らせます。</p>
+      <div class="tbl tbl-card w">
+        <table>
+          <thead><tr><th>つまずいた点</th><th>起きたこと</th><th>直し方</th></tr></thead>
+          <tbody>
+            <tr><th>1. キャラの名前</th><td data-label="起きたこと">候補の名前が、登録商標や、すでにあるLINEスタンプと重なった</td><td data-label="直し方">絵を作り込む前に、特許情報プラットフォーム(J-PlatPat)、動画サイト、LINEスタンプで名前を検索する</td></tr>
+            <tr><th>2. AIの利用上限</th><td data-label="起きたこと">LINEスタンプの絵を続けて作っていたら利用の上限に当たり、描き直しが止まった</td><td data-label="直し方">その日は、できていた絵を使った。アニメでも、使う絵を先にそろえ、同じ絵を使い回せる台本にすると止まりにくい</td></tr>
+            <tr><th>3. 投稿の本数</th><td data-label="起きたこと">YouTubeの1日のアップロード数の上限に当たり、予約できなかった</td><td data-label="直し方">まとめて上げる日を分ける。画面には、認証で上限を増やすか24時間待つ案内が出た</td></tr>
+            <tr><th>4. TikTokの画面</th><td data-label="起きたこと">上の検索バーに文字が隠れ、削除して作り直した</td><td data-label="直し方">文字を画面の内側に収める(下の図)</td></tr>
+            <tr><th>5. ソフトの起動忘れ</th><td data-label="起きたこと">VOICEVOXを起動しておらず、声を作れずに書き出しが止まった</td><td data-label="直し方">書き出しの前に、VOICEVOXが開いているかを見る</td></tr>
+            <tr><th>6. 細かい見た目</th><td data-label="起きたこと">脇役が主役より大きい、吹き出しが遠い、机の上に立って見える</td><td data-label="直し方">静止画の段階で、キャラを並べて確かめる</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <figure>
+        <img src="safe-area.png" width="800" height="720" alt="縦長の画面の図。横1080、縦1920の画面のうち、左右115から855、上下290から1380の範囲が、文字を置く場所として塗られている" loading="lazy" decoding="async">
+        <figcaption>著者がTikTok向けに文字を収めている範囲。アプリの画面が変われば、見直しが必要です</figcaption>
+      </figure>
+
+      <h2 id="s7">18本を公開した結果</h2>
+      <p><strong>YouTubeの18本の再生数は合計7,357回、チャンネル登録者は3人です</strong>(2026年12月24日に公開ページで確認。自己紹介とLINEスタンプの告知の動画を含み、著者自身の再生も含まれている可能性があります)。</p>
+      <ul>
+        <li>1,000回を超えたのは2本で、1,290回と1,092回</li>
+        <li>100回に届かなかったのは7本。このうち4本は5回未満</li>
+      </ul>
+      <p>同じ作り方でも、再生数には大きな差が出ました。本数が少なく、公開からの日数もそろっていないので、どの題材が当たりやすいかはまだ言えません。</p>
+      <h3>短くした回のほうが、長く見られた</h3>
+      <p>TikTokでは、16〜25秒の5本の平均視聴時間が1.1〜1.7秒でした。そのあと、冒頭を変えて8〜9秒に縮めた2本は、3.7秒と4.3秒です。最後まで見た割合も、0〜1.2%から19〜20%に上がりました(TikTokの管理画面で、2026年12月8日と12日に確認)。<strong>冒頭と長さを同時に変えたので、どちらが効いたかは分かりません</strong>。それでも、最初の数本は短く作るほうが、直しも試し直しも楽です。</p>
+
+      <h2 id="s8">声・絵・投稿のルール</h2>
+      <p><strong>声のクレジット、似た作品がないかの確認、AIの表示の3つは、投稿の前に毎回見ます</strong>。確認日を書いたもの以外は、2026年12月24日に公式ページで確認した内容です。規約は変わるので、投稿の前に最新のページを見てください。</p>
+
+      <h3>声：ソフトの規約と、キャラごとの規約の両方を見る</h3>
+      <p>VOICEVOXは商用でも使えますが、VOICEVOXを使ったと分かるクレジットの表記が必要です。さらに、声のキャラごとに規約があります。</p>
+      <ul>
+        <li>著者が使っている声の一つ「†聖騎士 紅桜†」：個人も法人も商用で使え、事前の許可は要らない。クレジットは概要欄など、見る人が確認できる場所に書く</li>
+        <li>「ずんだもん」など：商用でも使え、クレジットが必要。クレジットなしの商用利用は、別に有料の契約になる。情報商材での利用は禁止されている</li>
+      </ul>
+      <p>著者が使っているもう一つの声は、くわしい規約のページがメンテナンス中だったため、2026年11月27日に保存版(10月8日時点)で内容を確かめました。12月24日も開けなかったので、復旧したら見直します。<strong>声を決める前に規約のページを開き、読んだ日を残しておく</strong>と安心です。</p>
+
+      <p>音楽も同じです。オーディオライブラリの曲を使うときは、曲ごとのライセンスの表示を見て、クレジットが要るか、YouTube以外の動画にも使えるかを確かめてください。</p>
+
+      <h3>絵：既存の作品に似ていないかを確かめ、指示文を残す</h3>
+      <p>文化庁の資料は、著作権侵害の要件として、既存の著作物との「類似性」と「依拠性」の両方が必要だと説明しています。あわせて、作るだけなら適法にできる場合でも、ネットで配信するなどの利用では、侵害にならないかを改めて確かめる必要があるとしています。</p>
+      <ul>
+        <li>既存の作品名やキャラクター名を指示文に入れない</li>
+        <li>公開の前に、似た作品がないかを調べる</li>
+        <li>使った指示文と見本の絵を残す。資料も、作った過程を確認できるようにしておくことを勧めている</li>
+      </ul>
+      <p>OpenAIの利用規約では、作られた絵などの出力は、法律で認められる範囲で利用者のものとされています。著作権が必ず認められるという意味ではありません。また、ほかの人に似た出力が出ることもあると書かれています。OpenAIもGoogleも、AIで作ったものを人が作ったように見せることを禁じています。</p>
+
+      <h3>AIの表示：YouTubeとTikTokで基準が違う</h3>
+      <div class="tbl tbl-card w">
+        <table>
+          <thead><tr><th>投稿先</th><th>公式の説明</th><th>著者の設定</th></tr></thead>
+          <tbody>
+            <tr><th>YouTube</th><td data-label="公式の説明">本物と間違えやすい、改変や生成をした内容は申告が必要。非現実的な内容やアニメーションは、申告が要らない例に入っている。ただし、AIで作った音楽を動画の中心に使う場合は申告が必要。申告しても、視聴の制限や収益化の資格には影響しない</td><td data-label="著者の設定">「いいえ」。絵がイラストで、現実の人物や出来事に見えず、音楽もオーディオライブラリの曲のため</td></tr>
+            <tr><th>TikTok</th><td data-label="公式の説明">写実的なAIの画像、音声、動画は表示が必須。全部をAIで作った内容には、表示を勧めている。アニメ調の表現も、AI生成コンテンツの説明に入っている。設定をオンにしても、ガイドラインに反しない限り配信に影響しない</td><td data-label="著者の設定">オン</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>収益化：始めたばかりのチャンネルには遠い</h3>
+      <p>YouTubeの広告収入を受け取るには、登録者1,000人に加えて、直近12か月の総再生時間4,000時間か、直近90日のショート動画の再生1,000万回が必要です。<strong>2027年2月1日からは、新しく申し込む人の条件が8,000時間か2,000万回に上がります</strong>。同じ更新で、参加したあとにショートの収益を毎月受け取るにも、直近90日で1,000万回の再生を保つことが条件になります。著者は登録者3人で、参加の条件に届いていません。</p>
+      <p>YouTubeは、ひな形で大量に作ったような動画を収益化の対象外としています。冒頭と締めが同じでも、中身の大部分が違えば対象になりうるという説明もあります。台本まで似たものを並べないことが大切です。</p>
+
+      <h2 id="s9">無料でできる範囲と、スマホだけの場合</h2>
+      <p><strong>声、書き出し、音楽は無料の道具でそろいます。お金がかかりやすいのは、絵を作るAIと、プログラムを書かせるAIです</strong>。編集ソフトに並べる方法なら、プログラムは要りません。CodexはChatGPTの無料プランでも使えると案内されていますが、使える量は契約で変わります。著者は有料の契約で作ったので、無料の範囲で何枚作れるかは確かめていません。</p>
+      <p>スマホだけで作る方法も、著者は試していません。この記事の手順は、VOICEVOXやffmpegを動かすパソコンが前提です。スマホで作るなら、絵を作るアプリと動画編集アプリを組み合わせることになります。</p>
+
+      <h2 id="s10">編集ソフトを学びたい人向けの講座</h2>
+      <p><strong>この記事の作り方だけなら、講座は必須ではありません</strong>。編集ソフトで細かく仕上げたい、編集の仕事も考えたいという人には、講座で学ぶ方法もあります。著者は受講していないので、公式サイトで確認できたことだけを書きます。</p>
+      <div class="svc">
+        <div class="svc-tags"><span>オンライン講座</span><span>動画編集</span><span>Adobeのソフトを使用</span></div>
+        <p class="svc-co">ハズム株式会社</p>
+        <h3>クリエイターズジャパン</h3>
+        <div class="svc-top svc-top1">
+          
+          <div class="svc-facts">
+            <b>公式サイトで確認できたこと</b>
+            <ul>
+              <li>Premiere Proを使った動画編集の講座。応用編でPhotoshopなども扱う</li>
+              <li>動画の教材で、自分のペースで進める。チャットでの質問、課題の添削がある</li>
+              <li><strong>支払い後のキャンセルと返金は、理由を問わず受け付けていない</strong></li>
+            </ul>
+            <p class="svc-d">2026年12月24日確認。AIアニメの講座ではありません</p>
+          </div>
+        </div>
+        <p class="svc-cta"><span class="cta-lead">▼公式サイトで詳しく見る▼<span class="pr">PR</span></span><a href="https://px.a8.net/svt/ejp?a8mat=4BIW09+2BCPGY+4LJQ+614CY" target="_blank" rel="sponsored nofollow noopener">動画編集スクール【クリエイターズジャパン】</a><img border="0" width="1" height="1" src="https://www19.a8.net/0.gif?a8mat=4BIW09+2BCPGY+4LJQ+614CY" alt=""></p>
+        <table class="svc-spec">
+          <tr><th>料金</th><td>講座のページの比較表では79,800円(税込か税抜かの記載は見つからず)。支払う総額は申し込みの画面で確かめる。クレジットカードは24回までの分割もある</td></tr>
+          <tr><th>必要なもの</th><td>パソコンと、Adobeのソフト。ソフトの料金が講座代に入っているかは、申し込みの前に確かめる</td></tr>
+          <tr><th>継続の料金</th><td>継続決済を申し込んだ場合は、31日ごとに2,480円が自動で課金される。解約は、次の課金日の前日までにメールで連絡する。対象のサービスは、申し込みの前に確かめる</td></tr>
+          <tr><th>向く人</th><td>編集ソフトの使い方を順番に学びたい人。AIで絵を動かす方法を学びたい人には合わない</td></tr>
+        </table>
+        <p class="src">出典：<a href="https://cj-school.com/" target="_blank" rel="noopener">プレミアプロ講座</a>、<a href="https://cj-school.com/pr/tokusyo/index.html" target="_blank" rel="noopener">特定商取引法について</a>(2026年12月24日確認)。講座を受けても、仕事や収入が得られるとは限りません。</p>
+      </div>
+
+      <h2 id="s11">よくある質問</h2>
+      <dl class="faq">
+        <dt>Q. 無料でアニメを作れるAIはありますか?</dt>
+        <dd>無料で試せるサービスはありますが、使える量、画面に入る透かし、商用で使えるかが違います。投稿や仕事に使うなら、その3つを公式ページで先に確かめてください。声だけなら、VOICEVOXが無料で使えます。</dd>
+        <dt>Q. ChatGPTだけでアニメは作れますか?</dt>
+        <dd>台本と絵は作れます。著者の場合、声はVOICEVOX、書き出しはffmpegを使い、ChatGPTだけでは完成させていません。</dd>
+        <dt>Q. 絵が描けなくても作れますか?</dt>
+        <dd>作れます。著者のアニメのキャラと背景も、AIで描いたものです。ただし、どの絵を採用するか、似た作品がないかを確かめるのは人の仕事です。</dd>
+        <dt>Q. AIで作った絵を売ることもできますか?</dt>
+        <dd>著者は、AIで作った絵でLINEスタンプも販売しました。AIを使ったことの申告が必要です。申請から販売までの日数は「<a href="../0033/">LINEスタンプの審査期間</a>」にまとめています。</dd>
+        <dt>Q. どれくらいの長さから始めるとよいですか?</dt>
+        <dd>10秒前後、場面は3つほどを勧めます。著者も20秒前後から8〜16秒ほどに短くしました。短いほど、直しも早く終わります。</dd>
+      </dl>
+
+      <h2 id="s12">まとめと、参考にした公式ページ</h2>
+      <ul>
+        <li>会話が中心の短いアニメなら、AIの絵、合成音声、文字を重ねる方法で作れる。大きな動きを見せたいなら、動画生成AIを選ぶ</li>
+        <li>台本を表にし、静止画で確かめてから書き出すと、作り直しが減る</li>
+        <li>著者の初日は約3時間半、慣れたあとの1本は台本が決まってから16分。再生数は2回から1,290回まで差が出た</li>
+        <li>声のクレジット、似た作品の確認、AIの表示は、投稿の前に毎回確かめる</li>
+      </ul>
+      <p>まずは3場面、10秒の台本を1本書いて、静止画を3枚作るところから始めてみてください。</p>
+      <h3>参考にした公式ページ(2026年12月24日確認)</h3>
+      <ul class="refs">
+        <li>声：<a href="https://voicevox.hiroshiba.jp/term/" target="_blank" rel="noopener">VOICEVOX 利用規約</a>、<a href="https://commons.nicovideo.jp/works/nc296132" target="_blank" rel="noopener">†聖騎士 紅桜† 利用規約</a>、<a href="https://zunko.jp/con_ongen_kiyaku.html" target="_blank" rel="noopener">ずんだもんなどの音源利用規約</a></li>
+        <li>AIのサービス：<a href="https://openai.com/policies/row-terms-of-use/" target="_blank" rel="noopener">OpenAI 利用規約</a>、<a href="https://policies.google.com/terms?hl=ja" target="_blank" rel="noopener">Google 利用規約</a>、<a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan" target="_blank" rel="noopener">ChatGPTのプランでCodexを使う</a>、<a href="https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation" target="_blank" rel="noopener">Soraの終了について</a>、<a href="https://runway.com/pricing" target="_blank" rel="noopener">Runway 料金</a></li>
+        <li>YouTube：<a href="https://support.google.com/youtube/answer/14328491?hl=ja" target="_blank" rel="noopener">改変または合成したコンテンツの開示</a>、<a href="https://support.google.com/youtube/answer/1311392?hl=ja" target="_blank" rel="noopener">収益化ポリシー</a>、<a href="https://support.google.com/youtube/answer/72851?hl=ja" target="_blank" rel="noopener">パートナー プログラムの条件</a>、<a href="https://support.google.com/youtube/answer/12843009?hl=ja" target="_blank" rel="noopener">2027年2月からの変更</a>、<a href="https://support.google.com/youtube/answer/3376882?hl=ja" target="_blank" rel="noopener">オーディオ ライブラリ</a></li>
+        <li>TikTok：<a href="https://www.tiktok.com/support/faq_detail?id=7636670084747893268" target="_blank" rel="noopener">AI生成コンテンツについて</a></li>
+        <li>著作権：<a href="https://www.bunka.go.jp/seisaku/chosakuken/pdf/94097701_01.pdf" target="_blank" rel="noopener">文化庁 AIと著作権に関するチェックリスト＆ガイダンス(PDF)</a>18〜27ページ(仕事で使う人は、業務利用者向けの部分も)</li>
+        <li>書き出し：<a href="https://ffmpeg.org/legal.html" target="_blank" rel="noopener">FFmpeg ライセンス</a></li>
+      </ul>
+
+    </div>
+
+<div class="author">
+      <div>
+        <p class="who">SET UP 代表</p>
+        <p>運用型広告に7年間従事。事業会社での運用経験をもとに、事業者・代理店の双方から広告運用を請け負っています。趣味はスポーツ観戦（サッカー・野球）と麻雀です。</p>
+        <p><a href="../about/">運営者と編集方針</a></p>
+      </div>
+    </div>
+
+    <a class="back" href="../">← コラム一覧に戻る</a>
+  </article>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="../">
+      <span class="logo-mark"></span><span class="logo-word"></span><span class="vh">SET UP</span>
+    </a>
+    <p><a href="/" style="color:inherit">広告運用代行｜SET UP</a>　© SET UP</p>
+  </div>
+</footer>
+
+<script>
+// tbl-scroll-hint: 横にはみ出す表の上に「横にスクロールできます」を出す
+(function(){
+  var boxes=[].slice.call(document.querySelectorAll('.tbl'));
+  if(!boxes.length) return;
+  var hints=boxes.map(function(b){
+    var h=document.createElement('p'); h.className='tbl-hint'; h.setAttribute('aria-hidden','true');
+    h.textContent='表は横にスクロールできます';
+    b.parentNode.insertBefore(h,b);
+    b.addEventListener('scroll',function(){ if(b.scrollLeft>8) h.classList.add('done'); },{passive:true});
+    return h;
+  });
+  function check(){ boxes.forEach(function(b,i){ hints[i].classList.toggle('on', b.scrollWidth>b.clientWidth+2); }); }
+  check(); window.addEventListener('resize',check); window.addEventListener('load',check);
+})();
+</script>
+
+<button type="button" class="to-top" id="to-top" aria-label="ページの一番上に戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>
+// back-to-top
+(function(){
+  var b=document.getElementById('to-top'); if(!b) return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function onScroll(){ b.classList.toggle('show', window.scrollY>600); }
+  window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
+  b.addEventListener('click',function(){ window.scrollTo({top:0,behavior:reduce?'auto':'smooth'}); });
+})();
+</script>
+
+</body>
+</html>
